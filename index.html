@@ -50,6 +50,15 @@
   .speeds{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
   .speeds button{font:inherit;font-size:14px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink)}
   .speeds button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .chap{margin-top:10px;border-top:1px solid var(--line);padding-top:6px}
+  .chap summary{font-size:14px;color:var(--muted);cursor:pointer;list-style:none}
+  .chap summary::-webkit-details-marker{display:none}
+  .chap .sec{font-size:13px;letter-spacing:.08em;color:var(--muted);margin:10px 0 2px}
+  .chap button{display:flex;gap:10px;width:100%;text-align:left;font:inherit;font-size:15px;line-height:1.5;padding:6px 4px;border:0;border-radius:8px;background:none;color:var(--ink);cursor:pointer}
+  .chap button:hover,.chap button.now{background:var(--chip)}
+  .chap .t{flex:none;width:44px;color:var(--accent);font-variant-numeric:tabular-nums;font-size:14px;padding-top:1px}
+  .playhere{font:inherit;font-size:13px;margin-left:8px;padding:1px 9px;border-radius:999px;border:1px solid var(--accent);background:none;color:var(--accent);cursor:pointer;vertical-align:middle;white-space:nowrap}
+  .playhere:hover{background:var(--accent);color:#fff}
   .toc{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;margin:0 -16px;padding-left:16px;scrollbar-width:none}
   .toc a{flex:none;font-size:14px;padding:5px 12px;border-radius:999px;background:var(--chip);color:var(--ink);text-decoration:none;border:1px solid var(--line)}
   article h1{font-size:26px;line-height:1.35;margin:22px 0 6px}
@@ -96,6 +105,7 @@
     <div id="audio" class="audio" hidden>
       <audio id="player" controls preload="none"></audio>
       <div class="speeds" id="speeds"></div>
+      <details class="chap" id="chap" hidden><summary>▸ 章节目录（点一下从那里开始听）</summary><div id="chapList"></div></details>
     </div>
     <nav class="toc" id="toc"></nav>
     <article id="doc"></article>
@@ -145,7 +155,37 @@ async function loadIssue(day){
   $('newer').textContent=nw?'← '+fmt(nw.date):'';$('newer').href=nw?'#'+nw.date:'#';
   $('older').textContent=od?fmt(od.date)+' →':'';$('older').href=od?'#'+od.date:'#';
   pick.value=day;window.scrollTo(0,0);
+  loadChapters(day,e);
 }
+
+
+const mmss=t=>{t=Math.floor(t);return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
+let CH=[];
+function seek(t){player.currentTime=t;player.playbackRate=rate;player.play().catch(()=>{})}
+async function loadChapters(day,e){
+  const box=$('chap'),list=$('chapList');CH=[];list.innerHTML='';box.hidden=true;
+  doc.querySelectorAll('.playhere').forEach(b=>b.remove());
+  if(!e||!e.audio)return;
+  try{CH=await (await fetch('episodes/'+day+'.chapters.json',{cache:'no-cache'})).json()}catch(_){return}
+  if(!Array.isArray(CH)||!CH.length)return;
+  let html='';
+  CH.forEach((c,k)=>{
+    if(c.kind==='section')html+=`<div class="sec">${esc(c.title)}</div>`;
+    else if(c.kind==='item')html+=`<button data-k="${k}"><span class="t">${mmss(c.t)}</span><span>${esc(c.title)}</span></button>`;
+  });
+  list.innerHTML=html;box.hidden=false;
+  list.querySelectorAll('button').forEach(b=>b.onclick=()=>seek(CH[+b.dataset.k].t));
+  // 正文里每条标题旁加「从这里听」
+  const items=CH.filter(c=>c.kind==='item');
+  const boards=new Set(['阅读与文学','AI 与技术社会','社会与人心','身心与科学随笔','身心与生活随笔','影视与改编','采访与演讲']);
+  const heads=[...doc.querySelectorAll('h3,h4')].filter(h=>!(h.tagName==='H3'&&boards.has(h.textContent.trim())));
+  heads.forEach((h,k)=>{const c=items[k];if(!c)return;const b=document.createElement('button');b.className='playhere';b.textContent='▶ '+mmss(c.t);b.title='从这里开始听';b.onclick=()=>seek(c.t);h.appendChild(b)});
+}
+player.addEventListener('timeupdate',()=>{
+  if(!CH.length)return;const t=player.currentTime;let cur=-1;
+  CH.forEach((c,k)=>{if(c.kind==='item'&&c.t<=t+0.3)cur=k});
+  $('chapList').querySelectorAll('button').forEach(b=>b.classList.toggle('now',+b.dataset.k===cur));
+});
 
 function route(){
   const day=location.hash.slice(1);

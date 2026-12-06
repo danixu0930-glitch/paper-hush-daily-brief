@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q edge-tts markdown
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q edge-tts markdown mutagen
       - name: 试听样本
         if: ${{ github.event.inputs.samples == 'yes' }}
         run: |
@@ -33,7 +33,7 @@ jobs:
           for md in briefs/*.md; do
             day=$(basename $md .md)
             if [[ "$day" < "$(cat tools/audio_from.txt)" ]]; then continue; fi
-            h=$( (cat $md tools/voice.txt) | sha1sum | cut -c1-12)
+            h=$( (cat $md tools/voice.txt tools/edge_synth.py tools/md2script.py) | sha1sum | cut -c1-12)
             if [ -f episodes/$day.mp3 ] && [ "$(cat episodes/$day.hash 2>/dev/null)" = "$h" ]; then continue; fi
             python3 tools/md2script.py $day
             python3 tools/edge_synth.py episodes/$day.txt episodes/$day.mp3
