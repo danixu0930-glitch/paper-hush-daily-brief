@@ -86,23 +86,13 @@
 - 三个部分都没有新内容时：不写简报、不做音频、不推送，结束。
 - 最终回复末尾附阅读页链接 https://danixu0930-glitch.github.io/paper-hush-daily-brief/
 
-## 音频与发布（全部在 Linux 工作区里做）
+## 发布（音频由 GitHub Actions 自动生成）
 
-1. 准备环境：
-   ```
-   pip install --break-system-packages -q sherpa-onnx soundfile
-   mkdir -p /home/claude/models && cd /home/claude/models
-   curl -sSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2 | tar xj
-   curl -sSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-paraformer-zh-small-2024-03-09.tar.bz2 | tar xj
-   ```
-2. 朗读稿：把当天简报全文逐字转成朗读稿 `episodes/YYYY-MM-DD.txt`（UTF-8）。开头一行「纸间选题简报，YYYY年M月D日。」，结尾一行「今天的简报就到这里。」。只去掉读不出的排版符号（Markdown 标题符、加粗、链接），不改词、不删句；小节和板块名写成口语句子（如「第二部分，英文深度文章。」「板块一，阅读与文学。」）；出处写成「出处：……，作者……。」。这个文件同时作为播客 App 里的单集简介。
-3. 合成：`python3 tools/synth.py episodes/YYYY-MM-DD.txt /tmp/ep.wav`（语速 0.85，长句自动拆短）。
-4. 质检：`python3 tools/qc.py /tmp/ep.wav episodes/YYYY-MM-DD.txt` → 输出 JSON。PASS 条件：similarity > 0.8 且 extra_repeats < 3。FAIL 时重新合成最多两次（可把出问题的长句手动拆短）；仍 FAIL 就不发音频，只推送文字（见第 7 步说明）。
-5. 编码：`ffmpeg -y -loglevel error -i /tmp/ep.wav -ac 1 -ar 44100 -b:a 96k episodes/YYYY-MM-DD.mp3`
-6. 更新订阅：`python3 tools/build_feed.py`（自动扫描 episodes/*.mp3，保留所有往期，不要删除旧单集）。
-7. 把简报存为 `briefs/YYYY-MM-DD.md`（阅读页 index.html 会读取它，并由 build_feed.py 写入 briefs/index.json）。格式照 briefs/2026-12-06.md：`# 纸间选题简报 · YYYY-MM-DD`；`## 一、播客新书目` 等三个小节；板块用 `###`；每条播客用 `###` 标题 + `**书目：**` 行；每篇文章用 `####` 标题 + `*出处 · 作者*` 行 + 介绍段 + `[阅读原文](URL)`。先写这个文件，再运行第 6 步 build_feed.py。更新两个 state 文件。
-   阅读页地址：https://danixu0930-glitch.github.io/paper-hush-daily-brief/ ；音频 QC 失败时也照样保存简报并运行 build_feed.py，阅读页会显示无音频的版本。
-8. 提交并推送到 main：`git add -A && git commit -m "YYYY-MM-DD 选题简报"`，再 `git -c push.negotiate=true push origin main`。推送后 GitHub Pages 约 1–2 分钟内更新，订阅地址 https://danixu0930-glitch.github.io/paper-hush-daily-brief/feed.xml 。
-9. 运行结束时的最终回复：简报全文（Markdown），末尾一行说明播客是否已更新（含 QC 结果）。若音频 QC 失败或合成失败，明确说明今日只有文字版。
+1. 把简报写成 `briefs/YYYY-MM-DD.md`（日期用美国太平洋时间当天）。格式照 briefs/2026-12-06.md：`# 纸间选题简报 · YYYY-MM-DD`；`## 一、播客新书目` / `## 二、英文深度文章` / `## 三、中文深度内容`；板块用 `###`（名称只能是：阅读与文学、AI 与技术社会、社会与人心、身心与科学随笔、身心与生活随笔）；每条播客用 `### 节目名 · 期数标题` + `**书目：**` 行 + 介绍段；每篇文章用 `#### 标题` + `*出处 · 作者*` 行 + 介绍段 + `[阅读原文](URL)`。
+2. 更新 `state/podcast-seen.json` 和 `state/press-articles-seen.json`。
+3. `git add -A && git commit -m "YYYY-MM-DD 选题简报"`，再 `git -c push.negotiate=true push origin main`。
+4. 推送后仓库里的 GitHub Actions（.github/workflows/audio.yml）会自动：把简报转成朗读稿（tools/md2script.py）→ 用微软神经语音男声「云扬」合成（tools/edge_synth.py，自带语速检查）→ 更新 feed.xml 与阅读页索引 → 提交并重建 Pages。整个过程约 3–5 分钟，不需要在本会话里合成音频，也不要在本会话里运行 tools/synth.py / tools/qc.py（旧方案，已停用）。
+5. 推送后可等 5 分钟，用 `gh api repos/danixu0930-glitch/paper-hush-daily-brief/actions/runs --jq '.workflow_runs[0] | .name+" "+.status+" "+(.conclusion//"")'` 查看「生成朗读音频」是否 success；失败就在最终回复里说明今天只有文字版。
+6. 运行结束时的最终回复：简报全文（Markdown），末尾一行写音频是否生成成功，并附阅读页 https://danixu0930-glitch.github.io/paper-hush-daily-brief/ 。
 
-不要改声音、不要换引擎去绕过质检失败。
+换声音：改 tools/voice.txt（例如 zh-CN-YunxiNeural）并推送，Actions 会重新合成。
