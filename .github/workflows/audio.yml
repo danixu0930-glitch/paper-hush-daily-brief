@@ -2,7 +2,7 @@ name: 生成朗读音频
 on:
   push:
     branches: [main]
-    paths: ["briefs/*.md", "tools/voice.txt", "tools/edge_synth.py", "tools/md2script.py", ".github/workflows/audio.yml"]
+    paths: ["briefs/*.md", "tools/voice.txt", "tools/edge_synth.py", "tools/md2script.py", "tools/audio_from.txt", ".github/workflows/audio.yml"]
   workflow_dispatch:
     inputs:
       samples:
