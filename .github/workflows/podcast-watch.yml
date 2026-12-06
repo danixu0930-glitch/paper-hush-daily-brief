@@ -1,0 +1,22 @@
+name: 订阅播客更新监控
+on:
+  schedule:
+    - cron: "40 12 * * *"   # 太平洋时间约 4:40（冬令时），早于每日简报任务
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: podcast-watch, cancel-in-progress: false }
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/podcast_watch.py
+      - name: 提交结果
+        run: |
+          git config user.name "paper-hush-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add podcasts
+          git diff --cached --quiet && exit 0
+          git commit -m "订阅播客更新 $(TZ=America/Los_Angeles date +%F) [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

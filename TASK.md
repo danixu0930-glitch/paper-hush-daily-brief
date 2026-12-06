@@ -48,6 +48,16 @@
 
 汇报范围（用户 2026-12-06 要求）：这 21 档都是用户本身感兴趣的节目，凡有新单集都要进简报，不管有没有提到书。每条写：节目名、期数标题、这期聊了什么（嘉宾是谁、主要话题、有意思的观点或故事）。有书就加一行书目：从标题和 show notes 提取书名（作者），读书类节目主题本身通常就是书，访谈类看嘉宾著作和延伸阅读，英文书名保留原名；没有书就不写书目行。广告、赞助、时间轴不用写。
 
+## 第四部分：订阅播客速览（用户 2026-12-06 新增）
+
+用户在小宇宙订阅的 60 多档播客，清单在 `podcasts/subscriptions.txt`。GitHub Actions（.github/workflows/podcast-watch.yml）每天太平洋时间约 4:40 先跑一遍，把过去一天的新单集写进 `podcasts/updates/YYYY-MM-DD.json`（git pull 后读当天的文件；没有当天文件就读最新的一个，并只取 published 在过去 36 小时内的）。
+
+写法：放在简报最后，标题 `## 四、订阅播客速览`。每档有更新的节目一段，格式 `**节目名**《单集标题》：一两句话，40–80 字，说清这期聊什么、嘉宾是谁`。依据 JSON 里的 description（show notes）写，不用再去搜。比第一部分短得多，不写书目行、不展开观点。同一档节目一天出多期就合成一段。已经在「一、播客更新」里写过的节目不再重复。广告、带货、纯预告、会员专享片段可以略过。没有任何更新就不写这一节。
+
+JSON 里 problems 列出的节目（找不到或抓取失败）不用写进简报；如果连续几天同一档出问题，在最终回复里提一句，让用户补 RSS 地址（在 subscriptions.txt 里该行写成 `节目名 | https://rss地址` 或 `节目名 | id苹果ID`）。
+
+「一、播客更新」到「三、中文深度内容」都没内容、但速览有更新时，也照常出简报。
+
 ## 第二部分：英文深度文章（10–14 篇是上限，不是指标，宁缺毋滥）
 
 核心 outlet（不限于）：The Atlantic、The New Yorker、NYT（Books/Magazine/Opinion/Well）、The Guardian（Long Read/Books）、The Times、WSJ、Washington Post、LRB、Literary Hub、The Spectator、New York Magazine、The Economist（文化书评）、BBC、Wired Ideas、MIT Technology Review、Aeon、Noema、Boston Review、1843、Harper's、The Point、The Paris Review。演讲、播客访谈单集、纪录片配套长文也可入选，注明形式。
@@ -91,12 +101,12 @@ E、F 与其他板块一样宁缺毋滥，当天没有对味的就不出。
 - 播客：每个有更新的节目都写。播客名、期数标题；有书才加书名（作者）行；再 2–4 句约 80–150 字：这期讲了什么（嘉宾、话题、具体的观点或故事），有书就说书的主要内容。
 - 文章：原标题（英文附中文译名）、出处+作者，再一段约 200–300 字（用户 2026-12-06 要求：尽量把内容解释清楚，可以适当加长），含背景、内容（具体的人、事、数字、例子）、看点（与选题的关系，没有就只写阅读价值，不硬掰）。
 - 转述必须用自己的话，不大段照抄原文。
-- 三个部分都没有新内容时：不写简报、不做音频、不推送，结束。
+- 四个部分都没有新内容时：不写简报、不做音频、不推送，结束。
 - 最终回复末尾附阅读页链接 https://danixu0930-glitch.github.io/paper-hush-daily-brief/
 
 ## 发布（音频由 GitHub Actions 自动生成）
 
-1. 把简报写成 `briefs/YYYY-MM-DD.md`（日期用美国太平洋时间当天）。格式照 briefs/2026-12-06.md：`# 纸间选题简报 · YYYY-MM-DD`；`## 一、播客更新` / `## 二、英文深度文章` / `## 三、中文深度内容`；板块用 `###`（名称只能是：阅读与文学、AI 与技术社会、社会与人心、身心与科学随笔、身心与生活随笔、影视与改编、采访与演讲）；每条播客用 `### 节目名 · 期数标题` +（有书时）`**书目：**` 行 + 介绍段；每篇文章用 `#### 标题` + `*出处 · 作者*` 行 + 介绍段 + `[阅读原文](URL)`。
+1. 把简报写成 `briefs/YYYY-MM-DD.md`（日期用美国太平洋时间当天）。格式照 briefs/2026-12-06.md：`# 纸间选题简报 · YYYY-MM-DD`；`## 一、播客更新` / `## 二、英文深度文章` / `## 三、中文深度内容` / `## 四、订阅播客速览`（有才写）；板块用 `###`（名称只能是：阅读与文学、AI 与技术社会、社会与人心、身心与科学随笔、身心与生活随笔、影视与改编、采访与演讲）；每条播客用 `### 节目名 · 期数标题` +（有书时）`**书目：**` 行 + 介绍段；每篇文章用 `#### 标题` + `*出处 · 作者*` 行 + 介绍段 + `[阅读原文](URL)`。
 2. 更新 `state/podcast-seen.json` 和 `state/press-articles-seen.json`。
 3. `git add -A && git commit -m "YYYY-MM-DD 选题简报"`，再 `git -c push.negotiate=true push origin main`。
 4. 推送后仓库里的 GitHub Actions（.github/workflows/audio.yml）会自动：把简报转成朗读稿（tools/md2script.py）→ 用微软神经语音女声「晓晓」合成（tools/edge_synth.py，自带语速检查）→ 更新 feed.xml 与阅读页索引 → 提交并重建 Pages。整个过程约 3–5 分钟，不需要在本会话里合成音频，也不要在本会话里运行 tools/synth.py / tools/qc.py（旧方案，已停用）。
