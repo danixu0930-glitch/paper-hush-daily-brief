@@ -1,0 +1,37 @@
+# 用法: python3 build_feed.py  —— 扫描 episodes/*.mp3 与同名 .txt（简介），生成 feed.xml
+import glob, os, subprocess, datetime, html
+BASE="https://danixu0930-glitch.github.io/paper-hush-daily-brief/"
+here=os.path.dirname(os.path.abspath(__file__))
+items=[]
+for mp3 in sorted(glob.glob(f"{here}/episodes/*.mp3"),reverse=True):
+    day=os.path.basename(mp3)[:-4]
+    dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",mp3]).decode())
+    txt=mp3[:-4]+".txt"; desc=open(txt,encoding="utf-8").read().strip() if os.path.exists(txt) else "当日简报全文朗读。"
+    d=datetime.datetime.strptime(day,"%Y-%m-%d").replace(hour=17)
+    items.append(f"""  <item>
+    <title>{day} 选题简报</title>
+    <description>{html.escape(desc)}</description>
+    <enclosure url="{BASE}episodes/{day}.mp3" length="{os.path.getsize(mp3)}" type="audio/mpeg"/>
+    <guid isPermaLink="false">paperhush-{day}</guid>
+    <pubDate>{d.strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate>
+    <itunes:duration>{int(dur)}</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>""")
+feed=f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>纸间 Paper Hush · 每日选题简报</title>
+  <link>{BASE}</link>
+  <atom:link href="{BASE}feed.xml" rel="self" type="application/rss+xml"/>
+  <language>zh-cn</language>
+  <description>播客书目与中英文深度文章的每日选题简报，全文朗读版。私人订阅用。</description>
+  <itunes:author>纸间 Paper Hush</itunes:author>
+  <itunes:image href="{BASE}cover.jpg"/>
+  <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+{chr(10).join(items)}
+</channel>
+</rss>
+"""
+open(f"{here}/feed.xml","w",encoding="utf-8").write(feed); print("episodes:",len(items))

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>纸间 Paper Hush · 每日选题简报</title>
+  <link>https://danixu0930-glitch.github.io/paper-hush-daily-brief/</link>
+  <atom:link href="https://danixu0930-glitch.github.io/paper-hush-daily-brief/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>zh-cn</language>
+  <description>播客书目与中英文深度文章的每日选题简报，全文朗读版。私人订阅用。</description>
+  <itunes:author>纸间 Paper Hush</itunes:author>
+  <itunes:image href="https://danixu0930-glitch.github.io/paper-hush-daily-brief/cover.jpg"/>
+  <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>2026-12-06 选题简报</title>
+    <description>播客：曲柄睿《岁以百年》、刘诗古《川流不息》、《时髦的空话》、吴丹《我来自己说》、虚实之间情绪专题、Gaitskill 读 Cheever。英文：瑞士阅读调查、石黑一雄访谈、凯恩奖 AI 风波、What was coding、恐慌阶层家长、癫痫与自我、精神疾病是否普遍。中文：丹尼斯·周专访、李修文、《罗摩衍那》汉译史、恨海情天。</description>
+    <enclosure url="https://danixu0930-glitch.github.io/paper-hush-daily-brief/episodes/2026-12-06.mp3" length="10647973" type="audio/mpeg"/>
+    <guid isPermaLink="false">paperhush-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>887</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
