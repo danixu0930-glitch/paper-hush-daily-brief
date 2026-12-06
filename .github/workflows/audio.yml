@@ -22,8 +22,8 @@ jobs:
         if: ${{ github.event.inputs.samples == 'yes' }}
         run: |
           mkdir -p samples
-          head -8 episodes/2026-12-06.txt > /tmp/s.txt
-          for v in zh-CN-YunyangNeural zh-CN-YunxiNeural zh-CN-YunjianNeural; do
+          sed -n "2,5p;20,22p" episodes/2026-12-06.txt > /tmp/s.txt
+          for v in zh-CN-YunxiNeural zh-TW-YunJheNeural zh-CN-YunjianNeural zh-CN-YunyiMultilingualNeural zh-CN-XiaoxiaoNeural; do
             python3 tools/edge_synth.py /tmp/s.txt samples/$v.mp3 $v || echo "skip $v"
           done
       - name: 合成新简报
