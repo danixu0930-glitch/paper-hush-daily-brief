@@ -13,7 +13,7 @@ for line in md.splitlines():
         t=re.sub(r"^## ","",s); t=re.sub(r"^([一二三四五六七八九十]+)、",r"第\1部分，",t); out.append(t+"。"); bn=0; continue
     if s.startswith("### ") and not s.startswith("#### "):
         t=s[4:]
-        if t in ("阅读与文学","AI 与技术社会","社会与人心","身心与科学随笔","身心与生活随笔"):
+        if t in ("阅读与文学","AI 与技术社会","社会与人心","身心与科学随笔","身心与生活随笔","影视与改编","采访与演讲"):
             out.append(f"板块{cn[bn]}，{t}。"); bn+=1; continue
         out.append(re.sub(r"\s*·\s*","，",t).rstrip("。？")+("？" if t.endswith("？") else "。")); continue
     if s.startswith("#### "): t=s[5:]; out.append(t if t[-1] in "。？！?" else t+"。"); continue
