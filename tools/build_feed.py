@@ -1,7 +1,7 @@
 # 用法: python3 build_feed.py  —— 扫描 episodes/*.mp3 与同名 .txt（简介），生成 feed.xml
 import glob, os, subprocess, datetime, html
 BASE="https://danixu0930-glitch.github.io/paper-hush-daily-brief/"
-here=os.path.dirname(os.path.abspath(__file__))
+here=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 items=[]
 for mp3 in sorted(glob.glob(f"{here}/episodes/*.mp3"),reverse=True):
     day=os.path.basename(mp3)[:-4]
