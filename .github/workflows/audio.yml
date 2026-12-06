@@ -1,0 +1,48 @@
+name: 生成朗读音频
+on:
+  push:
+    branches: [main]
+    paths: ["briefs/*.md", "tools/voice.txt", "tools/edge_synth.py", "tools/md2script.py", ".github/workflows/audio.yml"]
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: "只生成试听样本（填 yes）"
+        default: "no"
+permissions:
+  contents: write
+  pages: write
+concurrency: { group: audio, cancel-in-progress: false }
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q edge-tts markdown
+      - name: 试听样本
+        if: ${{ github.event.inputs.samples == 'yes' }}
+        run: |
+          mkdir -p samples
+          head -8 episodes/2026-12-06.txt > /tmp/s.txt
+          for v in zh-CN-YunyangNeural zh-CN-YunxiNeural zh-CN-YunjianNeural; do
+            python3 tools/edge_synth.py /tmp/s.txt samples/$v.mp3 $v || echo "skip $v"
+          done
+      - name: 合成新简报
+        if: ${{ github.event.inputs.samples != 'yes' }}
+        run: |
+          for md in briefs/*.md; do
+            day=$(basename $md .md)
+            h=$( (cat $md tools/voice.txt) | sha1sum | cut -c1-12)
+            if [ -f episodes/$day.mp3 ] && [ "$(cat episodes/$day.hash 2>/dev/null)" = "$h" ]; then continue; fi
+            python3 tools/md2script.py $day
+            python3 tools/edge_synth.py episodes/$day.txt episodes/$day.mp3
+            echo $h > episodes/$day.hash
+          done
+          python3 tools/build_feed.py
+      - name: 提交
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -m "朗读音频更新"; git push; }
+      - name: 触发 Pages 重建
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds || true
