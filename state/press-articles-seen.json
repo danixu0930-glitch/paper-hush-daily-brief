@@ -1,13 +1,1849 @@
-{"articles": {
- "https://www.horizons-mag.ch/2026/12/03/the-book-isnt-dead-long-live-books/": {"title":"The book isn't dead. Long live books!","outlet":"Horizons","date":"2026-12-03"},
- "ezra-klein-show:kazuo-ishiguro-2026-12-01": {"title":"My Favorite Novel About A.I. Isn't Really About A.I.","outlet":"The Ezra Klein Show","date":"2026-12-01"},
- "https://npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic": {"title":"A Zimbabwean writer won a prestigious literary award, then came the AI allegations","outlet":"NPR","date":"2026-12-05"},
- "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too": {"title":"What was coding?","outlet":"Aeon","date":"2026-12-01"},
- "https://www.newyorker.com/culture/the-weekend-essay/confessions-of-a-panicking-class-parent": {"title":"Confessions of a Panicking-Class Parent","outlet":"The New Yorker","date":"2026-12-05"},
- "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind": {"title":"When I vanished","outlet":"Aeon","date":"2026-12-04"},
- "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific": {"title":"Is mental illness universal?","outlet":"Aeon","date":"2026-11-24"},
- "https://www.jiemian.com/article/15378543.html": {"title":"当英语世界不再相信小说，中国作家还在讲故事｜专访","outlet":"界面文化","date":"2026-11-27"},
- "https://www.chinawriter.com.cn/n1/2026/1203/c405057-40844888.html": {"title":"李修文：重新出发的小说家，把他所有的颠沛整合成了一场戏","outlet":"澎湃新闻","date":"2026-12-03"},
- "https://thepaper.cn/newsDetail_forward_34489963": {"title":"客从远方来：《罗摩衍那》在汉文世界的一千七百年","outlet":"澎湃新闻·思想市场","date":"2026-12-06"},
- "https://www.chinawriter.com.cn/n1/2026/1203/c407521-40845265.html": {"title":"从“孽海情天”到“恨海情天”，现代人的情感模式发生了怎样的转变","outlet":"澎湃新闻·思想市场","date":"2026-12-03"}
-}}
+{
+ "articles": {
+  "https://www.horizons-mag.ch/2026/12/03/the-book-isnt-dead-long-live-books/": {
+   "title": "The book isn't dead. Long live books!",
+   "outlet": "Horizons",
+   "date": "2026-12-03"
+  },
+  "ezra-klein-show:kazuo-ishiguro-2026-12-01": {
+   "title": "My Favorite Novel About A.I. Isn't Really About A.I.",
+   "outlet": "The Ezra Klein Show",
+   "date": "2026-12-01"
+  },
+  "https://npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic": {
+   "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+   "outlet": "NPR",
+   "date": "2026-12-05"
+  },
+  "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too": {
+   "title": "《编程早于代码，AI 之后仍会存续》Programming existed before code. It will survive AI too",
+   "outlet": "Aeon",
+   "date": "2026-12-01"
+  },
+  "https://www.newyorker.com/culture/the-weekend-essay/confessions-of-a-panicking-class-parent": {
+   "title": "Confessions of a Panicking-Class Parent",
+   "outlet": "The New Yorker",
+   "date": "2026-12-05"
+  },
+  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind": {
+   "title": "当“我”消失时——变异意识状态揭示心智的形状",
+   "outlet": "Aeon",
+   "date": "2026-12-04"
+  },
+  "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific": {
+   "title": "Is mental illness universal?",
+   "outlet": "Aeon",
+   "date": "2026-11-24"
+  },
+  "https://www.jiemian.com/article/15378543.html": {
+   "title": "当英语世界不再相信小说，中国作家还在讲故事｜专访",
+   "outlet": "界面文化",
+   "date": "2026-11-27"
+  },
+  "https://www.chinawriter.com.cn/n1/2026/1203/c405057-40844888.html": {
+   "title": "李修文：重新出发的小说家，把他所有的颠沛整合成了一场戏",
+   "outlet": "澎湃新闻",
+   "date": "2026-12-03"
+  },
+  "https://thepaper.cn/newsDetail_forward_34489963": {
+   "title": "客从远方来：《罗摩衍那》在汉文世界的一千七百年",
+   "outlet": "澎湃新闻·思想市场",
+   "date": "2026-12-06"
+  },
+  "https://www.chinawriter.com.cn/n1/2026/1203/c407521-40845265.html": {
+   "title": "从“孽海情天”到“恨海情天”，现代人的情感模式发生了怎样的转变",
+   "outlet": "澎湃新闻·思想市场",
+   "date": "2026-12-03"
+  },
+  "https://lareviewofbooks.org/article/new-dark-ages-post-literate-society-james-marriott/": {
+   "title": "Facing a Postliterate Future",
+   "outlet": "Los Angeles Review of Books",
+   "date": "2026-10-05"
+  },
+  "https://theamericanscholar.org/losing-the-thread/": {
+   "title": "Losing the Thread",
+   "outlet": "The American Scholar",
+   "date": "2026-10-15"
+  },
+  "https://lithub.com/on-the-rise-and-fall-of-publishings-make-book/": {
+   "title": "On the Rise and Fall of Publishing's \"Make Book\"",
+   "outlet": "Literary Hub",
+   "date": "2026-10-28"
+  },
+  "https://www.wsj.com/lifestyle/harvard-class-humanities-32e06366": {
+   "title": "The Brutal Harvard Class That Suddenly Everyone Wants to Take",
+   "outlet": "Wall Street Journal",
+   "date": "2026-10-29"
+  },
+  "https://www.thetimes.com/culture/books/article/how-dua-lipa-became-publishings-secret-weapon-c3qxnpg3p": {
+   "title": "How Dua Lipa became publishing's secret weapon",
+   "outlet": "The Times",
+   "date": "2026-10-28"
+  },
+  "https://thebookerprizes.com/the-booker-library/features/david-szalays-booker-prize-year-interview": {
+   "title": "David Szalay's Booker Prize year: 'I'm looking forward to being a writer again'",
+   "outlet": "The Booker Prizes",
+   "date": "2026-10-22"
+  },
+  "https://www.torchliteraryarts.org/post/october-2026-feature-elizabeth-alexander": {
+   "title": "October 2026 Feature: Elizabeth Alexander",
+   "outlet": "Torch Literary Arts",
+   "date": "2026-10-22"
+  },
+  "https://nyti.ms/3Wvbwt6": {
+   "title": "She Trusted ChatGPT With Her Medication Decisions. It Cost Her Everything",
+   "outlet": "The New York Times",
+   "date": "2026-10-28"
+  },
+  "https://aeon.co/essays/living-in-community-is-where-self-illusions-go-to-die": {
+   "title": "Other people",
+   "outlet": "Aeon",
+   "date": "2026-10-22"
+  },
+  "https://www.lrb.co.uk/the-paper/v48/n20/adam-phillips/is-curiosity-good-for-us": {
+   "title": "Is curiosity good for us?",
+   "outlet": "London Review of Books",
+   "date": "2026-11-05"
+  },
+  "https://news.bjd.com.cn/2026/10/27/12008678.shtml": {
+   "title": "“文学是随身携带的故乡”，黎紫书、乔叶等展开对谈",
+   "outlet": "北京日报客户端",
+   "date": "2026-10-27"
+  },
+  "https://ent.scol.com.cn/wh/202610/83341292.html": {
+   "title": "麦家：文学如月光，照见那些不可言说的褶皱",
+   "outlet": "四川在线",
+   "date": "2026-10-17"
+  },
+  "https://ent.scol.com.cn/wh/202610/83348785.html": {
+   "title": "为了“看见”苏轼眼中的赤壁，这位宋代文学专家用AI做了个试验",
+   "outlet": "四川在线",
+   "date": "2026-10-30"
+  },
+  "https://news.creaders.net/china/2026/10/18/3059503.html": {
+   "title": "父母“断供”，中国县城中产天塌了",
+   "outlet": "每日人物",
+   "date": "2026-10-18"
+  },
+  "https://www.huxiu.com/article/4900138.html": {
+   "title": "这届年轻人干净的征信，成了父母能用的最后一笔钱",
+   "outlet": "虎嗅",
+   "date": "2026-10-24"
+  },
+  "https://news.sina.cn/znl/2026-10-18/detail-inivrzvi7743450.d.html": {
+   "title": "新质医声丨专访岳玲：敬老不止衣食无忧，更要做好“心理赡养”",
+   "outlet": "央广网上海频道",
+   "date": "2026-10-18"
+  },
+  "https://talkeasypod.com/min-jin-lee-2026/": {
+   "title": "Min Jin Lee 谈新作《American Hagwon》——Talk Easy 第472期",
+   "outlet": "Talk Easy",
+   "date": "2026-10-25"
+  },
+  "https://aeon.co/essays/why-the-dilettante-is-the-anti-hero-of-our-over-optimised-age": {
+   "title": "In praise of the dilettante",
+   "outlet": "Aeon",
+   "date": "2026-10-30"
+  },
+  "https://www.youtube.com/watch?v=a9_wrHCa464": {
+   "title": "凯特·布兰切特在东京的 Praemium Imperiale 演讲",
+   "outlet": "YouTube",
+   "date": "2026-10-30"
+  },
+  "https://www.technologyreview.com/2026/10/20/1145453/renewing-mens-et-manus/": {
+   "title": "Renewing Mens et Manus",
+   "outlet": "MIT Technology Review",
+   "date": "2026-10-20"
+  },
+  "https://aeon.co/essays/we-need-a-language-to-name-the-grief-that-comes-without-death": {
+   "title": "Love with nowhere to go",
+   "outlet": "Aeon",
+   "date": "2026-10-27"
+  },
+  "https://aeon.co/essays/how-to-use-physics-to-make-sense-of-the-messiness-of-life": {
+   "title": "\"How to use physics to make sense of the messiness of life\"",
+   "outlet": "Aeon",
+   "date": "2026-10-29"
+  },
+  "https://finance.sina.cn/2026-11-01/detail-inixfrft2951174.d.html": {
+   "title": "访谈丨编者王昭言谈〈屯堡·军傩〉新书：在地性自身即是世界性",
+   "outlet": "新浪财经",
+   "date": "2026-11-01"
+  },
+  "https://hznews.hangzhou.com.cn/wenti/content/2026-10/27/content_9355784.htm": {
+   "title": "文学需要一点“抗阻”——第三届〈浙江作家〉金秋笔会在杭州举行",
+   "outlet": "杭州日报",
+   "date": "2026-10-27"
+  },
+  "https://finance.sina.cn/tech/2026-10-14/detail-inivfftc8381566.d.html?vt=4": {
+   "title": "图书不得亏本卖，要有配套措施落实 | 新京报快评",
+   "outlet": "新京报快评",
+   "date": "2026-10-14"
+  },
+  "https://finance.sina.cn/2026-11-01/detail-inixfrft2924859.d.html": {
+   "title": "专访沃尔夫数学奖得主、“小波之母”英格丽·多贝西：全球数学家们确实感到不安，但相信AI不会让数学家退休",
+   "outlet": "澎湃新闻",
+   "date": "2026-11-01"
+  },
+  "https://duvbbs3wnulx5.cloudfront.net/2026/1101/2452295.html": {
+   "title": "1条差评20元？大陆惊现差评师：店主称3天被毁，亏损近20万倒闭",
+   "outlet": "界面新闻、封面新闻",
+   "date": "2026-11-01"
+  },
+  "https://news.creaders.net/china/2026/10/28/3063015.html": {
+   "title": "数据披露：中国“养老多于养小”时代来临",
+   "outlet": "上报",
+   "date": "2026-10-28"
+  },
+  "https://finance.sina.cn/2026-10-29/detail-iniwwiey2868730.d.html": {
+   "title": "快转家庭群！我国4成老人陷入这一困境（老年人“失乐”调查）",
+   "outlet": "科技日报",
+   "date": "2026-10-29"
+  },
+  "https://www.ctee.com.tw/news/20261013700544-430801": {
+   "title": "老人相亲直接问性功能，揭黄昏恋残酷真相：没领证，陪床18年只能退到走廊",
+   "outlet": "工商时报",
+   "date": "2026-10-13"
+  },
+  "https://languagemagazine.com/2026/11/02/on-the-decline-in-reading/": {
+   "title": "From Learning to Read to Loving to Read: Rethinking the Future of Publishing",
+   "outlet": "Language Magazine",
+   "date": "2026-11-02"
+  },
+  "https://culturedmag.com/article/2026/11/02/literature-louise-kennedy-stations-novel-interview/": {
+   "title": "'Stations' Author Louise Kennedy on the Ending That's Sure to Divide Literary Circles",
+   "outlet": "Cultured",
+   "date": "2026-11-02"
+  },
+  "https://lithub.com/10-great-nonfiction-titles-to-read-in-november/": {
+   "title": "10 Great Nonfiction Titles to Read in November",
+   "outlet": "Literary Hub",
+   "date": "2026-11-02"
+  },
+  "https://lithub.com/building-a-community-of-imposters-what-it-means-to-be-a-literary-translator-today/": {
+   "title": "Building a Community of Imposters: What It Means To Be a Literary Translator Today",
+   "outlet": "Literary Hub",
+   "date": "2026-10-28"
+  },
+  "https://www.nybooks.com/online/2026/11/03/oysters-high-and-low/": {
+   "title": "Oysters High and Low",
+   "outlet": "The New York Review of Books",
+   "date": "2026-11-03"
+  },
+  "https://www.technologyreview.com/2026/11/02/1147846/the-agentic-web-is-here/": {
+   "title": "The agentic web is here",
+   "outlet": "MIT Technology Review",
+   "date": "2026-11-02"
+  },
+  "https://news.bjd.com.cn/2026/11/04/12017829.shtml": {
+   "title": "2026商务印书馆年度双十佳图书发布，《现代汉语大词典》等获评年度荣誉图书",
+   "outlet": "京报网",
+   "date": "2026-11-04"
+  },
+  "http://news.enorth.com.cn/system/2026/11/04/059958325.shtml": {
+   "title": "五大名刊名编在津开讲 为文学新人送来“及时雨”",
+   "outlet": "北方网",
+   "date": "2026-11-04"
+  },
+  "https://news.readmoo.com/2026/10/30/dianxin2026/": {
+   "title": "最重要的习惯是大量喝水，写作时间愈长喝愈多──专访11月店长典心",
+   "outlet": "Readmoo 阅读最前线",
+   "date": "2026-10-30"
+  },
+  "https://finance.sina.cn/2026-10-15/detail-inivhyaq1449164.d.html": {
+   "title": "湃书单｜上海书评编辑们在读的12本书",
+   "outlet": "澎湃",
+   "date": "2026-10-15"
+  },
+  "https://www.woshipm.com/ai/6482745.html": {
+   "title": "单日 5606 本新书：AI 正在淹没网文供给端",
+   "outlet": "人人都是产品经理",
+   "date": "2026-10-22"
+  },
+  "https://digest.creaders.net/2026/10/29/3063726.html": {
+   "title": "为什么机器人养老是一场幻梦？",
+   "outlet": "人物",
+   "date": "2026-10-29"
+  },
+  "https://www.realclearbooks.com/2026/11/04/the_time_is_right_for_a_great_books_revival_1214977.html": {
+   "title": "The Time Is Right for a 'Great Books' Revival",
+   "outlet": "The Atlantic",
+   "date": "2026-11-02"
+  },
+  "https://www.theguardian.com/commentisfree/2026/oct/29/british-library-reading-rooms-co-working-space-national-library": {
+   "title": "If British Library reading rooms become 'co-working spaces', what, exactly, is a national library for?",
+   "outlet": "The Guardian",
+   "date": "2026-10-29"
+  },
+  "https://mylistingo.com/elif-shafak-on-depression-exile-and-her-new-flaubert-novel/": {
+   "title": "'Is there any value in writing a story in a time of chaos?': novelist Elif Shafak on her creative crisis",
+   "outlet": "The Guardian",
+   "date": "2026-10-17"
+  },
+  "https://www.zibbyowens.com/p/kit-de-waal-on-lifes-modest-dreams-b59": {
+   "title": "Kit de Waal on Life's Modest Dreams and the Magic of the Plot",
+   "outlet": "Zibby Owens 播客访谈",
+   "date": "2026-11-04"
+  },
+  "https://kby.za.net/2026/11/01/opinion-could-a-i-be-conscious-its-definitely-possible-the-new-york-times/": {
+   "title": "Could A.I. Be Conscious? It's Definitely Possible",
+   "outlet": "The New York Times",
+   "date": "2026-11-01"
+  },
+  "https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/": {
+   "title": "Texas was the new epicenter of the AI data center buildout. That might be kaput.",
+   "outlet": "MIT Technology Review",
+   "date": "2026-11-04"
+  },
+  "https://aeon.co/videos/meet-the-invisible-workers-who-teach-self-driving-cars-to-see": {
+   "title": "Their Eyes",
+   "outlet": "Aeon Videos",
+   "date": "2026-11-05"
+  },
+  "https://www.economist.com/culture/2026/11/05/is-childlessness-contagious": {
+   "title": "Is childlessness contagious?",
+   "outlet": "The Economist",
+   "date": "2026-11-05"
+  },
+  "https://aeon.co/essays/welcome-to-the-mixed-up-joyful-world-of-audhd": {
+   "title": "Welcome to the mixed-up, joyful world of AuDHD",
+   "outlet": "Aeon",
+   "date": "2026-11-05"
+  },
+  "https://www.nytimes.com/2026/11/02/science/animals-grief-death.html": {
+   "title": "Do Animals Grieve?",
+   "outlet": "The New York Times",
+   "date": "2026-11-02"
+  },
+  "https://ent.scol.com.cn/wh/202610/83342754.html": {
+   "title": "\"测绘\"春秋人的形象 李敬泽携新作《破空：春秋异客传》来蓉",
+   "outlet": "四川在线",
+   "date": "2026-10-20"
+  },
+  "https://meet.eslite.com/tw/tc/article/202610020004": {
+   "title": "天亮以前，再寫一句——專訪日本作家湊佳苗談《曉星》",
+   "outlet": "誠品",
+   "date": "2026-10-30"
+  },
+  "https://news.bjd.com.cn/2026/11/03/12016956.shtml": {
+   "title": "李昕新作《本色杨振宁：我所知道的故事》出版",
+   "outlet": "京报网",
+   "date": "2026-11-03"
+  },
+  "https://molihua.org/mh-3786298/": {
+   "title": "李翊云纽约谈新作 以音乐探问生命与失落",
+   "outlet": "世界新闻网",
+   "date": "2026-10-24"
+  },
+  "https://hk.ulifestyle.com.hk/topic/detail/20116883/y世代成最不快樂群體-議員倡補貼-稅務優惠救精神健康-局方2500字回應惹無奈": {
+   "title": "Y世代成最不快樂群體！議員倡補貼/稅務優惠救精神健康 局方2500字回應惹無奈",
+   "outlet": "UHK 港生活",
+   "date": "2026-11-05"
+  },
+  "https://www.thetimes.com/world/europe/article/philippe-jaenada-wins-goncourt-prize-ai-jxxzkjsk7": {
+   "title": "I used AI to play with readers, says winner of top literary prize",
+   "outlet": "The Times",
+   "date": "2026-11-05"
+  },
+  "https://www.lrb.co.uk/the-paper/v48/n20/maureen-n.-mclane/i-would-like-more-gods": {
+   "title": "I would like more gods: Fanny Howe's Disobedience",
+   "outlet": "London Review of Books",
+   "date": "2026-11-05"
+  },
+  "https://www.noemamag.com/building-the-new-equilibrium-economy/": {
+   "title": "Building The New Equilibrium Economy",
+   "outlet": "Noema Magazine",
+   "date": "2026-11-05"
+  },
+  "https://www.noemamag.com/in-praise-of-japans-failure-to-keep-up/": {
+   "title": "In Praise Of Japan's Failure To Keep Up",
+   "outlet": "Noema Magazine",
+   "date": "2026-11-03"
+  },
+  "https://www.lrb.co.uk/the-paper/v48/n20/eyal-weizman/necro-economics": {
+   "title": "Necro-Economics: Death by Algorithm",
+   "outlet": "London Review of Books",
+   "date": "2026-11-05"
+  },
+  "https://www.theguardian.com/commentisfree/2026/nov/03/us-midterms-hard-right-britain-empathy-politics": {
+   "title": "The moral bankruptcy of the right can be defeated",
+   "outlet": "The Guardian",
+   "date": "2026-11-03"
+  },
+  "https://www.wsj.com/arts-culture/books/the-reading-list-for-the-hottest-class-at-harvard-64888ade": {
+   "title": "The Reading List for the Hottest Class at Harvard",
+   "outlet": "Wall Street Journal",
+   "date": "2026-11-06"
+  },
+  "https://www.europesays.com/canada/281051/": {
+   "title": "True North by Paul Theroux review – an American's view of Canada",
+   "outlet": "The Guardian",
+   "date": "2026-11-06"
+  },
+  "https://lithub.com/who-gets-to-write-about-ordinary-life/": {
+   "title": "Who Gets to Write About Ordinary Life?",
+   "outlet": "Literary Hub",
+   "date": "2026-11-06"
+  },
+  "https://www.service95.com/dua-lipa-zadie-smith-book-club-interview": {
+   "title": "Dua & Zadie Smith On 'White Teeth', London Life & Growing Up Between Cultures",
+   "outlet": "Service95 Book Club",
+   "date": "2026-11-03"
+  },
+  "https://www.theguardian.com/news/ng-interactive/2026/nov/05/lab-grown-meat-save-the-world-food-revolution-climate-crisis-food-system": {
+   "title": "Lab-grown meat was supposed to save the world. What happened?",
+   "outlet": "The Guardian",
+   "date": "2026-11-05"
+  },
+  "https://dev.to/delimitter/tau-robotics-runs-a-paid-humanoid-cleaning-service-in-san-francisco-hi5": {
+   "title": "Tau Robotics runs a paid humanoid cleaning service in San Francisco",
+   "outlet": "MIT Technology Review",
+   "date": "2026-11-06"
+  },
+  "https://news.linxi.com.au/news/chinas-hit-podcasts-bring-youth-anxieties-into-view": {
+   "title": "Hit podcasts reveal the angst of China's youth",
+   "outlet": "The Economist",
+   "date": "2026-11-01"
+  },
+  "https://www.economist.com/science-and-technology/2026/11/06/is-grip-strength-a-useful-indicator-of-health": {
+   "title": "Is grip strength a useful indicator of health?",
+   "outlet": "The Economist",
+   "date": "2026-11-06"
+  },
+  "https://aeon.co/essays/why-astrophysics-needs-to-abandon-the-big-questions": {
+   "title": "Why astrophysics needs to abandon the 'Big Questions'",
+   "outlet": "Aeon",
+   "date": "2026-11-06"
+  },
+  "https://www.iconsingapore.com/people/singapore-writers-festival-2026-chinese-writer-liang-hong": {
+   "title": "中国作家梁鸿 新作《要有光》聚焦青少年情绪困境",
+   "outlet": "ICON Singapore",
+   "date": "2026-11-06"
+  },
+  "https://dzrb.dzng.com/general/0/NEWS3782605ETUYZZMXFLFFW": {
+   "title": "周末人物｜刘震云：文学的底色是哲学",
+   "outlet": "大众新闻",
+   "date": "2026-10-29"
+  },
+  "https://www.cqnews.net/web/content_1561336040329658368.html": {
+   "title": "批量\"AI小海\"卖惨博同情带货，哪些\"姨姨妈妈\"容易被收割？",
+   "outlet": "央视新闻客户端／总台中国之声",
+   "date": "2026-10-18"
+  },
+  "https://finance.sina.cn/2026-10-16/detail-inivksmu1527061.d.html": {
+   "title": "部分农村老人过度沉迷 AI 短剧，背后有哪些问题？",
+   "outlet": "半月谈",
+   "date": "2026-10-16"
+  },
+  "https://theinitium.com/20261104-initium-audio-strangers-transnational-left-behind-children/": {
+   "title": "团聚之后，仍是异乡人（端闻音频深谈，28 分 41 秒）",
+   "outlet": "端传媒",
+   "date": "2026-11-04"
+  },
+  "https://drwebdomain.blog/2026/11/08/an-underrated-reason-boys-are-reading-less/": {
+   "title": "An Underrated Reason Boys Are Reading Less",
+   "outlet": "The Atlantic",
+   "date": "2026-11-05"
+  },
+  "https://lithub.com/olivia-laing-on-chronicling-the-world-of-1970s-italian-cinema/": {
+   "title": "Olivia Laing on Chronicling the World of 1970s Italian Cinema",
+   "outlet": "Literary Hub",
+   "date": "2026-11-09"
+  },
+  "https://www.krvs.org/arts-culture/2026-11-05/min-jin-lee-on-american-hagwon-and-why-it-takes-a-decade-to-write-each-novel": {
+   "title": "Min Jin Lee on 'American Hagwon' and why it takes a decade to write each novel",
+   "outlet": "NPR《Fresh Air》",
+   "date": "2026-11-05"
+  },
+  "https://www.lrb.co.uk/the-paper/v48/n20/jordan-kisner/big-dead-rock": {
+   "title": "Big Dead Rock",
+   "outlet": "London Review of Books",
+   "date": "2026-11-05"
+  },
+  "https://www.lrb.co.uk/the-paper/v48/n20/john-kerrigan/zeno-s-tortoise": {
+   "title": "Zeno's Tortoise: Mary Lavin sets the scene",
+   "outlet": "London Review of Books",
+   "date": "2026-11-05"
+  },
+  "https://shows.acast.com/theeconomistbabbage": {
+   "title": "AI eats science 3: artificial researchers",
+   "outlet": "The Economist《Babbage》",
+   "date": "2026-11-04"
+  },
+  "https://intellicurious.com/2026/11/07/the-new-york-times-magazine-nov-8-2026/": {
+   "title": "What Should the Rules for A.I. Companies Actually Be? We Asked the Experts.",
+   "outlet": "The New York Times Magazine",
+   "date": "2026-11-03"
+  },
+  "https://scoopfeeds.com/article/974d4363-24df-5424-9e56-41ca95ef30c3": {
+   "title": "Good Enough for a Tuesday Night",
+   "outlet": "The New Yorker",
+   "date": "2026-11-07"
+  },
+  "https://aeon.co/essays/historical-ideas-of-equality-help-us-imagine-an-equal-world": {
+   "title": "Historical ideas of equality help us imagine an equal world",
+   "outlet": "Aeon",
+   "date": "2026-11-09"
+  },
+  "https://www.thetimes.com/world/asia/article/south-korea-birthrate-incentives-sr230h5p0": {
+   "title": "Has South Korea delivered a blueprint for reviving birthrates?",
+   "outlet": "The Times",
+   "date": "2026-11-08"
+  },
+  "https://www.medboundtimes.com/daily-pulse/why-doctors-in-thailand-fear-kfc-hospital-superstition-study": {
+   "title": "Why Doctors in Thailand Fear KFC",
+   "outlet": "The New York Times",
+   "date": "2026-11-04"
+  },
+  "https://m.dianjunshi.com/articles/daily-18dc78d0ac73.html": {
+   "title": "专访索耳：我们都是异乡人",
+   "outlet": "经济观察报",
+   "date": "2026-11-08"
+  },
+  "https://m.qdxin.cn/detail/395595.html": {
+   "title": "一部小说如何保存市井人生——黎紫书再谈《流俗地》",
+   "outlet": "中新社",
+   "date": "2026-11-08"
+  },
+  "https://www.tmtpost.com/8189151.html": {
+   "title": "赫拉利深度访谈：真正的 AI 危机来了！",
+   "outlet": "钛媒体",
+   "date": "2026-11-01"
+  },
+  "https://opinion.cw.com.tw/blog/profile/400/article/17946": {
+   "title": "AI 是活的吗？我是活的吗？",
+   "outlet": "天下杂志",
+   "date": "2026-11-08"
+  },
+  "https://www.21jingji.com/article/20261105/herald/897fbd7d655cca1bc93308cd81ba5de4.html": {
+   "title": "陪伴服务能否应对养老新考验",
+   "outlet": "经济日报",
+   "date": "2026-11-05"
+  },
+  "https://observer.co.uk/culture/books/article/m-john-harrison-no-true-science-fiction-fan-would-enjoy-this-book": {
+   "title": "M John Harrison: 'No true science fiction fan would enjoy this book'",
+   "outlet": "The Observer",
+   "date": "2026-11-11"
+  },
+  "https://lithub.com/the-enduring-genius-of-janet-malcolm/": {
+   "title": "The Enduring Genius of Janet Malcolm",
+   "outlet": "Literary Hub",
+   "date": "2026-11-10"
+  },
+  "https://lithub.com/karen-olsson-on-writing-about-the-endangered-species-of-south-texas/": {
+   "title": "Karen Olsson on Writing About the Endangered Species of South Texas",
+   "outlet": "Literary Hub",
+   "date": "2026-11-10"
+  },
+  "https://lithub.com/mary-beth-keane-on-writing-a-novel-of-the-irish-diaspora/": {
+   "title": "Mary Beth Keane on Writing a Novel of the Irish Diaspora",
+   "outlet": "Literary Hub",
+   "date": "2026-11-03"
+  },
+  "https://www.equator.org/articles/the-quiet-american-writer": {
+   "title": "The Quiet American Writer",
+   "outlet": "Equator",
+   "date": "2026-11-02"
+  },
+  "https://lareviewofbooks.org/article/agency-biology-lamarck-aristotle-jessica-riskin-melanie-challenger/": {
+   "title": "A Purposeful Account of Life",
+   "outlet": "Los Angeles Review of Books",
+   "date": "2026-11-10"
+  },
+  "https://granta.com/among-bad-patients/": {
+   "title": "Among Bad Patients",
+   "outlet": "Granta",
+   "date": "2026-11-06"
+  },
+  "http://news.enorth.com.cn/system/2026/11/09/059981576.shtml": {
+   "title": "敬一丹遗作《那年那信（增订版）》发布，倪萍、水均益、白岩松等缅怀敬大姐",
+   "outlet": "北方网",
+   "date": "2026-11-09"
+  },
+  "https://www.chinawriter.com.cn/n1/2026/1025/c404030-40821166.html": {
+   "title": "为“昨天”而存在的人及其“窄门”——麦家《人生海海》《人间信》的写作发生学",
+   "outlet": "中国作家网",
+   "date": "2026-10-25"
+  },
+  "https://www.21jingji.com/article/20261109/herald/e2bea4dc05ad305be392e973d0a9b725.html": {
+   "title": "澎湃思想周报｜AI 写作与文学的分裂；气候变化危及“美国梦”",
+   "outlet": "澎湃新闻",
+   "date": "2026-11-09"
+  },
+  "https://digest.creaders.net/2026/11/04/3065530.html": {
+   "title": "“性焦虑时代”：爱越来越难，性越来越少？",
+   "outlet": "三联生活周刊",
+   "date": "2026-11-04"
+  },
+  "https://www.biosmonthly.com/article/11796": {
+   "title": "蕭詒徽╳永山朱鷺筆談：做愛是身體與語言的動力學",
+   "outlet": "BIOS monthly",
+   "date": "2026-11-09"
+  },
+  "https://www.khsu.org/2026-11-10/americans-across-the-economic-spectrum-feel-a-panic-about-finances-author-says": {
+   "title": "Americans across the economic spectrum feel a 'panic' about finances, author says",
+   "outlet": "NPR",
+   "date": "2026-11-10"
+  },
+  "https://aeon.co/essays/a-new-answer-to-why-there-is-something-rather-than-nothing": {
+   "title": "Why anything exists",
+   "outlet": "Aeon",
+   "date": "2026-11-12"
+  },
+  "https://www.noemamag.com/when-ais-become-unruly-swarms": {
+   "title": "When AIs Become Unruly Swarms",
+   "outlet": "Noema",
+   "date": "2026-11-10"
+  },
+  "https://www.noemamag.com/building-the-new-equilibrium-economy": {
+   "title": "How Aristotle Anticipated The AI Era",
+   "outlet": "Noema",
+   "date": "2026-11-05"
+  },
+  "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/": {
+   "title": "The backlash about data centers might really just be about electricity",
+   "outlet": "MIT Technology Review",
+   "date": "2026-11-03"
+  },
+  "https://www.noemamag.com/in-praise-of-japans-failure-to-keep-up": {
+   "title": "In Praise Of Japan's Failure To Keep Up",
+   "outlet": "Noema",
+   "date": "2026-11-03"
+  },
+  "https://www.theguardian.com/books/2026/nov/08/the-efficiency-trap-why-optimising-everything-can-backfire-badly": {
+   "title": "The efficiency trap: why optimising everything can backfire, badly",
+   "outlet": "The Guardian",
+   "date": "2010-05-06"
+  },
+  "https://animesh.kundus.in/essays/2026-11-06-the-night-became-a-score/": {
+   "title": "The Night Became a Score",
+   "outlet": "个人随笔站",
+   "date": "2026-11-06"
+  },
+  "https://m.jrj.com.cn/madapter/finance/2026/11/10080059073049.shtml": {
+   "title": "AI写作指控席卷出版业：作家被迫证明自己不是AI",
+   "outlet": "凤凰网科技",
+   "date": "2026-11-10"
+  },
+  "https://www.yuanxinan.com/articles/gu-lao-zuo-jia.html": {
+   "title": "孤老作家的最后一年：房子值三百万，为什么救不了他",
+   "outlet": "愿心安｜制度养老观察",
+   "date": "2018-03-24"
+  },
+  "https://www.theguardian.com/books/2026/nov/11/m-john-harrison-booker-prize-winner-sci-fi-alien-invasion-kent": {
+   "title": "\"We are dream-walking into a desperate situation\": the Booker prize winner on his sci-fi alien invasion wakeup call",
+   "outlet": "The Guardian",
+   "date": "2026-11-11"
+  },
+  "https://afterschool.substack.com/p/cinephile-teens-and-chud-fatigue": {
+   "title": "The Rise of the Gen Z Cinephile",
+   "outlet": "The New York Times",
+   "date": "2026-11-10"
+  },
+  "https://www.theatlantic.com/culture/2026/11/microdramas-festival-vertical-entertainment/689361/": {
+   "title": "The Unbearable Mediocrity of Microdramas",
+   "outlet": "The Atlantic",
+   "date": "2026-11-10"
+  },
+  "https://www.winzheng.com/en/article/ai-guardrails-abliterators": {
+   "title": "Tear Down Those Guardrails! Meet the Renegades Freeing Chatbots From Corporate Enslavers",
+   "outlet": "WIRED",
+   "date": "2026-11-10"
+  },
+  "https://www.theatlantic.com/technology/2026/11/people-keeping-ai-partners-alive/689380/": {
+   "title": "The Quest to Build an Immortal AI Companion",
+   "outlet": "The Atlantic",
+   "date": "2026-11-12"
+  },
+  "https://www.theatlantic.com/technology/2026/11/drunk-math-party/689364/": {
+   "title": "What I Learned at a Drunk-Math Party",
+   "outlet": "The Atlantic",
+   "date": "2026-11-12"
+  },
+  "https://aeon.co/essays/those-forced-to-cross-borders-are-imagining-a-radical-new-world": {
+   "title": "Fugitive imagination",
+   "outlet": "Aeon",
+   "date": "2026-11-13"
+  },
+  "https://www.thesunbulletin.com/the-man-i-could-not-get-over/": {
+   "title": "The Man I Could Not Get Over",
+   "outlet": "The New York Times",
+   "date": "2026-11-13"
+  },
+  "https://podcasts.apple.com/us/podcast/the-art-of-aging-the-loneliness-fix/id1134154895?i=1000800961220": {
+   "title": "The Art of Aging: The Loneliness Fix（衰老的艺术：孤独的解法）",
+   "outlet": "Next Question with Katie Couric",
+   "date": "2026-11-10"
+  },
+  "https://www.mpweekly.com/culture/%E7%A4%BE%E6%9C%83/%E3%80%90%E5%8F%8Dai%E5%B0%8F%E8%AA%AA%E5%A5%AA%E7%8D%8E%EF%BC%9F%E3%80%91%E7%A7%91%E5%B9%BB%E4%BD%9C%E5%AE%B6m-john-harrison%E5%A5%AA%E8%8B%B1%E5%9C%8B%E5%B8%83%E5%85%8B%E7%8D%8E-%E8%A9%95%E5%AF%A9": {
+   "title": "科幻作家M. John Harrison奪英國布克獎 評審：呼應了當前外界對AI的憂慮",
+   "outlet": "明周文化",
+   "date": "2026-11-11"
+  },
+  "https://www.21jingji.com/article/20261112/herald/ea58c8a176f71f610c824dc6fbd3490a.html": {
+   "title": "AI已写下漂亮的句子、精妙的比喻，作家还剩下什么？",
+   "outlet": "澎湃新闻",
+   "date": "2026-11-12"
+  },
+  "https://www.hunantoday.cn/news/xhn/202611/34206133.html": {
+   "title": "AI时代，如何写文章｜湘江副刊·潮头",
+   "outlet": "湖南日报",
+   "date": "2026-11-09"
+  },
+  "https://www.risewave.com/%e5%b9%b4%e8%bd%bb%e4%ba%ba%e5%bc%80%e5%a7%8b%e5%af%bb%e6%89%be%e5%9f%8e%e5%b8%82%e6%a0%91%e6%b4%9e/": {
+   "title": "年轻人开始寻找城市\"树洞\"（原标题《安放身心：为钢筋森林注入温柔》）",
+   "outlet": "半月谈",
+   "date": "2026-11-09"
+  },
+  "https://www.theguardian.com/news/ng-interactive/2026/oct/29/paid-for-book-clubs-fake-film-deals-emails-explosion-literary-scams-authors": {
+   "title": "Fake film deals and emails from top agents: who is behind the explosion in literary scams?",
+   "outlet": "The Guardian",
+   "date": "2026-10-29"
+  },
+  "https://www.nybooks.com/articles/2026/12/03/we-tell-ourselves-stories-in-order-to-change-jane-schoenbrun/": {
+   "title": "We Tell Ourselves Stories in Order to Change",
+   "outlet": "The New York Review of Books",
+   "date": "2026-11-13"
+  },
+  "https://lithub.com/kaveh-akbar-sally-rooney-and-political-paralysis-in-contemporary-fiction/": {
+   "title": "Kaveh Akbar, Sally Rooney, and Political Paralysis in Contemporary Fiction",
+   "outlet": "Literary Hub",
+   "date": "2026-11-13"
+  },
+  "https://www.bookforum.com/print/3302/ice-wide-shut-63099": {
+   "title": "Ice Wide Shut",
+   "outlet": "Bookforum",
+   "date": "2026-11-12"
+  },
+  "https://www.theparisreview.org/blog/2026/11/13/november-bookmarks-emma-eaton-new-releases/": {
+   "title": "New Books We Liked in November",
+   "outlet": "The Paris Review",
+   "date": "2026-11-13"
+  },
+  "https://biztoc.com/x/c2cda96741c20a78": {
+   "title": "Is the AI job apocalypse finally here? The evidence suggests otherwise",
+   "outlet": "The Guardian",
+   "date": "2026-11-15"
+  },
+  "https://www.insidehighered.com/opinion/columns/just-visiting/2026/11/13/what-if-anything-do-we-value-about-teaching-writing": {
+   "title": "What (if Anything) Do We Value About Teaching Writing?",
+   "outlet": "Inside Higher Ed",
+   "date": "2026-11-13"
+  },
+  "https://thebullpost.press/no-one-wants-us-any-more-how-hollywood-turned-its-back-on-trans-actors/": {
+   "title": "‘No one wants us any more’: how Hollywood turned its back on trans actors",
+   "outlet": "The Guardian",
+   "date": "2026-11-15"
+  },
+  "https://longreads.com/2026/11/11/x-rays-radiology-cancer-history-rontgen/": {
+   "title": "Rays of Wonder",
+   "outlet": "Virginia Quarterly Review",
+   "date": "2026-11-11"
+  },
+  "http://www.allusanewshub.com/2026/11/15/gout-is-on-the-rise-and-excruciating-why-are-sufferers-still-judged-for-it/": {
+   "title": "Gout is on the rise – and excruciating. Why are sufferers still judged for it?",
+   "outlet": "The Guardian",
+   "date": "2026-11-15"
+  },
+  "https://www.hljtuanke.com/articles/daily-b8fc7986090f.html": {
+   "title": "他将社会新闻写成小说，直面农村老人的困境与尊严",
+   "outlet": "第一财经",
+   "date": "2026-11-03"
+  },
+  "https://www.pubu.com.tw/news/%E8%A2%AB%E5%AE%89%E6%8E%92%E5%A5%BD%E7%9A%84%E4%BA%BA%E7%94%9F-%E9%82%84%E8%83%BD%E6%80%8E%E9%BA%BC%E6%B4%BB-%E5%BE%9E-%E6%98%A8%E5%B9%B4-%E5%88%B0-%E7%B8%AB%E8%BA%AB-%E7%9A%84%E4%BA%94%E9%83%A8%E6%96%87%E5%AD%B8%E6%96%B0%E6%9B%B8-6642": {
+   "title": "被安排好的人生，还能怎么活？从《昨年》到《缝身》的五部文学新书",
+   "outlet": "Pubu 电子书城",
+   "date": "2026-11-12"
+  },
+  "https://www.21jingji.com/article/20261105/herald/7ae91ce3152821da98755ea224f6927f.html": {
+   "title": "我们创造的智能，谁来决定它的未来︱21书评",
+   "outlet": "21世纪经济报道",
+   "date": "2026-11-05"
+  },
+  "https://finance.sina.cn/2026-11-04/detail-inixqnss6118279.d.html": {
+   "title": "高校教师，贴钱上班",
+   "outlet": "新浪财经",
+   "date": "2026-11-04"
+  },
+  "https://www.waou.com.mo/2026/10/22/%e6%9c%b1%e9%9b%a8%e7%8e%b2-%e6%8b%86%e6%8e%89%e5%bf%83%e7%89%86/": {
+   "title": "朱雨玲 拆掉心墙",
+   "outlet": "南方人物周刊",
+   "date": "2026-10-22"
+  },
+  "https://www.infralog.in/narrative-threads-how-to-write-a-booker-shortlisted-novel-by-marlon-james-douglas-stuart-elizabeth-strout-and-more-booker-prize/": {
+   "title": "Narrative threads: How to write a Booker-shortlisted novel, by Marlon James, Douglas Stuart, Elizabeth Strout and more",
+   "outlet": "The Guardian",
+   "date": "2026-11-08"
+  },
+  "https://www.kristinmctiernan.com/p/will-books-disappear": {
+   "title": "The Future of Publishing in 2026: Novels & Nonfiction",
+   "outlet": "Kristin McTiernan",
+   "date": "2026-11-06"
+  },
+  "https://www.technologyreview.com/2026/11/13/1148498/silicon-valley-claims-to-know-the-future-so-why-did-it-get-the-midterms-so-wrong/": {
+   "title": "Silicon Valley claims to know the future. So why did it get the midterms so wrong?",
+   "outlet": "MIT Technology Review",
+   "date": "2026-11-13"
+  },
+  "https://maunga.eu/en/story/schools-will-be-able-to-turn-off-google-s-ai-but-they-ll/": {
+   "title": "Google Is Forcing AI Overviews in Classrooms. Schools Are Searching for a Way Out",
+   "outlet": "WIRED",
+   "date": "2026-11-04"
+  },
+  "https://aeon.co/essays/the-origins-of-the-state-are-not-agrarian-but-pastoralist": {
+   "title": "The horse made the state",
+   "outlet": "Aeon",
+   "date": "2026-11-16"
+  },
+  "https://www.lrb.co.uk/the-paper/v48/n20/james-meek/across-8-mile": {
+   "title": "Across 8 Mile: Democrats in Detroit",
+   "outlet": "London Review of Books Vol. 48 No. 20",
+   "date": "2026-11-05"
+  },
+  "https://rewirenewsgroup.com/2026/11/16/the-fleeing-season-jamie-brooks/": {
+   "title": "'The Fleeing Season' by Jamie D Brooks: Why a Black Mom Left the U.S.",
+   "outlet": "Rewire News Group",
+   "date": "2026-11-16"
+  },
+  "https://oldster.substack.com/p/how-i-tried-to-love-my-father": {
+   "title": "How I Tried To Love My Father",
+   "outlet": "Oldster",
+   "date": "2026-11-16"
+  },
+  "https://m.21jingji.com/article/20261107/90c0f851a85567280a68b3dff544b60e.html": {
+   "title": "《金钱博弈》：一桩并购案里的银行改革探索丨书评",
+   "outlet": "21财经",
+   "date": "2026-11-07"
+  },
+  "https://humanitieschina.substack.com/p/393": {
+   "title": "吴思｜政治经济学的野路子——回应书评《从“血酬”到“意义酬”——读吴思〈血酬定律〉》",
+   "outlet": "《人文中国》Humanities China",
+   "date": "2026-11-12"
+  },
+  "https://ent.scol.com.cn/wh/202611/83351868.html": {
+   "title": "当AI替代劳动，人类如何生存？——张值专著《后劳动时代的福利体系重构》荐读",
+   "outlet": "四川在线",
+   "date": "2026-11-05"
+  },
+  "https://www.21jingji.com/article/20261103/herald/3e4584cf741a5c07251e03aff1d9bd47.html": {
+   "title": "AI泡沫多空大辩论：本轮暴跌根源与镜鉴",
+   "outlet": "21经济网转载投资界",
+   "date": "2026-11-03"
+  },
+  "https://opinion.cw.com.tw/blog/profile/52/article/17966": {
+   "title": "我們與社區的距離：在地老化以前，我們得先學會「在地生活」",
+   "outlet": "独立评论",
+   "date": "2026-11-14"
+  },
+  "https://k.sina.cn/article_5953740931_162dee08306704451e.html?from=cul": {
+   "title": "三联书城读书会第十九期回顾丨赖声川、谢斌、陈俊珺《愈见——40位艺医大家访谈录》新书分享会",
+   "outlet": "上观新闻",
+   "date": "2026-11-02"
+  },
+  "https://www.theguardian.com/books/2026/nov/15/she-was-a-monster-the-real-patricia-highsmith-by-the-people-who-knew-her": {
+   "title": "'She was a monster': the real Patricia Highsmith, by the people who knew her",
+   "outlet": "卫报",
+   "date": "2026-11-15"
+  },
+  "https://www.tncontentexchange.com/townnews/literature/the-joyful-nerdiness-of-a-66-hour-nonstop-reading-of-the-power-broker/article_0b417247-d589-5375-9905-c295842f6e6b.html": {
+   "title": "The Joyful Nerdiness of a 66-Hour, Nonstop Reading of 'The Power Broker'",
+   "outlet": "纽约时报",
+   "date": "2026-11-16"
+  },
+  "https://www.theguardian.com/news/2026/nov/17/nothing-they-said-made-sense-down-the-rabbit-hole-with-britains-sovereign-citizens": {
+   "title": "'Nothing they said made sense': down the rabbit hole with Britain's sovereign citizens",
+   "outlet": "卫报长读版",
+   "date": "2026-11-17"
+  },
+  "https://aeon.co/essays/its-not-political-the-young-fashionistas-of-tehran": {
+   "title": "Catwalks and crackdowns",
+   "outlet": "Aeon",
+   "date": "2026-11-17"
+  },
+  "https://israelgenocide.com/2026/11/14/the-aftershock-by-mohammed-r-mhawish/": {
+   "title": "The Aftershock",
+   "outlet": "纽约客",
+   "date": "2026-11-14"
+  },
+  "https://www.skepticsociety.co.uk/would-more-hands-on-dads-create-a-more-peaceful-world-this-pioneering-scientist-thinks-so-life-and-style/": {
+   "title": "Would more hands-on dads create a more peaceful world? This pioneering scientist thinks so",
+   "outlet": "卫报",
+   "date": "2026-11-17"
+  },
+  "https://www.theguardian.com/lifeandstyle/2026/nov/15/the-unexpected-power-of-fleeting-friendships": {
+   "title": "The unexpected power of fleeting friendships",
+   "outlet": "卫报",
+   "date": "2026-11-15"
+  },
+  "https://www.wsj.com/health/wellness/a-longer-life-isnt-always-a-better-life-so-how-long-do-you-really-want-to-live-7b040f1b": {
+   "title": "A Longer Life Isn't Always a Better Life. So How Long Do You Really Want to Live?",
+   "outlet": "华尔街日报",
+   "date": "2026-11-15"
+  },
+  "https://www.ftcnvip.com/story/001111348": {
+   "title": "对话2026布克奖得主M.约翰•哈里森：我想写崩塌世界中的人",
+   "outlet": "FT中文网",
+   "date": "2026-11-13"
+  },
+  "https://vocus.cc/article/6af9d240fd897800013051ae": {
+   "title": "台湾作家节「危机时代的报导与写作」对谈速记",
+   "outlet": "方格子 vocus",
+   "date": "2026-11-15"
+  },
+  "https://vocus.cc/article/6afad392fd897800015c9dd1": {
+   "title": "〈Transcription〉：穿梭于虚实之间的真空世界",
+   "outlet": "方格子 vocus",
+   "date": "2026-11-16"
+  },
+  "https://jndsb.jxnews.com.cn/system/2026/11/17/031291516.shtml": {
+   "title": "一本书让一座山成为江西文学地理坐标",
+   "outlet": "江南都市报",
+   "date": "2026-11-17"
+  },
+  "https://www.newyorker.com/magazine/2026/11/16/john-berger-a-life-tom-overton-book-review": {
+   "title": "The Lasting Influence of John Berger",
+   "outlet": "The New Yorker",
+   "date": "2026-11-16"
+  },
+  "https://www.selavy.fr/post/1956-a-world-written-at-once-part-i": {
+   "title": "1956: A World Written at Once — Part I（《1956：同时写成的世界（上）》）",
+   "outlet": "Selavy",
+   "date": "2026-11-11"
+  },
+  "https://thepointmag.com/examined-life/the-part-about-the-machines/": {
+   "title": "The Part About the Machines",
+   "outlet": "The Point Magazine",
+   "date": "2026-11-10"
+  },
+  "https://www.nytimes.com/2026/11/15/opinion/anthropic-ipo-ai-investors.html": {
+   "title": "The Flaw at the Heart of Anthropic's I.P.O.",
+   "outlet": "The New York Times",
+   "date": "2026-11-15"
+  },
+  "https://www.noemamag.com/a-generation-revolts/": {
+   "title": "A Generation Revolts",
+   "outlet": "Noema Magazine",
+   "date": "2026-11-13"
+  },
+  "https://www.theguardian.com/news/ng-interactive/2026/oct/13/i-was-kidnapped-and-held-hostage-for-977-days-could-i-forgive-my-captors": {
+   "title": "I was kidnapped and held hostage for 977 days. Could I forgive my captors?",
+   "outlet": "The Guardian",
+   "date": "2026-10-13"
+  },
+  "http://www.allusanewshub.com/2026/11/17/schools-are-closing-nationwide-as-enrollment-drops-parents-are-livid/": {
+   "title": "Schools Are Closing Nationwide as Enrollment Drops. Parents Are Livid.",
+   "outlet": "The New York Times",
+   "date": "2026-11-17"
+  },
+  "https://www.thetimes.com/comment/columnists/article/travel-made-us-any-wiser-352pzfnn7": {
+   "title": "Has all of this travel made us any wiser?",
+   "outlet": "The Times",
+   "date": "2026-11-17"
+  },
+  "https://www.economist.com/culture/2026/11/12/plague-gruel-and-bad-teeth-why-do-people-idealise-the-olden-days": {
+   "title": "Plague, gruel and bad teeth: why do people idealise the olden days?",
+   "outlet": "The Economist",
+   "date": "2026-11-12"
+  },
+  "https://aeon.co/videos/a-physicists-audacious-plan-to-teach-birds-long-lost-songs": {
+   "title": "Dreams of birds",
+   "outlet": "Aeon Video",
+   "date": "2026-11-18"
+  },
+  "http://mynews.net/news/late-in-life-heres-what-i-know-l4ty1a": {
+   "title": "Late in Life, Here's What I Know",
+   "outlet": "The New York Times",
+   "date": "2026-11-15"
+  },
+  "https://www.thetimes.com/world/asia/article/chinese-fat-camp-prison-tiktok-xz6shvptw": {
+   "title": "My eye-opening week in a Chinese fat camp",
+   "outlet": "The Times",
+   "date": "2026-11-15"
+  },
+  "https://www.huxiu.com/article/4899331.html": {
+   "title": "《柏琳问燕妮·埃彭贝克，新一代人可以得到自由吗？》",
+   "outlet": "虎嗅",
+   "date": "2026-10-21"
+  },
+  "https://m.21jingji.com/article/20261107/herald/00f943a34912182ac039b6e8fce546c5.html": {
+   "title": "《专访周国平：要让人文参与技术创新的关键环节｜亚太中国说》",
+   "outlet": "21财经",
+   "date": "2026-11-07"
+  },
+  "https://www.readformore.com/%E4%BA%BA%E8%A8%AA/%E9%BB%9E%E8%AE%80%E5%B0%88%E8%A8%AA%EF%BD%9C%E6%99%82%E4%BB%A3%E5%9C%A8%E8%AE%8A%E4%BA%BA%E5%BF%83%E4%B8%8D%E8%AE%8A%EF%BC%81%E5%BE%90%E8%A9%A0%E7%92%87%E7%B4%80%E9%8C%84128%E4%BD%8D%E9%A6%99%E6%B8%AF%E5%A5%BD%E4%BA%BA%E7%9A%84%E6%BA%AB%E6%83%85%E6%95%85%E4%BA%8B-8806": {
+   "title": "《點讀專訪｜時代在變人心不變！徐詠璇紀錄 128 位香港好人的溫情故事》",
+   "outlet": "點讀",
+   "date": "2026-11-01"
+  },
+  "https://www.commonhealth.com.tw/article/94968": {
+   "title": "《更年期盜汗、失眠、長小腹？最新研究提供「非荷爾蒙解法」：緩解更年期 6 大症狀》",
+   "outlet": "康健雜誌",
+   "date": "2026-11-17"
+  },
+  "https://dissentmagazine.org/online_articles/everyman-economics-interview-antara-haldar/": {
+   "title": "Moral Sentiments: An Interview With Antara Haldar",
+   "outlet": "Dissent Magazine",
+   "date": "2026-11-19"
+  },
+  "https://defector.com/mario-vargas-llosa-a-life-review": {
+   "title": "'Mario Vargas Llosa: A Life' Is Dishy And Definitive",
+   "outlet": "Defector",
+   "date": "2026-11-19"
+  },
+  "https://aeon.co/essays/what-would-parenting-by-ai-look-like": {
+   "title": "What would parenting by AI look like?",
+   "outlet": "Aeon",
+   "date": "2026-11-19"
+  },
+  "https://harpers.org/archive/2026/11/communion-saints-sam-kestenbaum-chatbot-spirituality/": {
+   "title": "Communion of Saints: The Dawn of an LLM New Age",
+   "outlet": "Harper's",
+   "date": "2026-11-19"
+  },
+  "https://www.newyorker.com/magazine/2026/11/23/the-buddhist-ai-sect-that-wants-to-take-over-silicon-valley": {
+   "title": "The Buddhist A.I. Sect That Wants to Take Over Silicon Valley",
+   "outlet": "The New Yorker",
+   "date": "2026-11-19"
+  },
+  "https://www.dailyscopenow.com/article/you-have-to-cope-why-dont-we-hear-of-the-epidemic-of-womens-loneliness": {
+   "title": "'You have to cope': why don't we hear of the 'epidemic' of women's loneliness?",
+   "outlet": "The Guardian",
+   "date": "2026-11-19"
+  },
+  "https://www.newyorker.com/news/the-political-scene/your-friends-are-going-on-news-diets": {
+   "title": "Your Friends are Going on 'News Diets'",
+   "outlet": "The New Yorker",
+   "date": "2026-11-19"
+  },
+  "https://www.thepaper.cn/newsDetail_forward_34398587": {
+   "title": "《索耳〈伶仃世〉：对神明开口》",
+   "outlet": "澎湃新闻",
+   "date": "2026-11-19"
+  },
+  "https://www.jiemian.com/article/15333985.html": {
+   "title": "《〈其他重要的人〉：家是否只能以爱情和婚姻为起点？｜一周新书推荐》",
+   "outlet": "界面文化",
+   "date": "2026-11-19"
+  },
+  "https://www.huxiu.com/article/4906257.html": {
+   "title": "《浦江科技评论｜AI 伴侣的孤独陷阱》",
+   "outlet": "虎嗅网",
+   "date": "2026-11-19"
+  },
+  "https://hao.cnyes.com/post/275204": {
+   "title": "《为什么我会成为李佳琦啊？》",
+   "outlet": "《南方人物周刊》",
+   "date": "2026-11-19"
+  },
+  "https://vocus.cc/article/6af062b9fd897800012c0506": {
+   "title": "《另一半「只剩室友」，感情就算失敗嗎？從室友、砲友、戰友、道友，看懂現代婚姻最累的期待》",
+   "outlet": "方格子 vocus",
+   "date": "2026-11-19"
+  },
+  "https://www.theatlantic.com/culture/2026/11/reading-tracking-app/689499/": {
+   "title": "Let's Not Make Reading a Wellness Trend",
+   "outlet": "The Atlantic",
+   "date": "2026-11-19"
+  },
+  "https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family": {
+   "title": "My grandmother was a seal",
+   "outlet": "Aeon",
+   "date": "2026-11-20"
+  },
+  "https://www.mcsweeneys.net/articles/an-interview-with-rebecca-handler-about-her-new-novel-in-the-round": {
+   "title": "An Interview with Rebecca Handler about Her New Novel, In the Round",
+   "outlet": "McSweeney's",
+   "date": "2026-11-20"
+  },
+  "https://www.irishtimes.com/culture/books/2026/11/14/author-nick-harkaway-on-taking-control-of-george-smiley-and-the-shadow-of-his-father-john-le-carre/": {
+   "title": "Author Nick Harkaway on taking control of George Smiley",
+   "outlet": "The Irish Times",
+   "date": "2026-11-14"
+  },
+  "https://www.lrb.co.uk/the-paper/v48/n21/lydia-davis/dying-or-doing-something-else": {
+   "title": "Dying, or Doing Something Else: Marcus Aurelius and Me",
+   "outlet": "London Review of Books",
+   "date": "2026-11-26"
+  },
+  "https://www.literaryactivism.com/the-algorithms-autograph/": {
+   "title": "The algorithm's autograph",
+   "outlet": "Literary Activism",
+   "date": "2026-11-05"
+  },
+  "https://www.wsj.com/lifestyle/careers/i-talked-to-job-seekers-in-all-50-states-heres-what-it-takes-to-get-hired-right-now-a2612c4b": {
+   "title": "I Talked to Job Seekers in All 50 States. Here's What It Takes to Get Hired Right Now.",
+   "outlet": "The Wall Street Journal",
+   "date": "2026-11-16"
+  },
+  "https://www.theatlantic.com/culture/2026/11/confessions-of-a-shopaholic-future-of-shopping-loneliness/689455/": {
+   "title": "The Loneliness of Buying Too Many Things",
+   "outlet": "The Atlantic",
+   "date": "2026-11-18"
+  },
+  "https://m.qdxin.com.cn/detail/396461.html": {
+   "title": "柏琳《重塑现实感：中国作家对话录》",
+   "outlet": "中国新闻网",
+   "date": "2026-11-16"
+  },
+  "https://www.vistopia.com.cn/article/1045275": {
+   "title": "张怡微、陈雪、王聪威：当猫踩过键盘时",
+   "outlet": "看理想《人间西游》",
+   "date": "2026-11-18"
+  },
+  "https://lithub.com/an-ode-to-the-lost-generation-adam-gopnik-on-the-sun-also-rises-at-100/": {
+   "title": "\"An Ode to the Lost Generation: Adam Gopnik on The Sun Also Rises at 100\"",
+   "outlet": "Literary Hub",
+   "date": "2026-11-21"
+  },
+  "https://lithub.com/how-bookselling-saved-my-writing-life/": {
+   "title": "\"How Bookselling Saved My Writing Life\"",
+   "outlet": "Literary Hub",
+   "date": "2026-11-19"
+  },
+  "https://www.technologyreview.com/2026/11/09/1148166/the-climate-case-for-ai-has-not-been-made/": {
+   "title": "\"The climate case for AI has not been made\"",
+   "outlet": "MIT Technology Review",
+   "date": "2026-11-09"
+  },
+  "https://www.theatlantic.com/family/2026/11/split-bill-first-date-debate/689516/": {
+   "title": "\"The Old-School Dating Ritual People Can't Seem to Shake\"",
+   "outlet": "The Atlantic",
+   "date": "2026-11-20"
+  },
+  "https://m.bjnews.com.cn/detail/1794986142168645.html": {
+   "title": "《深渊大饭店》｜每日一书",
+   "outlet": "新京报书评周刊",
+   "date": "2026-11-18"
+  },
+  "https://www.hunantoday.cn/news/xhn/202610/34080448.html": {
+   "title": "《二十年后回看\"文学死了\"：文学的衰落与转生》",
+   "outlet": "新湖南",
+   "date": "2026-10-25"
+  },
+  "https://theinitium.com/20261116-international-nvidia-post-jensen-huang-era/": {
+   "title": "《黃仁勳時代終結，誰是接班人？》",
+   "outlet": "端传媒",
+   "date": "2026-11-16"
+  },
+  "https://epaper.voc.com.cn/hnrb/images/2026-11/09/11/2026110911_pdf.pdf": {
+   "title": "湘江圆桌《AI时代，文学何为》",
+   "outlet": "湖南日报",
+   "date": "2026-11-09"
+  },
+  "https://www.lrb.co.uk/the-paper/v48/n21/fiona-green/foxiness": {
+   "title": "\"Foxiness\"",
+   "outlet": "London Review of Books",
+   "date": "2026-11-26"
+  },
+  "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html": {
+   "title": "\"The Internet Broke Our Taste. Will A.I. Destroy It for Good?\"",
+   "outlet": "The New York Times Magazine",
+   "date": "2026-11-20"
+  },
+  "https://aeon.co/essays/what-cooperatives-for-an-anticapitalist-peace-look-like": {
+   "title": "\"What cooperatives for an anticapitalist peace look like\"",
+   "outlet": "Aeon",
+   "date": "2026-10-26"
+  },
+  "https://news.bjd.com.cn/2026/11/20/12037700.shtml": {
+   "title": "《给创作\"充电\"，就要把根扎在大地上》",
+   "outlet": "人民日报",
+   "date": "2026-11-20"
+  },
+  "https://www.xiaoyuzhoufm.com/episode/6af1a4205b7c4709bfe378f0": {
+   "title": "葛剑雄谈新著《何以世界：透过地理看人类文明》",
+   "outlet": "上海书评播客",
+   "date": "2026-11-09"
+  },
+  "https://www.chinawriter.com.cn/n1/2026/1106/c404069-40828909.html": {
+   "title": "《文学报十一月好书推荐》",
+   "outlet": "文学报",
+   "date": "2026-11-06"
+  },
+  "http://www.inewsweek.cn/finance/2026-11-20/33231.shtml": {
+   "title": "《年轻人选城市，逻辑变了》",
+   "outlet": "中国新闻周刊",
+   "date": "2026-11-20"
+  },
+  "https://dailyfoxnews.com/news/4675/more-sex-different-endings-how-fan-fiction-makes-our-dreams-come-true": {
+   "title": "More sex, different endings: how fan fiction makes our dreams come true",
+   "outlet": "The Guardian",
+   "date": "2026-11-23"
+  },
+  "https://www.theatlantic.com/books/2026/11/french-ai-literary-scandal-and-black-writers/689375/": {
+   "title": "AI 写作最糟糕的一点",
+   "outlet": "The Atlantic",
+   "date": "2026-11-11"
+  },
+  "https://publicseminar.org/2026/11/the-melodrama-of-ai-authorship/": {
+   "title": "The Melodrama of AI Authorship",
+   "outlet": "Public Seminar",
+   "date": "2026-11-18"
+  },
+  "https://briefly.co/anchor/Digital_life/story/how-offline-should-a-person-be": {
+   "title": "How Offline Should a Person Be?",
+   "outlet": "The New Yorker",
+   "date": "2026-11-24"
+  },
+  "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse": {
+   "title": "The rich world's sexual recession is getting worse",
+   "outlet": "The Economist",
+   "date": "2026-11-25"
+  },
+  "https://mundifact.com/story/787865": {
+   "title": "How the manosphere cashes in on male insecurity",
+   "outlet": "The Economist",
+   "date": "2026-11-23"
+  },
+  "https://aeon.co/videos/a-veterinarian-helps-cindy-say-goodbye-to-fiona-her-17-year-old-dog": {
+   "title": "The passing",
+   "outlet": "Aeon Video",
+   "date": "2026-11-25"
+  },
+  "https://app.myzaker.com/news/article.php?pk=6b0111638e9f0927a1347498": {
+   "title": "《亲笔写的论文在知网等平台均被检出高AI疑似率，访谈内容也被标为AI生成》",
+   "outlet": "澎湃新闻\"马上测\"工作室",
+   "date": "2026-11-19"
+  },
+  "https://ankemedia.com/2026/47980": {
+   "title": "《媽媽失智後，我才真正認識她：陪伴十年，彭菊仙讀懂母親不曾說出口的一生》",
+   "outlet": "安可人生",
+   "date": "2026-11-16"
+  },
+  "https://www.theparisreview.org/blog/2026/11/23/gurdjieff-golden-state-joy-williams-fiction/": {
+   "title": "Gurdjieff in the Golden State: The Mystic Haunting Joy Williams's Fiction",
+   "outlet": "The Paris Review",
+   "date": "2026-11-23"
+  },
+  "https://www.theparisreview.org/blog/2026/11/25/dirge-salon-fire-hose-style-of-journalism/": {
+   "title": "A Dirge for Salon",
+   "outlet": "The Paris Review",
+   "date": "2026-11-25"
+  },
+  "https://www.theparisreview.org/blog/2026/11/20/fatherland-colm-toibin-on-thomas-mann/": {
+   "title": "Decency and Tradition: Colm Tóibín on Thomas Mann and Fatherland",
+   "outlet": "The Paris Review",
+   "date": "2026-11-20"
+  },
+  "https://www.noemamag.com/the-ai-powered-web-is-eating-itself": {
+   "title": "The AI-Powered Web Is Eating Itself",
+   "outlet": "Noema Magazine",
+   "date": "2026-11-24"
+  },
+  "https://www.noemamag.com/a-new-dawn-for-mathematical-progress/": {
+   "title": "A New Dawn for Mathematical Progress",
+   "outlet": "Noema Magazine",
+   "date": "2026-10-29"
+  },
+  "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft": {
+   "title": "The pretendian wars",
+   "outlet": "Aeon",
+   "date": "2026-11-26"
+  },
+  "https://www.cnprose.com/article-detail/BvXm6AXW": {
+   "title": "畀愚：书写属于我们自己的\"纯真年代\"",
+   "outlet": "散文网",
+   "date": "2026-11-13"
+  },
+  "https://www.jiemian.com/article/15358278.html": {
+   "title": "在时代的褶皱里，看见具体的人｜一周新书推荐",
+   "outlet": "界面新闻",
+   "date": "2026-11-22"
+  },
+  "https://m.bjnews.com.cn/detail/1795526676168770.html": {
+   "title": "〈方山为城〉｜每日一书",
+   "outlet": "新京报书评周刊",
+   "date": "2026-11-24"
+  },
+  "https://theinitium.com/20260831-mainland-mom-dataworker-in-china/": {
+   "title": "教会机器认识苹果之后，县城\"宝妈\"被 AI 抛弃",
+   "outlet": "端传媒",
+   "date": "2026-08-31"
+  },
+  "http://www.zuigeek.com/archives/35931": {
+   "title": "易北辰：AI 是一面镜子，照见的是人——读钱东奇〈AI 之后，我们如何重新定义自己〉",
+   "outlet": "最极客",
+   "date": "2026-11-11"
+  },
+  "https://wav.pub/e/WPTK_lIcsKvYoHGDEcnCg": {
+   "title": "VOL.45 AI 这么厉害，我们过去 20 年的经验还值钱吗？",
+   "outlet": "声湃《当你红了》",
+   "date": "2026-11-24"
+  },
+  "https://www.infzm.com/contents/345554": {
+   "title": "冠军的另一种金牌：让村里长者每天吃上热饭",
+   "outlet": "南方周末",
+   "date": "2026-11-25"
+  },
+  "https://www.theatlantic.com/ideas/2026/11/george-orwell-trump-authoritarianism/689542/": {
+   "title": "Orwell Has Become What He Despised",
+   "outlet": "大西洋月刊",
+   "date": "2026-11-23"
+  },
+  "https://www.theatlantic.com/culture/2026/11/middle-grade-reading-male-protagonists/689285/": {
+   "title": "An Underrated Reason Boys Are Reading Less",
+   "outlet": "大西洋月刊",
+   "date": "2026-11-05"
+  },
+  "https://www.theatlantic.com/books/2026/11/what-remains-brais-lamela-book-review/689378/": {
+   "title": "A Novel About Obsessively Digging Into the Past",
+   "outlet": "大西洋月刊",
+   "date": "2026-11-12"
+  },
+  "https://www.theatlantic.com/culture/2026/11/big-bang-theory-most-streamed/689555/": {
+   "title": "The Big Bang Theory: A Theory",
+   "outlet": "大西洋月刊",
+   "date": "2026-11-24"
+  },
+  "https://podcasts.apple.com/ca/podcast/zadie-smith-on-aging-art-and-ai/id151487761?i=1000799447746": {
+   "title": "Zadie Smith on Aging, Art and AI（扎迪·史密斯谈衰老、艺术与AI）",
+   "outlet": "CBC《The Current》",
+   "date": "2026-11-02"
+  },
+  "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something": {
+   "title": "All our models of how the mind functions are missing something",
+   "outlet": "Aeon",
+   "date": "2026-11-27"
+  },
+  "https://www.thetimes.com/life-style/work/article/oxbridge-degree-no-job-3mmzcrx99": {
+   "title": "Oxford degree, four languages… and no job",
+   "outlet": "泰晤士报",
+   "date": "2026-11-27"
+  },
+  "https://www.thetimes.com/life-style/work/article/jensen-huang-woman-comment-bpnx3pnjz": {
+   "title": "Imagine if Jensen Huang were a woman",
+   "outlet": "泰晤士报",
+   "date": "2026-11-26"
+  },
+  "https://www.newyorker.com/magazine/2026/11/09/did-the-world-just-gain-hundreds-of-millions-of-alzheimers-patients": {
+   "title": "Did the World Just Gain Hundreds of Millions of Alzheimer's Patients?",
+   "outlet": "纽约客",
+   "date": "2026-11-09"
+  },
+  "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1220612&sid=11": {
+   "title": "蔡崇达：从\"来处\"到\"去处\"，写作让命运显形｜访谈",
+   "outlet": "上观新闻",
+   "date": "2026-11-25"
+  },
+  "https://www.cnprose.com/article-detail/Wed8y6ON": {
+   "title": "叶兆言：最好的文学，都是从\"呐喊\"走向了\"彷徨\"",
+   "outlet": "散文网",
+   "date": "2026-11-25"
+  },
+  "https://image.chinawriter.com.cn/n1/2026/1124/c404030-40839669.html": {
+   "title": "人的存在困境及其超越——论傅羽小说《抵达》",
+   "outlet": "中国作家网",
+   "date": "2026-11-24"
+  },
+  "https://weekly.caixin.com/2026-11-20/102507013.html": {
+   "title": "封面报道｜黄仁勋\"风暴眼\"",
+   "outlet": "财新周刊2026年第45期",
+   "date": "2026-11-23"
+  },
+  "https://www.caixin.com/2026-11-02/102499909.html": {
+   "title": "稳就业｜AI\"抢工作\"，国办18项举措如何缓解？",
+   "outlet": "财新网",
+   "date": "2026-11-02"
+  },
+  "https://www.bjnews.com.cn/detail/1795694010129830.html": {
+   "title": "民生这笔钱，花出了底气",
+   "outlet": "新京报",
+   "date": "2026-11-26"
+  },
+  "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy": {
+   "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
+   "outlet": "纽约客",
+   "date": "2026-11-27"
+  },
+  "https://www.theatlantic.com/magazine/2027/01/james-gleick-telephone-new-history-review/689413/": {
+   "title": "The Rise and Fall of the Telephone Century",
+   "outlet": "大西洋月刊",
+   "date": "2026-11-25"
+  },
+  "https://lithub.com/the-strangeness-of-expat-fiction-100-years-of-the-sun-also-rises/": {
+   "title": "The Strangeness of Expat Fiction: 100 Years of The Sun Also Rises",
+   "outlet": "Literary Hub",
+   "date": "2026-11-23"
+  },
+  "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/": {
+   "title": "A legendary philosopher isn't buying Anthropic's consciousness argument",
+   "outlet": "MIT Technology Review",
+   "date": "2026-11-24"
+  },
+  "https://www.theatlantic.com/books/2026/11/hanna-arendt-friendship-model-politics/689579/": {
+   "title": "\"A Human Being Is Far More Valuable Than His Opinions\"",
+   "outlet": "大西洋月刊",
+   "date": "2026-11-25"
+  },
+  "https://lithub.com/richard-russos-panic/": {
+   "title": "Richard Russo's Panic",
+   "outlet": "Literary Hub",
+   "date": "2026-11-23"
+  },
+  "https://molihua.org/mh-5589415/": {
+   "title": "余华谈中国小说如何走向英语世界 讲故事仍能跨越语言边界",
+   "outlet": "界面文化",
+   "date": "2026-11-27"
+  },
+  "https://www.dskb.cn/articles/2026-11-27/Ffx4wS-UPfB": {
+   "title": "名士书画里的故事和心事——读王帅〈我是人间惆怅客〉",
+   "outlet": "都市快报",
+   "date": "2026-11-27"
+  },
+  "https://www.21jingji.com/article/20261124/herald/87b595234ee5ca2e4034591fa3180abe.html": {
+   "title": "投资：过去不是未来的说明书",
+   "outlet": "21世纪经济报道",
+   "date": "2026-11-24"
+  },
+  "https://www.nytimes.com/2026/11/21/opinion/margaret-atwood-nyt-175.html": {
+   "title": "《生于风暴之中》",
+   "outlet": "纽约时报观点版",
+   "date": "2026-11-21"
+  },
+  "https://www.newyorker.com/magazine/2026/11/30/matt-salinger-doesnt-know-where-the-ducks-go": {
+   "title": "《马特·塞林格也不知道鸭子去了哪儿》",
+   "outlet": "纽约客",
+   "date": "2026-11-21"
+  },
+  "https://www.newyorker.com/books/second-read/the-complicated-love-story-behind-consider-the-oyster": {
+   "title": "《〈想想牡蛎〉背后复杂的爱情故事》",
+   "outlet": "纽约客 Second Read",
+   "date": "2026-11-25"
+  },
+  "https://www.newyorker.com/culture/q-and-a/are-we-really-witnessing-a-cyber-apocalypse": {
+   "title": "《我们真的正在目睹一场网络末日吗？》",
+   "outlet": "纽约客",
+   "date": "2026-11-25"
+  },
+  "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence": {
+   "title": "《我们正处在一场关系智力的危机之中吗？》",
+   "outlet": "卫报",
+   "date": "2026-11-29"
+  },
+  "https://www.newyorker.com/culture/personal-history/my-lonely-war-against-noise": {
+   "title": "《我与吹叶机和其他噪音罪行的战争》",
+   "outlet": "纽约客 Personal History",
+   "date": "2026-11-26"
+  },
+  "https://www.newyorker.com/culture/the-weekend-essay/your-mouth-is-a-disaster": {
+   "title": "《你的嘴一团糟》",
+   "outlet": "纽约客 Weekend Essay",
+   "date": "2026-11-28"
+  },
+  "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino": {
+   "title": "《从厄尔尼诺的历史经验中我们能学到什么？》",
+   "outlet": "Aeon",
+   "date": "2026-11-23"
+  },
+  "https://www.chinawriter.com.cn/n1/2026/1118/c405057-40835868.html": {
+   "title": "《罗伟章：创作〈四千里〉是一次自我塑造的过程》",
+   "outlet": "中华读书报",
+   "date": "2026-11-18"
+  },
+  "http://ycpai.ycwb.com/content/ikimvjjtib/content_54359979.html": {
+   "title": "《梁永安：经典文学照亮当下，也帮我们找到自己》",
+   "outlet": "羊城晚报",
+   "date": "2026-11-28"
+  },
+  "https://weekly.caixin.com/2026-11-21/102507435.html": {
+   "title": "《当AI伤害了人》",
+   "outlet": "财新周刊",
+   "date": "2026-11-21"
+  },
+  "https://weekly.caixin.com/2026-11-21/102507432.html": {
+   "title": "《化解大病劳动者的就业危机》",
+   "outlet": "财新周刊",
+   "date": "2026-11-21"
+  },
+  "https://weekly.caixin.com/2026-11-20/102507022.html": {
+   "title": "《创业少年》",
+   "outlet": "财新周刊",
+   "date": "2026-11-20"
+  },
+  "https://weekly.caixin.com/2026-11-21/102507416.html": {
+   "title": "《养老服务信托试水》",
+   "outlet": "财新周刊",
+   "date": "2026-11-21"
+  },
+  "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation": {
+   "title": "Striving blind and raw",
+   "outlet": "Aeon",
+   "date": "2026-11-30"
+  },
+  "https://www.theatlantic.com/magazine/2026/12/the-commons/689017/": {
+   "title": "Reading Isn't Over Yet",
+   "outlet": "The Atlantic",
+   "date": "2026-11-10"
+  },
+  "https://www.yearendlists.com/2026/economist-the-best-books-of-2026": {
+   "title": "The best books of 2026",
+   "outlet": "The Economist",
+   "date": "2026-11-26"
+  },
+  "https://www.theatlantic.com/culture/2026/11/aura-farming-modern-cool/689472/": {
+   "title": "Maybe She's Born With It. Maybe It's Aura Farming.",
+   "outlet": "The Atlantic",
+   "date": "2026-11-28"
+  },
+  "https://www.theatlantic.com/family/2026/11/living-alone-romanticizing/689582/": {
+   "title": "The False Romance of Living Alone",
+   "outlet": "The Atlantic",
+   "date": "2026-11-30"
+  },
+  "https://www.theguardian.com/news/ng-interactive/2026/oct/27/would-you-pay-to-have-the-best-baby-liberal-eugenics-and-the-troubling-quest-for-human-perfection": {
+   "title": "Would you pay to have the 'best baby'?",
+   "outlet": "The Guardian",
+   "date": "2026-10-27"
+  },
+  "https://www.newyorker.com/news/the-lede/a-medical-journal-retracts-a-paper-that-changed-breast-feeding-guidance": {
+   "title": "A Medical Journal Retracts a Paper That Changed Breast-Feeding Guidance",
+   "outlet": "The New Yorker",
+   "date": "2026-11-30"
+  },
+  "https://ycpai.ycwb.com/content/ikimvjjthk/content_54360883.html": {
+   "title": "《刘楚昕：以当代城市生活反思现代性，下部作品定会超越〈泥潭〉》",
+   "outlet": "羊城晚报",
+   "date": "2026-11-29"
+  },
+  "https://ent.scol.com.cn/wh/202611/83365095.html": {
+   "title": "《AI改写阅读：文学还能找到它的读者吗？》",
+   "outlet": "四川在线",
+   "date": "2026-11-28"
+  },
+  "https://database.caixin.com/2026-11-21/102507379.html": {
+   "title": "《劳动者大病返贫 制度如何托举？》",
+   "outlet": "财新周刊",
+   "date": "2026-11-21"
+  },
+  "https://www.homepagetab.com/discover/zh-CN/feeds/articles/145962316/%E4%BB%8A%E5%B9%B4%E6%B0%B4%E6%9E%9C%E7%95%8C%E7%9A%84%E9%A1%B6%E6%B5%81%E4%BB%AC-%E6%98%AF%E5%A6%82%E4%BD%95%E8%A2%AB-%E6%8D%A7%E7%BA%A2-%E7%9A%84/": {
+   "title": "《今年水果界的顶流们，是如何被\"捧红\"的？》",
+   "outlet": "三联生活周刊",
+   "date": "2026-11-14"
+  },
+  "https://airmail.news/issues/2026-11-28/the-view-from-here": {
+   "title": "《阅读之死？》The Death of Reading? Daphne Merkin on James Marriott's \"The New Dark Ages\"",
+   "outlet": "Air Mail",
+   "date": "2026-11-28"
+  },
+  "https://news.publishersglobal.com/story/show/the-10-best-books-of-2026": {
+   "title": "《2026年度十大好书》The 10 Best Books of 2026",
+   "outlet": "The New York Times Book Review",
+   "date": "2026-11-28"
+  },
+  "https://www.youtube.com/watch?v=3pQFCOEYjVc": {
+   "title": "《我最喜欢的 AI 小说，其实不是关于 AI 的》My Favorite Novel About A.I. Isn't Really About A.I.",
+   "outlet": "The New York Times",
+   "date": "2026-12-01"
+  },
+  "https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier": {
+   "title": "《给 AI 生成文本加水印正变得越来越容易》Watermarking AI-generated text is getting easier",
+   "outlet": "The Economist",
+   "date": "2026-12-01"
+  },
+  "https://sciencenews.strategian.com/public_html/2026/11/29/a-i-is-his-wingman/": {
+   "title": "《AI 是他的僚机》A.I. Is His Wingman",
+   "outlet": "The New York Times",
+   "date": "2026-08-02"
+  },
+  "https://entertainmentmedianews.net/2026/11/29/opinion-a-i-immortality-is-the-ultimate-indignity-the-new-york-times/": {
+   "title": "《AI 永生是终极侮辱》A.I. Immortality Is the Ultimate Indignity",
+   "outlet": "The New York Times",
+   "date": "2026-11-29"
+  },
+  "https://www.theatlantic.com/ideas/2026/11/race-realism-genetics-iq/689597/": {
+   "title": "《种族现实主义者错在哪里》What the Race Realists Get Wrong",
+   "outlet": "The Atlantic",
+   "date": "2026-11-29"
+  },
+  "https://globalcommunityweekly.substack.com/p/a-twist-on-the-truman-show-shocks": {
+   "title": "《\"楚门的世界\"式骗局震动丹麦，引发电视霸凌之争》A Twist on 'The Truman Show' Shocks Denmark Into Debate Over TV Bullying",
+   "outlet": "The New York Times",
+   "date": "2026-11-30"
+  },
+  "https://Tempnews.com/news/if-you-want-better-men-start-with-your-sons-naokl5": {
+   "title": "《想要更好的男人，从你的儿子开始》If You Want Better Men, Start With Your Sons",
+   "outlet": "The New York Times",
+   "date": "2026-10-31"
+  },
+  "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china/": {
+   "title": "《通往现代之路，从中国向西》The Road To Modernity Leads West From China",
+   "outlet": "Noema Magazine",
+   "date": "2026-11-29"
+  },
+  "https://www.northcountrypublicradio.org/news/npr/nx-s1-6048723/a-simple-sleep-hack-could-improve-your-health": {
+   "title": "《一个简单的睡眠窍门可能改善你的健康》A simple sleep hack could improve your health",
+   "outlet": "NPR",
+   "date": "2026-11-30"
+  },
+  "http://www.chinawriter.com.cn/n1/2026/1130/c403994-40842954.html": {
+   "title": "《谢冕、南帆江畔对谈：5500步与一场\"槐花之约\"，散文如何从寻常处生发独特的生命经验？》",
+   "outlet": "羊城晚报",
+   "date": "2026-12-01"
+  },
+  "https://image.chinawriter.com.cn/n1/2026/1130/c403994-40843143.html": {
+   "title": "《向山海而生，以书卷为桥——\"丝路百城传\"之〈青岛传〉在京首发》",
+   "outlet": "中国出版传媒商报",
+   "date": "2026-11-28"
+  },
+  "https://news.pedaily.cn/202611/572563.shtml": {
+   "title": "《中国第一代企业家集体退场》",
+   "outlet": "投资界",
+   "date": "2026-11-26"
+  },
+  "https://image.chinawriter.com.cn/n1/2026/1201/c403994-40843482.html": {
+   "title": "《在疾病与衰老面前，文学能做什么？》",
+   "outlet": "中国作家网",
+   "date": "2026-11-30"
+  },
+  "https://www.theatlantic.com/books/2026/12/self-portrait-objects-of-desire-celia-paul-memoirs-solitude/689611/": {
+   "title": "Who Are You When You're Alone?",
+   "outlet": "The Atlantic",
+   "date": "2026-12-02"
+  },
+  "https://www.newyorker.com/books/second-read/what-the-executioners-song-captured-about-american-life": {
+   "title": "What \"The Executioner's Song\" Captured About American Life",
+   "outlet": "The New Yorker",
+   "date": "2026-12-01"
+  },
+  "https://www.newyorker.com/culture/persons-of-interest/the-utopian-niceness-of-tom-drurys-midwest": {
+   "title": "The Utopian Niceness of Tom Drury's Midwest",
+   "outlet": "The New Yorker",
+   "date": "2026-12-01"
+  },
+  "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth": {
+   "title": "How Tony Gilroy Wrote \"Behemoth!\"（托尼·吉尔罗伊如何写出〈贝希摩斯！〉）",
+   "outlet": "The New Yorker",
+   "date": "2026-11-29"
+  },
+  "https://www.youtube.com/watch?v=RaDAoaHBmos": {
+   "title": "What Does It Actually Mean to Write 'Like a Human'?",
+   "outlet": "The New York Times",
+   "date": "2026-11-22"
+  },
+  "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/": {
+   "title": "AI Is Destroying the Trust Between Writers and Readers",
+   "outlet": "The Atlantic",
+   "date": "2026-11-13"
+  },
+  "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/": {
+   "title": "A legendary philosopher isn't buying Anthropic's consciousness argument",
+   "outlet": "MIT Technology Review",
+   "date": "2026-11-23"
+  },
+  "https://www.newyorker.com/news/fault-lines/can-ai-get-us-off-of-our-phones": {
+   "title": "Can A.I. Get Us Off of Our Phones?（AI 能让我们放下手机吗？）",
+   "outlet": "The New Yorker",
+   "date": "2026-12-01"
+  },
+  "https://www.newyorker.com/culture/2026-in-review/the-year-when-parents-stood-up-to-big-tech": {
+   "title": "The Year When Parents Stood Up to Big Tech",
+   "outlet": "The New Yorker",
+   "date": "2026-12-02"
+  },
+  "https://www.newyorker.com/magazine/2026/11/30/the-great-wealth-transfer-is-causing-trust-issues": {
+   "title": "The Great Wealth Transfer Is Causing Trust Issues",
+   "outlet": "The New Yorker",
+   "date": "2026-11-23"
+  },
+  "https://advisorstream.com/read/guardian/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk/": {
+   "title": "The rest is chat: how we became obsessed with watching people talk",
+   "outlet": "The Guardian",
+   "date": "2026-12-01"
+  },
+  "https://www.theatlantic.com/ideas/2026/12/meditation-mindfulness-wellness-problem/689525/": {
+   "title": "What 'Mindfulness' Misses",
+   "outlet": "The Atlantic",
+   "date": "2026-12-01"
+  },
+  "https://image.chinawriter.com.cn/n1/2026/1202/c405057-40844248.html": {
+   "title": "张冬冬：不写\"成绩单\"，写一部村庄发展\"错题集\"",
+   "outlet": "中国作家网",
+   "date": "2026-12-02"
+  },
+  "https://wap.xinmin.cn/content/32908791.html": {
+   "title": "封面人物｜黄佟佟：张欣，\"失语\"的时代，我们做怎样的人",
+   "outlet": "新民晚报",
+   "date": "2026-11-22"
+  },
+  "https://www.infzm.com/contents/346058?source=202&source_1=346051": {
+   "title": "埃森哲曹琦峰：共智时代，如何重新定义工作、价值与责任",
+   "outlet": "南方周末网",
+   "date": "2026-12-01"
+  },
+  "https://www.21jingji.com/article/20261118/herald/d7fd21beda211c3a9c2c43a477024291.html": {
+   "title": "思想耀岭南｜特稿：人才返乡潮",
+   "outlet": "21 世纪经济报道 / 南方+",
+   "date": "2026-11-18"
+  },
+  "https://www.caixin.com/2026-11-24/102508148.html": {
+   "title": "调查：约两成老人需日常照护，其中近三成有照护缺口",
+   "outlet": "财新网",
+   "date": "2026-11-24"
+  },
+  "https://www.newyorker.com/culture/on-television/every-generation-gets-the-pride-and-prejudice-it-deserves": {
+   "title": "Every Generation Gets the \"Pride and Prejudice\" It Deserves",
+   "outlet": "纽约客",
+   "date": "2026-12-03"
+  },
+  "https://yalereview.org/article/rachel-cusk-life-of-m": {
+   "title": "Rachel Cusk on Life of M, Its Reception, and the Novel",
+   "outlet": "耶鲁书评",
+   "date": "2026-12-02"
+  },
+  "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html": {
+   "title": "A Three-Point Plan for AI Regulation",
+   "outlet": "卫报",
+   "date": "2026-11-25"
+  },
+  "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well": {
+   "title": "Should women be kings?",
+   "outlet": "Aeon",
+   "date": "2026-12-03"
+  },
+  "http://www.tjpress.com/folder992/folder999/2026-12-02/13348.html": {
+   "title": "《中华读书报》专访赵丽宏：散文的灵魂是\"真情\"",
+   "outlet": "中华读书报",
+   "date": "2026-12-02"
+  },
+  "https://news.pts.org.tw/article/838511": {
+   "title": "《皇冠杂志》创刊72年，本月发行最后一期正式熄灯",
+   "outlet": "公视新闻",
+   "date": "2026-12-03"
+  },
+  "https://readmoo.com/book/220514666000101": {
+   "title": "《印刻文學生活誌》12月号封面专题：男性灵魂错植在女性身体——六百六十六分之一的谢海盟",
+   "outlet": "印刻文學生活誌",
+   "date": "2026-12-01"
+  },
+  "https://shows.acast.com/initium-reports/episodes": {
+   "title": "AI数据标注，能否为县城\"宝妈\"带来\"就业赋能\"？",
+   "outlet": "端传媒《端闻》",
+   "date": "2026-11-25"
+  },
+  "https://www.jujindi.com/21930.html": {
+   "title": "《海豚》",
+   "outlet": "阿智",
+   "date": "2026-11-29"
+  },
+  "https://www.theatlantic.com/books/2026/12/best-books-2026-emma-cline-marlon-james/689457/": {
+   "title": "《大西洋月刊》2026 年度十佳图书",
+   "outlet": "The Atlantic",
+   "date": "2026-12-03"
+  },
+  "https://www.newyorker.com/best-books-2026": {
+   "title": "《纽约客》2026 年度好书",
+   "outlet": "The New Yorker",
+   "date": "2026-12-02"
+  },
+  "https://www.theatlantic.com/family/2026/11/book-dating-events-apps/689576/": {
+   "title": "单身人士最性感的事：读书",
+   "outlet": "The Atlantic",
+   "date": "2026-11-30"
+  },
+  "https://circularsymphony.com/a-requiem-for-the-written-word/": {
+   "title": "给书面文字的安魂曲——评《新黑暗时代》",
+   "outlet": "Circular Symphony",
+   "date": "2026-12-02"
+  },
+  "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/": {
+   "title": "AI 向我们学习，我们能向 AI 学习吗？",
+   "outlet": "MIT Technology Review",
+   "date": "2026-11-30"
+  },
+  "https://shows.acast.com/theeconomistbabbage/episodes/ai-is-coming-for-cryptography": {
+   "title": "AI 正在逼近密码学",
+   "outlet": "The Economist",
+   "date": "2026-12-02"
+  },
+  "https://culture.qianlong.com/2026/1118/8752302.shtml": {
+   "title": "《算法时代 文学还能不能把握真实的人》",
+   "outlet": "北京青年报",
+   "date": "2026-11-18"
+  },
+  "https://www.eeo.com.cn/2026/1106/1085730.shtml": {
+   "title": "《专访索耳：我们都是异乡人｜对话新锐》",
+   "outlet": "经济观察报",
+   "date": "2026-11-06"
+  },
+  "https://news.marsbit.co/20261203212209616175.html": {
+   "title": "《创立 OpenAI 是为了在人类阵营抗衡谷歌？马斯克 1 小时长谈宇宙意义与生命未来：未来人机差距就像肉眼追子弹》",
+   "outlet": "火星财经",
+   "date": "2026-12-03"
+  },
+  "https://www.chinawriter.com.cn/n1/2026/1130/c404030-40843132.html": {
+   "title": "《物华神手与中国智慧——浅评南翔、陈康太〈手上风华：当代工匠谱〉》",
+   "outlet": "中国作家网",
+   "date": "2026-11-30"
+  },
+  "https://tech.creaders.net/2026/11/28/3073480.html": {
+   "title": "《“在线”不如“在场” 我们需要真实的相聚》",
+   "outlet": "三联生活周刊",
+   "date": "2026-11-28"
+  },
+  "https://www.youtube.com/watch?v=6WYpO1iJYso": {
+   "title": "A Great Book with Barack Obama：Percival Everett 谈莫里森《所罗门之歌》",
+   "outlet": "Audible",
+   "date": "2026-12-01"
+  },
+  "https://usnews7.com/article/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on/": {
+   "title": "What we're reading：李敏金、Benjamin Myers、李翊云谈 11 月读到的好书",
+   "outlet": "《卫报》",
+   "date": "2026-12-01"
+  },
+  "https://thedailytoken.news/story/should-we-be-talking-about-a-i-like-it-s-a-person-hqjbx2": {
+   "title": "Should We Be Talking About A.I. Like It's a Person?",
+   "outlet": "《纽约时报》",
+   "date": "2026-12-03"
+  },
+  "https://www.analystmarkets.com/news/298355/is-ai-to-blame-for-the-graduate-recession/": {
+   "title": "Is AI to blame for the graduate recession?",
+   "outlet": "《经济学人》",
+   "date": "2026-12-03"
+  },
+  "https://dailyfoxnews.com/news/104251/there-is-a-world-in-which-we-drown-in-ai-slop-and-one-where-we-fight-for-the": {
+   "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now's the time to decide",
+   "outlet": "《卫报》",
+   "date": "2026-12-05"
+  },
+  "https://qwer.ro/en/im-warren-buffetts-son-how-much-does-one-person-need": {
+   "title": "I'm Warren Buffett's Son. How Much Does One Person Need?",
+   "outlet": "《纽约时报》",
+   "date": "2026-12-03"
+  },
+  "https://www.theguardian.com/news/ng-interactive/2026/dec/04/revealed-the-failings-that-allowed-paedophile-nursery-worker-vincent-chan-to-abuse-children": {
+   "title": "Revealed: the failings that allowed a Bright Horizons nursery-worker to abuse children for years",
+   "outlet": "《卫报》",
+   "date": "2026-12-04"
+  },
+  "https://www.youtube.com/watch?v=j1zLYJqFChE": {
+   "title": "Jesse Eisenberg Is Trying to Be Good, but Fame Keeps Getting in the Way",
+   "outlet": "《纽约时报》",
+   "date": "2026-12-05"
+  },
+  "https://www.chinawriter.com.cn/n1/2026/1203/c405057-40845024.html": {
+   "title": "对话翟永明｜我站得很稳，路总在转",
+   "outlet": "中国作家网",
+   "date": "2026-12-03"
+  },
+  "https://static.nfnews.com/content/202611/27/c13030068.html": {
+   "title": "茅奖作家张炜：流量主义是艺术与思想的“套现”主义",
+   "outlet": "《南方都市报》/南方+",
+   "date": "2026-11-27"
+  },
+  "https://www.chinawriter.com.cn/n1/2026/1204/c403994-40845523.html": {
+   "title": "毕飞宇、梅峰对谈文学与影像的“未言之域”",
+   "outlet": "中国作家网",
+   "date": "2026-12-04"
+  },
+  "https://ent.scol.com.cn/wh/202612/83368436.html": {
+   "title": "城市迭代之下，阅读如何回应时代记忆？",
+   "outlet": "四川在线",
+   "date": "2026-12-04"
+  },
+  "https://culture.qianlong.com/2026/1201/8757627.shtml": {
+   "title": "《中国鲤》：孩子究竟从哪一天起变成大人？",
+   "outlet": "《新京报》书评",
+   "date": "2026-12-01"
+  }
+ }
+}
