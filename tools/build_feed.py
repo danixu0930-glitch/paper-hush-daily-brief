@@ -1,16 +1,27 @@
 # 用法: python3 build_feed.py  —— 扫描 episodes/*.mp3 与同名 .txt（简介），生成 feed.xml
-import glob, os, subprocess, datetime, html
+import glob, os, subprocess, datetime, html, re
+import markdown
 BASE="https://danixu0930-glitch.github.io/paper-hush-daily-brief/"
 here=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 items=[]
 for mp3 in sorted(glob.glob(f"{here}/episodes/*.mp3"),reverse=True):
     day=os.path.basename(mp3)[:-4]
     dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",mp3]).decode())
-    txt=mp3[:-4]+".txt"; desc=open(txt,encoding="utf-8").read().strip() if os.path.exists(txt) else "当日简报全文朗读。"
+    md=f"{here}/briefs/{day}.md"
+    if os.path.exists(md):
+        src=open(md,encoding="utf-8").read()
+        src=re.sub(r"^# .*\n","",src,count=1)  # 去掉总标题，播客 App 已显示单集名
+        body=markdown.markdown(src)
+        body+=f'<p>网页版（可按日期翻看）：<a href="{BASE}#{day}">{BASE}#{day}</a></p>'
+        plain=re.sub(r"<[^>]+>","",body)
+        desc=plain[:3800]
+    else:
+        body="<p>当日简报全文朗读。</p>"; desc="当日简报全文朗读。"
     d=datetime.datetime.strptime(day,"%Y-%m-%d").replace(hour=17)
     items.append(f"""  <item>
     <title>{day} 选题简报</title>
     <description>{html.escape(desc)}</description>
+    <content:encoded><![CDATA[{body}]]></content:encoded>
     <enclosure url="{BASE}episodes/{day}.mp3" length="{os.path.getsize(mp3)}" type="audio/mpeg"/>
     <guid isPermaLink="false">paperhush-{day}</guid>
     <pubDate>{d.strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate>
@@ -18,7 +29,7 @@ for mp3 in sorted(glob.glob(f"{here}/episodes/*.mp3"),reverse=True):
     <itunes:explicit>false</itunes:explicit>
   </item>""")
 feed=f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
   <title>纸间 Paper Hush · 每日选题简报</title>
   <link>{BASE}</link>
