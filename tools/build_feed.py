@@ -35,3 +35,12 @@ feed=f"""<?xml version="1.0" encoding="UTF-8"?>
 </rss>
 """
 open(f"{here}/feed.xml","w",encoding="utf-8").write(feed); print("episodes:",len(items))
+
+# 阅读页索引：briefs/index.json（新到旧）
+import json
+idx=[]
+for md in sorted(glob.glob(f"{here}/briefs/*.md"),reverse=True):
+    day=os.path.basename(md)[:-3]
+    mp3=f"{here}/episodes/{day}.mp3"
+    idx.append({"date":day,"audio":f"episodes/{day}.mp3" if os.path.exists(mp3) else None})
+open(f"{here}/briefs/index.json","w",encoding="utf-8").write(json.dumps(idx,ensure_ascii=False,indent=1)); print("briefs:",len(idx))
