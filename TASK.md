@@ -91,7 +91,7 @@
 1. 把简报写成 `briefs/YYYY-MM-DD.md`（日期用美国太平洋时间当天）。格式照 briefs/2026-12-06.md：`# 纸间选题简报 · YYYY-MM-DD`；`## 一、播客新书目` / `## 二、英文深度文章` / `## 三、中文深度内容`；板块用 `###`（名称只能是：阅读与文学、AI 与技术社会、社会与人心、身心与科学随笔、身心与生活随笔）；每条播客用 `### 节目名 · 期数标题` + `**书目：**` 行 + 介绍段；每篇文章用 `#### 标题` + `*出处 · 作者*` 行 + 介绍段 + `[阅读原文](URL)`。
 2. 更新 `state/podcast-seen.json` 和 `state/press-articles-seen.json`。
 3. `git add -A && git commit -m "YYYY-MM-DD 选题简报"`，再 `git -c push.negotiate=true push origin main`。
-4. 推送后仓库里的 GitHub Actions（.github/workflows/audio.yml）会自动：把简报转成朗读稿（tools/md2script.py）→ 用微软神经语音男声「云扬」合成（tools/edge_synth.py，自带语速检查）→ 更新 feed.xml 与阅读页索引 → 提交并重建 Pages。整个过程约 3–5 分钟，不需要在本会话里合成音频，也不要在本会话里运行 tools/synth.py / tools/qc.py（旧方案，已停用）。
+4. 推送后仓库里的 GitHub Actions（.github/workflows/audio.yml）会自动：把简报转成朗读稿（tools/md2script.py）→ 用微软神经语音女声「晓晓」合成（tools/edge_synth.py，自带语速检查）→ 更新 feed.xml 与阅读页索引 → 提交并重建 Pages。整个过程约 3–5 分钟，不需要在本会话里合成音频，也不要在本会话里运行 tools/synth.py / tools/qc.py（旧方案，已停用）。
 5. 推送后可等 5 分钟，用 `gh api repos/danixu0930-glitch/paper-hush-daily-brief/actions/runs --jq '.workflow_runs[0] | .name+" "+.status+" "+(.conclusion//"")'` 查看「生成朗读音频」是否 success；失败就在最终回复里说明今天只有文字版。
 6. 运行结束时的最终回复：简报全文（Markdown），末尾一行写音频是否生成成功，并附阅读页 https://danixu0930-glitch.github.io/paper-hush-daily-brief/ 。
 
