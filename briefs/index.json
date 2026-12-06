@@ -25,7 +25,7 @@
   "date": "2026-12-04",
   "audio": "episodes/2026-12-04.mp3",
   "pods": 3,
-  "articles": 13,
+  "articles": 12,
   "highlights": [
    "《大西洋月刊》2026 年度十佳图书",
    "《纽约客》2026 年度好书",
@@ -47,7 +47,7 @@
   "date": "2026-12-02",
   "audio": "episodes/2026-12-02.mp3",
   "pods": 2,
-  "articles": 17,
+  "articles": 14,
   "highlights": [
    "独处时，你是谁？",
    "〈刽子手之歌〉捕捉到的美国生活",
@@ -102,11 +102,11 @@
   "date": "2026-11-27",
   "audio": null,
   "pods": 1,
-  "articles": 16,
+  "articles": 15,
   "highlights": [
    "奥威尔成了他所鄙夷的东西",
-   "男孩越来越不爱读书，一个被低估的原因",
-   "一部执着挖掘过去的小说"
+   "一部执着挖掘过去的小说",
+   "〈生活大爆炸〉：一种理论"
   ]
  },
  {
@@ -124,11 +124,11 @@
   "date": "2026-11-25",
   "audio": null,
   "pods": 0,
-  "articles": 9,
+  "articles": 8,
   "highlights": [
    "《更多性爱，不同结局：同人小说如何满足我们的幻想》",
-   "《AI 写作最糟糕的一面》",
-   "《AI 作者身份的情节剧》"
+   "《AI 作者身份的情节剧》",
+   "《一个人究竟应该在多大程度上远离网络？》"
   ]
  },
  {
@@ -157,7 +157,7 @@
   "date": "2026-11-22",
   "audio": null,
   "pods": 0,
-  "articles": 9,
+  "articles": 8,
   "highlights": [
    "论 Denise Riley《A Chorus of Ears》",
    "互联网弄坏了我们的品味，AI 会彻底毁掉它吗？",
@@ -267,7 +267,7 @@
   "date": "2026-11-12",
   "audio": null,
   "pods": 1,
-  "articles": 12,
+  "articles": 9,
   "highlights": [
    "AI写作最糟糕的事",
    "人人都在为钱恐慌",
@@ -278,7 +278,7 @@
   "date": "2026-11-11",
   "audio": null,
   "pods": 1,
-  "articles": 13,
+  "articles": 12,
   "highlights": [
    "《M·约翰·哈里森：“真正的科幻迷不会喜欢这本书”》",
    "《珍妮特·马尔科姆不朽的天才》",
@@ -300,7 +300,7 @@
   "date": "2026-11-09",
   "audio": null,
   "pods": 0,
-  "articles": 17,
+  "articles": 16,
   "highlights": [
    "《男孩越来越不爱读书，一个被低估的原因》",
    "《奥利维娅·莱恩谈如何书写七十年代意大利电影世界》",
