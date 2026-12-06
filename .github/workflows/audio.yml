@@ -28,9 +28,11 @@ jobs:
           done
       - name: 合成新简报
         if: ${{ github.event.inputs.samples != 'yes' }}
+        shell: bash
         run: |
           for md in briefs/*.md; do
             day=$(basename $md .md)
+            if [[ "$day" < "$(cat tools/audio_from.txt)" ]]; then continue; fi
             h=$( (cat $md tools/voice.txt) | sha1sum | cut -c1-12)
             if [ -f episodes/$day.mp3 ] && [ "$(cat episodes/$day.hash 2>/dev/null)" = "$h" ]; then continue; fi
             python3 tools/md2script.py $day
