@@ -49,6 +49,23 @@ def itunes_lookup(cid):
             return {"collectionName": r.get("collectionName"), "collectionId": r.get("collectionId"), "feedUrl": r["feedUrl"], "country": "CN"}
     return None
 
+def itunes_episodes(cid):
+    # Apple 自己缓存的单集列表，RSS 打不开时用
+    data = json.loads(get(f"https://itunes.apple.com/lookup?id={cid}&entity=podcastEpisode&limit=6&country=CN"))
+    out = []
+    for r in data.get("results", []):
+        if r.get("wrapperType") != "podcastEpisode":
+            continue
+        try:
+            dt = datetime.datetime.fromisoformat(r["releaseDate"].replace("Z", "+00:00"))
+        except Exception:
+            dt = None
+        ms = r.get("trackTimeMillis") or 0
+        out.append({"title": r.get("trackName", ""), "published": dt.isoformat() if dt else None, "_dt": dt,
+                    "duration": f"{ms//60000}分钟" if ms else "", "link": r.get("trackViewUrl", ""),
+                    "description": clean(r.get("description") or r.get("shortDescription") or "")})
+    return out
+
 def clean(desc):
     t = html.unescape(re.sub(r"<[^>]+>", " ", desc or ""))
     t = re.sub(r"\s+", " ", t).strip()
@@ -98,7 +115,12 @@ def main():
             if not info:
                 problems.append({"show": name, "problem": "没在 Apple Podcasts 找到，需要手动补 RSS 地址"})
                 continue
-            eps = parse_feed(get(info["feedUrl"]))
+            try:
+                eps = parse_feed(get(info["feedUrl"]))
+            except Exception:
+                if not info.get("collectionId"):
+                    raise
+                eps = itunes_episodes(info["collectionId"])
         except Exception as e:
             problems.append({"show": name, "problem": f"抓取失败：{type(e).__name__}"})
             continue
@@ -112,6 +134,11 @@ def main():
             updates.append({"show": name, "matched_as": info.get("collectionName"), **e})
         time.sleep(0.5)
     os.makedirs(P("updates"), exist_ok=True)
+    fp = P("updates", f"{today}.json")
+    if os.path.exists(fp):  # 同一天多次运行：合并，不丢之前抓到的
+        old = json.load(open(fp, encoding="utf-8")).get("updates", [])
+        seen = {(u["show"], u["title"]) for u in updates}
+        updates = [u for u in old if (u["show"], u["title"]) not in seen] + updates
     out = {"date": today, "generated_at": now.isoformat(), "updates": updates, "problems": problems}
     json.dump(out, open(P("updates", f"{today}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(resolved, open(P("resolved.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
