@@ -48,10 +48,28 @@ feed=f"""<?xml version="1.0" encoding="UTF-8"?>
 open(f"{here}/feed.xml","w",encoding="utf-8").write(feed); print("episodes:",len(items))
 
 # 阅读页索引：briefs/index.json（新到旧）
+def nice(h):
+    h=h.strip()
+    h=re.sub(r"（(访谈|播客访谈|视频|播客|演讲)）$","",h).strip()
+    zh=lambda t: re.search(r"[\u4e00-\u9fff]",t)
+    m=re.match(r"^《([^》]+)》\s*[A-Za-z]",h)
+    if m: return m.group(1)[:34]
+    m=re.search(r"（([^（）]+)）$",h)
+    if m:
+        inner=m.group(1); outer=h[:m.start()].strip()
+        if zh(inner) and not zh(outer): h=inner
+        elif zh(outer) and not zh(inner): h=outer
+    return h[:34]
 import json
 idx=[]
 for md in sorted(glob.glob(f"{here}/briefs/*.md"),reverse=True):
     day=os.path.basename(md)[:-3]
     mp3=f"{here}/episodes/{day}.mp3"
-    idx.append({"date":day,"audio":f"episodes/{day}.mp3" if os.path.exists(mp3) else None})
+    txt=open(md,encoding="utf-8").read()
+    boards={"阅读与文学","AI 与技术社会","社会与人心","身心与科学随笔","身心与生活随笔","影视与改编","采访与演讲"}
+    heads=[h.strip() for h in re.findall(r"^#{3,4} (.+)$",txt,re.M) if h.strip() not in boards]
+    pods=len(re.findall(r"^### (?!阅读与文学|AI 与技术社会|社会与人心|身心与|影视与改编|采访与演讲).+$",txt.split("## 二、")[0],re.M))
+    arts=len(re.findall(r"^#### ",txt,re.M))
+    idx.append({"date":day,"audio":f"episodes/{day}.mp3" if os.path.exists(mp3) else None,
+                "pods":pods,"articles":arts,"highlights":[nice(h) for h in re.findall(r"^#### (.+)$",txt,re.M)[:3]]})
 open(f"{here}/briefs/index.json","w",encoding="utf-8").write(json.dumps(idx,ensure_ascii=False,indent=1)); print("briefs:",len(idx))

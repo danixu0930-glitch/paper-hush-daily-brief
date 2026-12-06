@@ -1,150 +1,409 @@
 [
  {
   "date": "2026-12-06",
-  "audio": "episodes/2026-12-06.mp3"
+  "audio": "episodes/2026-12-06.mp3",
+  "pods": 4,
+  "articles": 7,
+  "highlights": [
+   "书没死，书万岁",
+   "My Favorite Novel About A.I. Isn't",
+   "一位非洲作家获奖后被指用 AI 写作"
+  ]
  },
  {
   "date": "2026-12-05",
-  "audio": "episodes/2026-12-05.mp3"
+  "audio": "episodes/2026-12-05.mp3",
+  "pods": 0,
+  "articles": 14,
+  "highlights": [
+   "A Great Book with Barack Obama：Per",
+   "What we're reading：李敏金、Benjamin My",
+   "Should We Be Talking About A.I. Li"
+  ]
  },
  {
   "date": "2026-12-04",
-  "audio": "episodes/2026-12-04.mp3"
+  "audio": "episodes/2026-12-04.mp3",
+  "pods": 3,
+  "articles": 13,
+  "highlights": [
+   "《大西洋月刊》2026 年度十佳图书",
+   "《纽约客》2026 年度好书",
+   "单身人士最性感的事：读书"
+  ]
  },
  {
   "date": "2026-12-03",
-  "audio": "episodes/2026-12-03.mp3"
+  "audio": "episodes/2026-12-03.mp3",
+  "pods": 0,
+  "articles": 12,
+  "highlights": [
+   "每代人都有属于自己的《傲慢与偏见》",
+   "《动物庄园》等三部经典将退出英国 GCSE 课程",
+   "Rachel Cusk on Life of M, Its Rece"
+  ]
  },
  {
   "date": "2026-12-02",
-  "audio": "episodes/2026-12-02.mp3"
+  "audio": "episodes/2026-12-02.mp3",
+  "pods": 2,
+  "articles": 17,
+  "highlights": [
+   "独处时，你是谁？",
+   "〈刽子手之歌〉捕捉到的美国生活",
+   "汤姆·德鲁里中西部的乌托邦式友善"
+  ]
  },
  {
   "date": "2026-12-01",
-  "audio": "episodes/2026-12-01.mp3"
+  "audio": "episodes/2026-12-01.mp3",
+  "pods": 3,
+  "articles": 16,
+  "highlights": [
+   "阅读之死？",
+   "2026年度十大好书",
+   "我最喜欢的 AI 小说，其实不是关于 AI 的"
+  ]
  },
  {
   "date": "2026-11-30",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 13,
+  "highlights": [
+   "读叔本华《作为意志和表象的世界》",
+   "阅读还没有完",
+   "〈傲慢与偏见〉是送不完的礼物"
+  ]
  },
  {
   "date": "2026-11-29",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 14,
+  "highlights": [
+   "《生于风暴之中》",
+   "《马特·塞林格也不知道鸭子去了哪儿》",
+   "《〈想想牡蛎〉背后复杂的爱情故事》"
+  ]
  },
  {
   "date": "2026-11-28",
-  "audio": null
+  "audio": null,
+  "pods": 1,
+  "articles": 11,
+  "highlights": [
+   "斯坦福哲学百科全书的伟大成就",
+   "电话世纪的兴衰",
+   "侨民小说的陌生感：〈太阳照常升起〉一百年"
+  ]
  },
  {
   "date": "2026-11-27",
-  "audio": null
+  "audio": null,
+  "pods": 1,
+  "articles": 16,
+  "highlights": [
+   "奥威尔成了他所鄙夷的东西",
+   "男孩越来越不爱读书，一个被低估的原因",
+   "一部执着挖掘过去的小说"
+  ]
  },
  {
   "date": "2026-11-26",
-  "audio": null
+  "audio": null,
+  "pods": 3,
+  "articles": 13,
+  "highlights": [
+   "葛吉夫在金州：萦绕乔伊·威廉斯小说的神秘主义者",
+   "为Salon送葬",
+   "体面与传统：科尔姆·托宾谈托马斯·曼与〈故土〉"
+  ]
  },
  {
   "date": "2026-11-25",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 9,
+  "highlights": [
+   "《更多性爱，不同结局：同人小说如何满足我们的幻想》",
+   "《AI 写作最糟糕的一面》",
+   "《AI 作者身份的情节剧》"
+  ]
  },
  {
   "date": "2026-11-24",
-  "audio": null
+  "audio": null,
+  "pods": 1,
+  "articles": 9,
+  "highlights": [
+   "David Byrne on the great ideas tha",
+   "AI… Made of Us",
+   "The Silent Consensus"
+  ]
  },
  {
   "date": "2026-11-23",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 9,
+  "highlights": [
+   "\"Why AI and Consciousness May Neve",
+   "\"Fewer Babies, Farther Hospitals, ",
+   "\"America Loves Mahjong. Chinese Am"
+  ]
  },
  {
   "date": "2026-11-22",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 9,
+  "highlights": [
+   "论 Denise Riley《A Chorus of Ears》",
+   "互联网弄坏了我们的品味，AI 会彻底毁掉它吗？",
+   "反资本主义的和平，合作社的样子"
+  ]
  },
  {
   "date": "2026-11-21",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 14,
+  "highlights": [
+   "倒着读书",
+   "《太阳照常升起》百年颂",
+   "卖书救了我的写作生涯"
+  ]
  },
  {
   "date": "2026-11-20",
-  "audio": null
+  "audio": null,
+  "pods": 2,
+  "articles": 15,
+  "highlights": [
+   "别把阅读变成一种养生潮流",
+   "我外婆是一头海豹",
+   "访谈：丽贝卡·汉德勒谈新小说《In the Round》"
+  ]
  },
  {
   "date": "2026-11-19",
-  "audio": null
+  "audio": null,
+  "pods": 2,
+  "articles": 13,
+  "highlights": [
+   "《道德情操：访谈安塔拉·哈尔达尔》",
+   "《略萨传：八卦与定论兼备》",
+   "《AI 育儿会是什么样子？》"
+  ]
  },
  {
   "date": "2026-11-18",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 16,
+  "highlights": [
+   "《约翰·伯杰的持久影响》",
+   "1956: A World Written at Once — Pa",
+   "《关于机器的那一部分》"
+  ]
  },
  {
   "date": "2026-11-17",
-  "audio": null
+  "audio": null,
+  "pods": 2,
+  "articles": 14,
+  "highlights": [
+   "「她是个怪物」：认识海史密斯的人眼中的真实海史密斯",
+   "66小时不间断朗读《权力掮客》的快乐书呆子气",
+   "努力让AI伴侣活下去的人们"
+  ]
  },
  {
   "date": "2026-11-16",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 14,
+  "highlights": [
+   "《叙事的线头：布克奖入围作家谈小说从何而来》",
+   "《2026 出版业的未来：小说与非虚构走向何方》",
+   "《硅谷自诩能预见未来，为何在中期选举上大错特错？》"
+  ]
  },
  {
   "date": "2026-11-15",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 15,
+  "highlights": [
+   "《假电影合约与顶级代理来信：文学骗局爆炸式增长的幕后是谁？》",
+   "《我们讲故事，是为了改变自己》",
+   "《卡韦·阿克巴、萨莉·鲁尼与当代小说中的政治瘫痪》"
+  ]
  },
  {
   "date": "2026-11-14",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 9,
+  "highlights": [
+   "“It’s like the wild west”：AI 如何震动了",
+   "Evan Gershkovich〈This Cursed Beaut",
+   "哈佛最难进的\"残酷\"课程，突然人人想上 (\"The Brutal H"
+  ]
  },
  {
   "date": "2026-11-13",
-  "audio": null
+  "audio": null,
+  "pods": 1,
+  "articles": 13,
+  "highlights": [
+   "\"我们在梦游走向绝境\"：布克奖得主谈科幻小说的警醒",
+   "Z世代影迷的崛起",
+   "竖屏短剧难以忍受的平庸"
+  ]
  },
  {
   "date": "2026-11-12",
-  "audio": null
+  "audio": null,
+  "pods": 1,
+  "articles": 12,
+  "highlights": [
+   "AI写作最糟糕的事",
+   "人人都在为钱恐慌",
+   "为什么存在万物"
+  ]
  },
  {
   "date": "2026-11-11",
-  "audio": null
+  "audio": null,
+  "pods": 1,
+  "articles": 13,
+  "highlights": [
+   "《M·约翰·哈里森：“真正的科幻迷不会喜欢这本书”》",
+   "《珍妮特·马尔科姆不朽的天才》",
+   "《卡伦·奥尔森谈书写得州南部的濒危物种》"
+  ]
  },
  {
   "date": "2026-11-10",
-  "audio": null
+  "audio": null,
+  "pods": 2,
+  "articles": 13,
+  "highlights": [
+   "M John Harrison becomes first scie",
+   "Lit Hub Asks: 5 Authors, 7 Questio",
+   "Changing Our Relationship to Techn"
+  ]
  },
  {
   "date": "2026-11-09",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 17,
+  "highlights": [
+   "《男孩越来越不爱读书，一个被低估的原因》",
+   "《奥利维娅·莱恩谈如何书写七十年代意大利电影世界》",
+   "《李敏金谈〈American Hagwon〉：为什么每本书要写十年》"
+  ]
  },
  {
   "date": "2026-11-08",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 13,
+  "highlights": [
+   "为什么每本书现在都是\"哥特\"？",
+   "Fiction: \"Annie Proulx Stories: Ne",
+   "Substack 修复了互联网吗？"
+  ]
  },
  {
   "date": "2026-11-07",
-  "audio": null
+  "audio": null,
+  "pods": 2,
+  "articles": 15,
+  "highlights": [
+   "《哈佛最热门课程的书单》",
+   "《真北：保罗·索鲁笔下的加拿大》书评",
+   "《谁有资格写普通生活？》"
+  ]
  },
  {
   "date": "2026-11-06",
-  "audio": null
+  "audio": null,
+  "pods": 2,
+  "articles": 13,
+  "highlights": [
+   "I used AI to play with readers, sa",
+   "I would like more gods: Fanny Howe",
+   "The Poetics of Family Trauma"
+  ]
  },
  {
   "date": "2026-11-05",
-  "audio": null
+  "audio": null,
+  "pods": 2,
+  "articles": 16,
+  "highlights": [
+   "\"伟大著作\"复兴正当其时",
+   "大英图书馆阅览室变成\"联合办公空间\"，那国家图书馆到底是干什么的？",
+   "\"在混乱的时代写故事还有价值吗？\"：小说家艾丽芙·沙法克谈创作危机"
+  ]
  },
  {
   "date": "2026-11-04",
-  "audio": null
+  "audio": null,
+  "pods": 2,
+  "articles": 12,
+  "highlights": [
+   "From Learning to Read to Loving to",
+   "'Stations' Author Louise Kennedy o",
+   "10 Great Nonfiction Titles to Read"
+  ]
  },
  {
   "date": "2026-11-03",
-  "audio": null
+  "audio": null,
+  "pods": 2,
+  "articles": 8,
+  "highlights": [
+   "The Blockbuster Culture of Publish",
+   "Jeanette Winterson: 'It's not too ",
+   "Searching for Jobs, Gen Z Feels Li"
+  ]
  },
  {
   "date": "2026-11-02",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 7,
+  "highlights": [
+   "像许多作家一样，我被诈骗粉丝邮件轰炸",
+   "阅读的新时代",
+   "数学永远改变的那一年"
+  ]
  },
  {
   "date": "2026-11-01",
-  "audio": null
+  "audio": null,
+  "pods": 1,
+  "articles": 15,
+  "highlights": [
+   "Min Jin Lee 谈新作《American Hagwon》——",
+   "In praise of the dilettante",
+   "凯特·布兰切特在东京的 Praemium Imperiale 演讲"
+  ]
  },
  {
   "date": "2026-10-31",
-  "audio": null
+  "audio": null,
+  "pods": 0,
+  "articles": 18,
+  "highlights": [
+   "Facing a Postliterate Future",
+   "Losing the Thread",
+   "On the Rise and Fall of Publishing"
+  ]
  }
 ]

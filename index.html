@@ -10,16 +10,41 @@
 <link rel="alternate" type="application/rss+xml" title="播客订阅" href="feed.xml">
 <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
 <style>
-  :root{--bg:#f6f1e7;--paper:#fffdf8;--ink:#2b2520;--muted:#7a6a58;--line:#e4d9c6;--accent:#8a5a2b;--chip:#efe5d3}
-  @media (prefers-color-scheme:dark){:root{--bg:#1c1915;--paper:#24201b;--ink:#ece3d6;--muted:#a8998a;--line:#3a332b;--accent:#d9a46a;--chip:#2f2922}}
+  :root{--bg:#f6f1e7;--paper:#fffdf8;--ink:#2b2520;--muted:#7a6a58;--line:#e4d9c6;--accent:#8a5a2b;--chip:#efe5d3;--green:#1c2822}
+  @media (prefers-color-scheme:dark){:root{--bg:#1c1915;--paper:#24201b;--ink:#ece3d6;--muted:#a8998a;--line:#3a332b;--accent:#d9a46a;--chip:#2f2922;--green:#121a16}}
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.85 "PingFang SC","Noto Serif SC","Songti SC",serif}
+  a{color:inherit}
   header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:calc(env(safe-area-inset-top) + 10px) 16px 10px}
   .bar{max-width:720px;margin:0 auto;display:flex;align-items:center;gap:10px}
-  .brand{font-weight:700;letter-spacing:.06em;font-size:17px;white-space:nowrap}
-  select{margin-left:auto;font:inherit;font-size:15px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+  .brand{font-weight:700;letter-spacing:.06em;font-size:17px;white-space:nowrap;text-decoration:none}
+  .back{margin-left:auto;font-size:15px;text-decoration:none;color:var(--accent);white-space:nowrap}
+  select{font:inherit;font-size:15px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
   main{max-width:720px;margin:0 auto;padding:12px 16px 80px}
+  [hidden]{display:none!important}
+
+  /* 主页 */
+  .hero{display:flex;gap:16px;align-items:center;margin:18px 0 10px}
+  .hero img{width:84px;height:84px;border-radius:14px;flex:none;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+  .hero h1{font-size:24px;line-height:1.3;margin:0}
+  .hero p{margin:4px 0 0;color:var(--muted);font-size:14px;line-height:1.6}
+  .links{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 6px}
+  .links a,.links button{font:inherit;font-size:14px;padding:5px 12px;border-radius:999px;background:var(--chip);border:1px solid var(--line);color:var(--ink);text-decoration:none;cursor:pointer}
+  .latest{display:block;text-decoration:none;background:var(--green);color:#ece2cc;border-radius:16px;padding:18px 18px 16px;margin:16px 0 8px}
+  .latest .tag{font-size:13px;letter-spacing:.12em;opacity:.75}
+  .latest .d{font-size:26px;font-weight:700;margin:2px 0 8px}
+  .latest ul{margin:0;padding-left:1.1em;font-size:16px;line-height:1.7}
+  .latest .go{margin-top:10px;font-size:14px;opacity:.85}
+  .month{font-size:14px;letter-spacing:.1em;color:var(--muted);margin:26px 0 6px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+  .item{display:block;text-decoration:none;padding:12px 2px;border-bottom:1px solid var(--line)}
+  .item .row{display:flex;align-items:baseline;gap:10px}
+  .item .d{font-weight:700;font-size:17px}
+  .item .meta{font-size:13px;color:var(--muted)}
+  .item .hl{font-size:15px;color:var(--muted);line-height:1.6;margin-top:2px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .search{width:100%;font:inherit;font-size:15px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);margin:14px 0 0}
+
+  /* 单期 */
   .audio{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:14px 0 6px}
   .audio audio{width:100%}
   .speeds{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
@@ -35,49 +60,116 @@
   article p{margin:8px 0}
   article em{color:var(--muted);font-style:normal;font-size:15px}
   article a{color:var(--accent);text-decoration:none;font-size:15px;border-bottom:1px solid currentColor}
-  article h4 + p em, article h3 + p strong{display:inline-block}
-  .foot{color:var(--muted);font-size:14px;margin-top:48px;border-top:1px solid var(--line);padding-top:14px}
+  .pager{display:flex;justify-content:space-between;gap:10px;margin-top:40px}
+  .pager a{font-size:15px;text-decoration:none;color:var(--accent)}
+  .foot{color:var(--muted);font-size:14px;margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
   .foot a{color:var(--accent)}
   .msg{color:var(--muted);padding:40px 0;text-align:center}
 </style>
 </head>
 <body>
-<header><div class="bar"><span class="brand">纸间 · 选题简报</span><select id="pick" aria-label="选择日期"></select></div></header>
+<header><div class="bar">
+  <a class="brand" href="#">纸间 · 选题简报</a>
+  <select id="pick" aria-label="选择日期" hidden></select>
+  <a class="back" id="back" href="#" hidden>← 全部往期</a>
+</div></header>
 <main>
-  <div id="audio" class="audio" hidden>
-    <audio id="player" controls preload="none"></audio>
-    <div class="speeds" id="speeds"></div>
-  </div>
-  <nav class="toc" id="toc"></nav>
-  <article id="doc"><p class="msg">加载中…</p></article>
-  <div class="foot">在 iPhone 上：Safari 点「分享 → 添加到主屏幕」，就能像 App 一样打开。<br>播客订阅：Apple Podcasts「资料库 → … → 通过 URL 关注节目」，粘贴 <a href="feed.xml">feed.xml 链接</a>。</div>
+  <section id="home">
+    <div class="hero">
+      <img src="cover.jpg" alt="">
+      <div>
+        <h1>纸间 Paper Hush<br>每日选题简报</h1>
+        <p>播客更新、中英文深度文章、影视与访谈。每天早上更新，附朗读版。</p>
+      </div>
+    </div>
+    <div class="links">
+      <button id="copyFeed">复制播客订阅链接</button>
+      <a href="feed.xml">RSS</a>
+    </div>
+    <a class="latest" id="latest" href="#"></a>
+    <input class="search" id="q" type="search" placeholder="搜往期标题，如：傲慢与偏见">
+    <div id="list"><p class="msg">加载中…</p></div>
+    <div class="foot">在 iPhone 上：Safari 点「分享 → 添加到主屏幕」，就能像 App 一样打开。<br>播客：Apple Podcasts「资料库 → … → 通过 URL 关注节目」，粘贴订阅链接。</div>
+  </section>
+
+  <section id="issue" hidden>
+    <div id="audio" class="audio" hidden>
+      <audio id="player" controls preload="none"></audio>
+      <div class="speeds" id="speeds"></div>
+    </div>
+    <nav class="toc" id="toc"></nav>
+    <article id="doc"></article>
+    <div class="pager"><a id="newer" href="#"></a><a id="older" href="#"></a></div>
+  </section>
 </main>
 <script>
-const pick=document.getElementById('pick'),doc=document.getElementById('doc'),toc=document.getElementById('toc');
-const player=document.getElementById('player'),audioBox=document.getElementById('audio'),speeds=document.getElementById('speeds');
-let rate=1;
+const $=id=>document.getElementById(id);
+const home=$('home'),issue=$('issue'),pick=$('pick'),back=$('back'),doc=$('doc'),toc=$('toc'),player=$('player'),audioBox=$('audio'),speeds=$('speeds');
+let LIST=[],rate=1,fulltext={};
 try{rate=parseFloat(localStorage.getItem('rate'))||1}catch(e){}
-[0.75,1,1.25,1.5,2].forEach(r=>{const b=document.createElement('button');b.textContent=r+'×';b.onclick=()=>{rate=r;player.playbackRate=r;try{localStorage.setItem('rate',r)}catch(e){};mark()};b.dataset.r=r;speeds.appendChild(b)});
+[0.75,1,1.25,1.5,2].forEach(r=>{const b=document.createElement('button');b.textContent=r+'×';b.dataset.r=r;b.onclick=()=>{rate=r;player.playbackRate=r;try{localStorage.setItem('rate',r)}catch(e){};mark()};speeds.appendChild(b)});
 function mark(){[...speeds.children].forEach(b=>b.classList.toggle('on',parseFloat(b.dataset.r)===rate))}
 player.addEventListener('play',()=>player.playbackRate=rate);
-async function load(day,list){
-  const e=list.find(x=>x.date===day);
+const feedUrl=new URL('feed.xml',location.href).href;
+$('copyFeed').onclick=async()=>{try{await navigator.clipboard.writeText(feedUrl);$('copyFeed').textContent='已复制'}catch(e){prompt('订阅链接',feedUrl)}};
+const fmt=d=>{const [y,m,dd]=d.split('-');return `${+m}月${+dd}日`};
+const wk=d=>'周'+'日一二三四五六'[new Date(d+'T12:00:00').getDay()];
+function meta(x){const p=[];if(x.pods)p.push(`播客 ${x.pods}`);if(x.articles)p.push(`文章 ${x.articles}`);if(x.audio)p.push('🎧');return p.join(' · ')}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+
+function renderHome(filter){
+  const L=$('latest'),x=LIST[0];
+  L.href='#'+x.date;
+  L.innerHTML=`<div class="tag">最新一期 · ${wk(x.date)}</div><div class="d">${fmt(x.date)}</div><ul>${(x.highlights||[]).map(h=>`<li>${esc(h)}</li>`).join('')}</ul><div class="go">${meta(x)}　阅读全文 →</div>`;
+  const q=(filter||'').trim().toLowerCase();
+  let html='',cur='';
+  LIST.slice(q?0:1).forEach(x=>{
+    if(q&&!((x.highlights||[]).join(' ').toLowerCase().includes(q)||(fulltext[x.date]||'').toLowerCase().includes(q)))return;
+    const m=x.date.slice(0,7);
+    if(m!==cur){cur=m;const [y,mm]=m.split('-');html+=`<div class="month">${y} 年 ${+mm} 月</div>`}
+    html+=`<a class="item" href="#${x.date}"><div class="row"><span class="d">${fmt(x.date)}</span><span class="meta">${wk(x.date)} · ${meta(x)}</span></div><div class="hl">${esc((x.highlights||[]).join(' ／ '))}</div></a>`;
+  });
+  $('list').innerHTML=html||'<p class="msg">没有找到</p>';
+}
+
+async function loadIssue(day){
+  const i=LIST.findIndex(x=>x.date===day),e=LIST[i];
   doc.innerHTML='<p class="msg">加载中…</p>';
   const md=await (await fetch('briefs/'+day+'.md',{cache:'no-cache'})).text();
   doc.innerHTML=marked.parse(md);
   doc.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'});
   toc.innerHTML='';
-  doc.querySelectorAll('h2').forEach((h,i)=>{h.id='s'+i;const a=document.createElement('a');a.href='#s'+i;a.textContent=h.textContent.replace(/^[一二三四五六七八九十]+、/,'');toc.appendChild(a)});
-  if(e&&e.audio){audioBox.hidden=false;player.src=e.audio;mark()}else{audioBox.hidden=true}
-  history.replaceState(null,'','#'+day);window.scrollTo(0,0);
+  doc.querySelectorAll('h2').forEach((h,k)=>{h.id='s'+k;const a=document.createElement('a');a.href='javascript:void 0';a.onclick=()=>h.scrollIntoView({behavior:'smooth'});a.textContent=h.textContent.replace(/^[一二三四五六七八九十]+、/,'');toc.appendChild(a)});
+  if(e&&e.audio){audioBox.hidden=false;if(!player.src.endsWith(e.audio))player.src=e.audio;mark()}else{audioBox.hidden=true;player.removeAttribute('src')}
+  const nw=LIST[i-1],od=LIST[i+1];
+  $('newer').textContent=nw?'← '+fmt(nw.date):'';$('newer').href=nw?'#'+nw.date:'#';
+  $('older').textContent=od?fmt(od.date)+' →':'';$('older').href=od?'#'+od.date:'#';
+  pick.value=day;window.scrollTo(0,0);
 }
+
+function route(){
+  const day=location.hash.slice(1);
+  const isIssue=LIST.some(x=>x.date===day);
+  home.hidden=isIssue;issue.hidden=!isIssue;back.hidden=!isIssue;pick.hidden=!isIssue;
+  if(isIssue)loadIssue(day);else{player.pause();window.scrollTo(0,0)}
+}
+
 (async()=>{
   try{
-    const list=await (await fetch('briefs/index.json',{cache:'no-cache'})).json();
-    list.forEach(x=>{const o=document.createElement('option');o.value=x.date;o.textContent=x.date+(x.audio?' 🎧':'');pick.appendChild(o)});
-    const want=location.hash.slice(1);const day=list.some(x=>x.date===want)?want:list[0].date;
-    pick.value=day;pick.onchange=()=>load(pick.value,list);load(day,list);
-  }catch(err){doc.innerHTML='<p class="msg">暂时没能加载简报，请稍后刷新。</p>'}
+    LIST=await (await fetch('briefs/index.json',{cache:'no-cache'})).json();
+    LIST.forEach(x=>{const o=document.createElement('option');o.value=x.date;o.textContent=x.date+(x.audio?' 🎧':'');pick.appendChild(o)});
+    pick.onchange=()=>{location.hash=pick.value};
+    renderHome('');
+    $('q').oninput=async e=>{
+      const v=e.target.value;
+      if(v.trim()&&!Object.keys(fulltext).length){
+        $('list').innerHTML='<p class="msg">正在搜索全文…</p>';
+        await Promise.all(LIST.map(async x=>{try{fulltext[x.date]=await (await fetch('briefs/'+x.date+'.md')).text()}catch(_){}}));
+      }
+      renderHome($('q').value);
+    };
+    window.addEventListener('hashchange',route);route();
+  }catch(err){$('list').innerHTML='<p class="msg">暂时没能加载，请稍后刷新。</p>'}
 })();
 </script>
 </body>
