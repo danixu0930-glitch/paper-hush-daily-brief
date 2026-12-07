@@ -23,23 +23,23 @@
 | 节目 | 抓取 |
 |---|---|
 | 无人知晓（孟岩） | Apple id1581271335 |
-| 蜜獾吃书 | Apple id1623136416（喜马拉雅源，滞后）；小宇宙页可 WebSearch「小宇宙 蜜獾吃书」找 |
+| 蜜獾吃书 | Apple id1623136416（喜马拉雅源，滞后）/ id1826717457；小宇宙 625e7ba592a9f7a721b86d20 |
 | 忽左忽右 | 小宇宙 5e4ee557418a84a0466737b7 |
-| 声东击西 | RSS https://feeds.fireside.fm/shengdongjixi/rss |
+| 声东击西 | RSS https://feeds.fireside.fm/shengdongjixi/rss（常被拦）/ 小宇宙 5e2831ed418a84a046231c00 / Apple id1183662640 |
 | 看理想圆桌 | Apple id1418358464 / 小宇宙 5e4ff4c7418a84a046977618 |
 | 没理想编辑部 | Apple id1494093522 |
 | 螺丝在拧紧 | Apple id1555601768 |
 | 读库立体声 | Apple id1613486499 |
-| 跳岛FM | 中信出版；WebSearch 找小宇宙/Apple 节目页，找到 ID 后补进本表 |
+| 跳岛FM | Apple id1504037049 / 小宇宙 5e7bab45418a84a0460b58f6 |
 | 严肃喧哗 | 小宇宙 6624f81d00c4d25805342943 |
-| 寒冬书舍 | 小宇宙独占，WebSearch 找节目页 |
+| 寒冬书舍 | 小宇宙 671738bd0d2f24f289ea79f8 |
 | Talk三联 | Apple id1605725063 |
 | 随机波动 | 小宇宙 5e7cc741418a84a046b0c2bd |
 | 虚实之间 | 小宇宙 652fda39f071cb959eef1af4 |
-| 文化有限 | WebSearch 找小宇宙/Apple 节目页（podwise.ai/podcasts/596 有单集列表） |
-| 故事FM | WebSearch 找 Apple/小宇宙节目页 |
+| 文化有限 | Apple id1482731836（podwise.ai/podcasts/596 有单集列表） |
+| 故事FM | Apple id1256399960 |
 | 燕外之意 | 小宇宙 618c1f39b4bbc129609cf8b9（WebFetch 可能给旧缓存，注意日期） |
-| Backlisted | WebSearch 找 Apple ID（英文） |
+| Backlisted | Apple id1063252175 / RSS https://feeds.megaphone.fm/GLT2438307082 |
 | The New Yorker: Fiction | Apple id256945396 |
 | The Rest Is History | Apple id1537788786 |
 | 不止读书（魏小河） | Apple id1558684259 |
