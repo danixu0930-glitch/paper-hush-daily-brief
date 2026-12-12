@@ -29,20 +29,20 @@
 | 看理想圆桌 | Apple id1418358464 / 小宇宙 5e4ff4c7418a84a046977618 |
 | 没理想编辑部 | Apple id1494093522 |
 | 螺丝在拧紧 | Apple id1555601768 |
-| 读库立体声 | Apple id1613486499 |
+| 读库立体声 | Apple id1613486499 / 小宇宙 60f54b75d11a7622d645df4e |
 | 跳岛FM | Apple id1504037049 / 小宇宙 5e7bab45418a84a0460b58f6 |
 | 严肃喧哗 | 小宇宙 6624f81d00c4d25805342943 / Apple id1752907735 |
 | 寒冬书舍 | 小宇宙 671738bd0d2f24f289ea79f8 |
 | Talk三联 | Apple id1605725063 |
-| 随机波动 | 小宇宙 5e7cc741418a84a046b0c2bd |
+| 随机波动 | 小宇宙 5e7cc741418a84a046b0c2bd / Apple id1504681387 |
 | 虚实之间 | 小宇宙 652fda39f071cb959eef1af4 / Apple id1712617771 |
-| 文化有限 | Apple id1482731836（podwise.ai/podcasts/596 有单集列表） |
-| 故事FM | Apple id1256399960 |
-| 燕外之意 | 小宇宙 618c1f39b4bbc129609cf8b9（WebFetch 可能给旧缓存，注意日期） |
+| 文化有限 | 小宇宙 5e4515bd418a84a046e2b11a / Apple id1482731836（podwise.ai/podcasts/596 有单集列表） |
+| 故事FM | Apple id1256399960 / 小宇宙 5e280fad418a84a0461fb38b |
+| 燕外之意 | Apple id1620123449 / 小宇宙 618c1f39b4bbc129609cf8b9（WebFetch 可能给旧缓存，注意日期） |
 | Backlisted | Apple id1063252175 / RSS https://feeds.megaphone.fm/GLT2438307082 |
 | The New Yorker: Fiction | Apple id256945396 |
 | The Rest Is History | Apple id1537788786 |
-| 不止读书（魏小河） | Apple id1558684259 |
+| 不止读书（魏小河） | Apple id1558684259 / 小宇宙 6050c4708ff254143361678d |
 
 找到新 ID 时，把它写进本表（编辑 TASK.md）一起提交，下次就不用再找。
 
