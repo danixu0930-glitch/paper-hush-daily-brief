@@ -145,7 +145,7 @@ function renderHome(filter){
     if(m!==cur){cur=m;const [y,mm]=m.split('-');html+=`<div class="month">${y} 年 ${+mm} 月</div>`}
     html+=`<a class="item" href="#${x.date}"><div class="row"><span class="d">${fmt(x.date)}</span><span class="meta">${wk(x.date)} · ${meta(x)}</span></div><div class="hl">${esc((x.highlights||[]).join(' ／ '))}</div></a>`;
   });
-  $('list').innerHTML=html||'<p class="msg">没有找到</p>';
+  $('list').innerHTML=html||(q?'<p class="msg">没有找到</p>':'<p class="msg">往期会按日期列在这里。</p>');
 }
 
 async function loadIssue(day){
