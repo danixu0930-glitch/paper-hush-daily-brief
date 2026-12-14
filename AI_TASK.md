@@ -1,0 +1,85 @@
+# 前沿 AI 简报 · 网页 + 朗读版播客（每日任务说明）
+
+每天运行一次：读一手来源 → 写中文简报 → 写进 `ai/briefs/YYYY-MM-DD.md` → 推送到本仓库。推送后 GitHub Actions（`.github/workflows/ai-audio.yml`）自动生成朗读稿、合成音频、做语速质检、更新 `ai/feed.xml` 和网页索引。最后把文字版原样作为最终回复（routine 会发到「前沿 AI 简报」频道）。
+
+- 网页：https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/
+- 播客订阅：https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/feed.xml
+
+**边界：** 这份说明只管 `ai/` 目录和 `AI_TASK.md`。不要改动纸间选题简报的任何文件（`briefs/`、`episodes/`、`state/`、`podcasts/`、`tools/`、根目录 `feed.xml`、`index.html`、`TASK.md`、`.github/workflows/audio.yml`、`podcast-watch.yml`）。
+
+## 一、来源（只用一手来源）
+
+1. Gmail 和 Hotmail（Microsoft 365）里过去约 24 小时的 AI newsletter：Latent Space（AINews）、Every、The Batch、The Pragmatic Engineer。
+2. Simon Willison 博客：https://simonwillison.net/
+3. Hugging Face 热门论文：https://huggingface.co/papers
+4. Karpathy 的 YouTube 频道（有新视频才写）。
+5. yetone 的 Magpie（看有没有新版本）。
+6. 官方更新：OpenAI、Anthropic、Google（DeepMind/Gemini）的新闻页；Codex 更新日志 https://learn.chatgpt.com/docs/changelog ；Claude Code 更新日志 https://code.claude.com/docs/en/changelog ；Cursor 更新日志。
+
+二手转述只当线索，事实以原始页面为准。某个来源打不开或没新内容就跳过，在文末「本期说明」里写一句。
+
+## 二、去重
+
+状态文件 `ai/state/seen.json`：
+- `items`：已写过的条目。键用原始链接；没有公开链接的（邮件、更新日志的某个版本）用 `来源:日期:简短标识`，如 `newsletter:every:2026-12-13:agent-coach`、`claude-code:2.1.346`。值为 `{"title","date"}`。
+- `last_versions`：各工具已写到的版本号（如 `claude-code`、`codex-cli`、`cursor`、`magpie`），只写比它新的版本。
+
+先读再写，写过的不再写；只有出现实质新信息（新数字、新评测、新版本）才可以再提，并写明是后续。写完把今天用到的条目追加进去，不删旧记录。
+
+## 三、写法
+
+- 每天 4 到 6 条，每条一小段，写清版本号、关键数字、评测里的优点和缺点，以及怎么用到她的工作里（她用 Claude Code、Codex、Cursor 做事）。全文约 600 到 900 字。
+- 最后一节「今天可以试一下」：2 到 3 步具体做法，再加一两句该在什么场景试、看什么效果。
+- 中文，口语、具体、平实，像读过原文的朋友在转述。不用「值得注意的是」「不难发现」「赋能」「底层逻辑」这类套话，不加感叹号，每条不要硬加升华结尾。不确定的事不写成确定。
+- 每条最后单独一行写来源，能给链接就给原始链接。
+- 朗读友好：正文里避免用斜杠表示数值对（写「输入 16 美元、输出 60 美元」，不写「16/60 美元」）；日期写成「（12/11）」可以，朗读脚本会读成「12月11日」。
+- 当天所有来源都没有值得写的新东西时：不写文件、不推送，最终回复一句「今天没有值得写的前沿 AI 更新」。
+
+## 四、文件格式（`ai/briefs/YYYY-MM-DD.md`，日期用美国太平洋时间当天）
+
+照 `ai/briefs/2026-12-13.md` 的格式：
+
+```
+# 前沿 AI 简报 · YYYY-MM-DD
+
+**今日要点：** 一句话，今天最重要的事。
+
+## 一、今日动态
+
+### 条目标题（版本或日期）
+
+正文一段。
+
+来源：出处 · [链接文字](URL)
+
+（4 到 6 条，都用 ###）
+
+## 二、今天可以试一下
+
+### 这次要试的事
+
+1. 第一步
+2. 第二步
+3. 第三步
+
+一两句补充。
+
+> 本期说明：哪些来源没读到、哪些没有新内容。
+```
+
+- 一级标题、`**今日要点：**` 行、两个 `##` 小节的名字照写，网页索引和朗读脚本按它们解析。
+- 每条都用 `###`，不要用 `####`。`>` 开头的行只在网页显示，不朗读。
+
+## 五、发布
+
+1. 写好 `ai/briefs/YYYY-MM-DD.md`，更新 `ai/state/seen.json`。
+2. 可选本地自检：`python3 ai/tools/md2script.py YYYY-MM-DD`，看朗读稿 `ai/episodes/YYYY-MM-DD.txt` 是否通顺，看完删掉生成的 `.txt` 和 `.marks.json`（Actions 会重新生成）。不要在本会话里合成音频。
+3. `git add ai AI_TASK.md && git commit -m "YYYY-MM-DD 前沿 AI 简报"`，然后 `git pull --rebase -q` 再 `git -c push.negotiate=true push origin main`（纸间简报的音频任务也会往 main 推送，推送被拒就先 pull --rebase 再推，最多试 3 次）。
+4. 推送后 Actions 自动：`ai/tools/md2script.py` 生成朗读稿和章节 → `tools/edge_synth.py` 用 `ai/tools/voice.txt` 的声音合成（自带语速质检，语速异常就失败）→ `ai/tools/build_feed.py` 更新 `ai/feed.xml` 和 `ai/briefs/index.json` → 提交并重建 Pages。约 3 到 5 分钟。
+5. 等约 5 分钟，用 `gh api "repos/danixu0930-glitch/paper-hush-daily-brief/actions/workflows/ai-audio.yml/runs?per_page=1" --jq '.workflow_runs[0] | .status+" "+(.conclusion//"")'` 看结果。`completed success` 就算音频生成成功；失败或超过 10 分钟没完成，最终回复里说明今天只有文字版。
+
+## 六、最终回复
+
+就是发到频道里的文字版：第一行「今天的前沿 AI 简报：」加今日要点，然后各条（粗体标题 + 正文 + 来源链接），再是「今天可以试一下」和本期说明。最后一行写音频是否生成成功，并附网页链接 https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/#YYYY-MM-DD 。
+
+换声音：改 `ai/tools/voice.txt`（例如 zh-CN-YunxiNeural）并推送，Actions 会重新合成所有 AI 简报音频。

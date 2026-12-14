@@ -1,0 +1,40 @@
+name: 前沿 AI 简报朗读音频
+on:
+  push:
+    branches: [main]
+    paths: ["ai/briefs/*.md", "ai/tools/**", "tools/edge_synth.py", ".github/workflows/ai-audio.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+# 和纸间简报的音频任务排同一个队，避免两边同时往 main 推送
+concurrency: { group: audio, cancel-in-progress: false }
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q edge-tts markdown mutagen
+      - name: 合成新简报
+        shell: bash
+        run: |
+          voice=$(cat ai/tools/voice.txt)
+          for md in ai/briefs/*.md; do
+            day=$(basename $md .md)
+            h=$( (cat $md ai/tools/voice.txt tools/edge_synth.py ai/tools/md2script.py) | sha1sum | cut -c1-12)
+            if [ -f ai/episodes/$day.mp3 ] && [ "$(cat ai/episodes/$day.hash 2>/dev/null)" = "$h" ]; then continue; fi
+            python3 ai/tools/md2script.py $day
+            python3 tools/edge_synth.py ai/episodes/$day.txt ai/episodes/$day.mp3 "$voice"
+            echo $h > ai/episodes/$day.hash
+          done
+          python3 ai/tools/build_feed.py
+      - name: 提交
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add ai
+          git diff --cached --quiet && exit 0
+          git commit -m "前沿 AI 简报朗读音频更新"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: 触发 Pages 重建
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds || true

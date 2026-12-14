@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+  <title>前沿 AI 简报 · 每日</title>
+  <link>https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/</link>
+  <atom:link href="https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>zh-cn</language>
+  <description>模型、工具和论文的一手更新，每天 4 到 6 条，附上手做法。全文朗读版，私人订阅用。</description>
+  <itunes:author>纸间 Paper Hush</itunes:author>
+  <itunes:image href="https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/cover.jpg"/>
+  <itunes:category text="Technology"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+
+</channel>
+</rss>
