@@ -30,7 +30,7 @@
 
 ## 三、写法
 
-- 挑 4 到 6 条真正值得知道的，跳过炫技 demo、标题党和晚几天的二手搬运。每条一小段（3 到 5 句），写清版本号、关键数字、评测里的优点和缺点，以及怎么用到她的工作里（她用 Claude Code、Codex、Cursor 做事）。全文约 600 到 900 字。
+- 挑 4 到 6 条真正值得知道的，跳过炫技 demo、标题党和晚几天的二手搬运。每条一小段（3 到 5 句），写清版本号、关键数字、评测里的优点和缺点，以及怎么用到她的工作流里（适合用在哪类事上，怎么开始用：命令、设置、入口）。全文约 600 到 900 字。
 - 最后一节「今天可以试一下」：2 到 3 步具体做法，再加一两句该在什么场景试、看什么效果。
 - 中文，口语、具体、平实，像读过原文的朋友在转述。不用「值得注意的是」「不难发现」「赋能」「底层逻辑」这类套话，不加感叹号，每条不要硬加升华结尾。不确定的事不写成确定。
 - 每条最后单独一行写来源，能给链接就给原始链接。
@@ -80,8 +80,8 @@
 4. 推送后 Actions 自动：`ai/tools/md2script.py` 生成朗读稿和章节 → `tools/edge_synth.py` 用 `ai/tools/voice.txt` 的声音合成（自带语速质检，语速异常就失败）→ `ai/tools/build_feed.py` 更新 `ai/feed.xml` 和 `ai/briefs/index.json` → 提交并重建 Pages。约 3 到 5 分钟。
 5. 等约 5 分钟，用 `gh api "repos/danixu0930-glitch/paper-hush-daily-brief/actions/workflows/ai-audio.yml/runs?per_page=1" --jq '.workflow_runs[0] | .status+" "+(.conclusion//"")'` 看结果。`completed success` 就算音频生成成功；失败或超过 10 分钟没完成，最终回复里说明今天只有文字版。
 
-## 六、最终回复
+## 六、发到频道的文字版
 
-就是发到频道里的文字版：第一行「今天的前沿 AI 简报：」加今日要点，然后各条（粗体标题 + 正文 + 来源链接），再是「今天可以试一下」和本期说明。最后一行写音频是否生成成功，并附网页链接 https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/#YYYY-MM-DD 。
+routine 用 post_message 发到频道（无人值守跑时也可以作为最终回复）：第一行「今天的前沿 AI 简报：」加今日要点，然后各条（粗体标题 + 正文 + 来源链接），再是「今天可以试一下」和本期说明。最后一行写音频是否生成成功，并附网页链接 https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/#YYYY-MM-DD 。
 
 换声音：改 `ai/tools/voice.txt`（例如 zh-CN-YunxiNeural）并推送，Actions 会重新合成所有 AI 简报音频。
