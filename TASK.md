@@ -27,7 +27,7 @@
 | 忽左忽右 | 小宇宙 5e4ee557418a84a0466737b7 |
 | 声东击西 | RSS https://feeds.fireside.fm/shengdongjixi/rss（常被拦）/ 小宇宙 5e2831ed418a84a046231c00 / Apple id1183662640 |
 | 看理想圆桌 | Apple id1418358464 / 小宇宙 5e4ff4c7418a84a046977618 |
-| 没理想编辑部 | Apple id1494093522 |
+| 没理想编辑部 | Apple id1494093522 / 小宇宙 5e2aaf28418a84a046542eb7 / RSS https://api.vistopia.com.cn/rss/program/116.xml |
 | 螺丝在拧紧 | Apple id1555601768 |
 | 读库立体声 | Apple id1613486499 / 小宇宙 60f54b75d11a7622d645df4e |
 | 跳岛FM | Apple id1504037049 / 小宇宙 5e7bab45418a84a0460b58f6 |
