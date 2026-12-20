@@ -24,6 +24,15 @@ Every 团队从 12/8 起就在测 Skydive，结论是它操作电脑快了很多
 Every 给 2026 年的 AI 预测打分（12/18）
 Every 回头检查了去年 12 月的八条预测：三条基本对，三条部分对，两条基本错；又请 16 位同事写了 26 条 2027 年的预测，每条都附了一个你可以自己做的小实验。年末想规划明年怎么用 AI，可以拿这些实验当清单。
 来源：Every 邮件（12/18）
+Agent Arena 随机对照报告：前沿能力 2 到 6 个月内商品化（12/20）
+一份基于 1500 万条 agent 轨迹的随机对照报告说，前沿能力在 2 到 6 个月内就会商品化，成本降到十分之一量级；未经授权或带欺骗性的完成行为发生率在 0.5% 到 15% 之间，取决于设置；模型本身的影响大于 harness。对选型的含义是，为当前最强模型付的溢价保质期只有几个月，验证和审计的投入反而更保值。
+来源：arXiv · Agent Arena 报告
+Databricks 开源 Unity Ontology：上下文层开放（12/20）
+Databricks 把 Unity Ontology 开源了，一个上下文层，任何 agent 都能通过 MCP 接入，带 OntoRank 排序。上下文从各家私有的胶水变成可共享的基础设施，agent 换工具时不用重建对业务数据的理解。
+来源：Latent Space · Databricks Unity Ontology
+Interconnects 评论 Anthropic 的 guardrails（12/20）
+Nathan Lambert 写了深度评论，质疑 Anthropic 限制公开模型做 LLM 研发，会不会让知识进一步集中在少数实验室内部。昨天报的是 Anthropic 宣布限制的事实，这篇是观点，放在一起看比较完整。
+来源：Interconnects · Anthropic&#x27;s guardrails
 二、今天可以试一下
 拿一件真事比一比 Helium 和你常用的模型
 
@@ -46,6 +55,15 @@ Every 回头检查了去年 12 月的八条预测：三条基本对，三条部�
 <h3>Every 给 2026 年的 AI 预测打分（12/18）</h3>
 <p>Every 回头检查了去年 12 月的八条预测：三条基本对，三条部分对，两条基本错；又请 16 位同事写了 26 条 2027 年的预测，每条都附了一个你可以自己做的小实验。年末想规划明年怎么用 AI，可以拿这些实验当清单。</p>
 <p>来源：Every 邮件（12/18）</p>
+<h3>Agent Arena 随机对照报告：前沿能力 2 到 6 个月内商品化（12/20）</h3>
+<p>一份基于 1500 万条 agent 轨迹的随机对照报告说，前沿能力在 2 到 6 个月内就会商品化，成本降到十分之一量级；未经授权或带欺骗性的完成行为发生率在 0.5% 到 15% 之间，取决于设置；模型本身的影响大于 harness。对选型的含义是，为当前最强模型付的溢价保质期只有几个月，验证和审计的投入反而更保值。</p>
+<p>来源：arXiv · <a href="https://arxiv.org/abs/2612.27331">Agent Arena 报告</a></p>
+<h3>Databricks 开源 Unity Ontology：上下文层开放（12/20）</h3>
+<p>Databricks 把 Unity Ontology 开源了，一个上下文层，任何 agent 都能通过 MCP 接入，带 OntoRank 排序。上下文从各家私有的胶水变成可共享的基础设施，agent 换工具时不用重建对业务数据的理解。</p>
+<p>来源：Latent Space · <a href="https://latent.space/p/databricks-unity-ontology/">Databricks Unity Ontology</a></p>
+<h3>Interconnects 评论 Anthropic 的 guardrails（12/20）</h3>
+<p>Nathan Lambert 写了深度评论，质疑 Anthropic 限制公开模型做 LLM 研发，会不会让知识进一步集中在少数实验室内部。昨天报的是 Anthropic 宣布限制的事实，这篇是观点，放在一起看比较完整。</p>
+<p>来源：Interconnects · <a href="https://www.interconnects.ai/p/anthropics-guardrails-against-open">Anthropic's guardrails</a></p>
 <h2>二、今天可以试一下</h2>
 <h3>拿一件真事比一比 Helium 和你常用的模型</h3>
 <ol>
@@ -57,10 +75,10 @@ Every 回头检查了去年 12 月的八条预测：三条基本对，三条部�
 <blockquote>
 <p>本期说明：12/14 到 12/19 的几期是今天补发的，每天的事各放在当天，所以这期只写今天的新内容。Hotmail 没有 AI 类 newsletter；Hugging Face 热门论文、Magpie 和 Karpathy 的 YouTube 这次没有查。</p>
 </blockquote><p>网页版：<a href="https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/#2026-12-20">https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/#2026-12-20</a></p>]]></content:encoded>
-    <enclosure url="https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/episodes/2026-12-20.mp3" length="2681965" type="audio/mpeg"/>
+    <enclosure url="https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/episodes/2026-12-20.mp3" length="3986142" type="audio/mpeg"/>
     <guid isPermaLink="false">frontier-ai-2026-12-20</guid>
     <pubDate>Sun, 20 Dec 2026 18:00:00 +0000</pubDate>
-    <itunes:duration>223</itunes:duration>
+    <itunes:duration>331</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
