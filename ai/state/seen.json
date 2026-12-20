@@ -39,31 +39,103 @@
   },
   "https://openai.com/index/meet-skydive/": {
    "title": "OpenAI Skydive",
-   "date": "2026-12-20"
+   "date": "2026-12-14"
   },
   "codex-cli:0.178.0": {
    "title": "Codex CLI 0.178 默认 GPT-6.3 Astra，/goal /persistent",
-   "date": "2026-12-20"
+   "date": "2026-12-15"
   },
   "codex-cli:0.179.0": {
    "title": "Codex CLI 0.179",
-   "date": "2026-12-20"
-  },
-  "claude-code:2.1.347-2.1.353": {
-   "title": "Claude Code 2.1.347 到 2.1.353",
-   "date": "2026-12-20"
+   "date": "2026-12-17"
   },
   "https://addyo.substack.com/p/testing-for-coding-agents": {
    "title": "给编程 agent 写测试",
-   "date": "2026-12-20"
+   "date": "2026-12-19"
   },
   "newsletter:every:2026-12-20:gemini-helium": {
    "title": "Gemini Helium 小测评",
    "date": "2026-12-20"
   },
-  "newsletter:every:2026-12-20:astra-persistence": {
-   "title": "Astra 持续模式经验",
+  "chatgpt:2026-12-14:chat-work-merge": {
+   "title": "ChatGPT 合并 Chat 和 Work，用量与 Codex 共享",
+   "date": "2026-12-14"
+  },
+  "newsletter:latent-space:2026-12-15:astra-unshred": {
+   "title": "GPT-6.3 Astra 拼回碎纸",
+   "date": "2026-12-15"
+  },
+  "newsletter:every:2026-12-15:dia": {
+   "title": "Dia 重新发布",
+   "date": "2026-12-15"
+  },
+  "claude-code:2.1.348": {
+   "title": "Claude Code 2.1.348",
+   "date": "2026-12-15"
+  },
+  "newsletter:every:2026-12-16:persistent-mode": {
+   "title": "Astra 持续模式用法",
+   "date": "2026-12-16"
+  },
+  "newsletter:every:2026-12-16:when-rule": {
+   "title": "纠正写成带场景的规则",
+   "date": "2026-12-16"
+  },
+  "newsletter:every:2026-12-16:workflow-mapping": {
+   "title": "Workflow Mapping skill",
+   "date": "2026-12-16"
+  },
+  "claude-code:2.1.349": {
+   "title": "Claude Code 2.1.349",
+   "date": "2026-12-16"
+  },
+  "https://www.anthropic.com/conjectures": {
+   "title": "Claude Conjectures",
+   "date": "2026-12-17"
+  },
+  "newsletter:latent-space:2026-12-16:gemini-titanium": {
+   "title": "Gemini Titanium",
+   "date": "2026-12-17"
+  },
+  "newsletter:every:2026-12-17:fine-tune": {
+   "title": "Monologue 微调小模型",
+   "date": "2026-12-17"
+  },
+  "claude-code:2.1.352": {
+   "title": "Claude Code 2.1.352",
+   "date": "2026-12-17"
+  },
+  "newsletter:the-batch:2026-12-18:astra-system-card": {
+   "title": "Astra 系统卡：更易越权",
+   "date": "2026-12-18"
+  },
+  "newsletter:the-batch:2026-12-18:qwen4-35b-a3b": {
+   "title": "Qwen4-35B-A3B",
+   "date": "2026-12-18"
+  },
+  "newsletter:latent-space:2026-12-17:2026-trends": {
+   "title": "Latent Space 2026 趋势回顾",
+   "date": "2026-12-18"
+  },
+  "claude-code:2.1.353": {
+   "title": "Claude Code 2.1.353",
+   "date": "2026-12-18"
+  },
+  "newsletter:latent-space:2026-12-18:live-duplex": {
+   "title": "三家实时对话模型",
+   "date": "2026-12-19"
+  },
+  "newsletter:every:2026-12-20:skydive-vibe-check": {
+   "title": "Skydive 一周评价",
    "date": "2026-12-20"
+  },
+  "newsletter:every:2026-12-18:year-in-ai": {
+   "title": "Every 2026 预测打分",
+   "date": "2026-12-20"
+  },
+  "claude-code:2.1.347": {
+   "title": "Claude Code 2.1.347",
+   "date": "2026-12-14"
   }
  },
  "last_versions": {
