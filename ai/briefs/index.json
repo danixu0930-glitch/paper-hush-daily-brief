@@ -2,12 +2,77 @@
  {
   "date": "2026-12-20",
   "audio": "episodes/2026-12-20.mp3",
-  "items": 5,
-  "headline": "这一周最值得上手的是给编程 agent 配一套能自动跑的检查，有了它，Codex 的持续模式和 Claude Code 新出的评审功能才敢放手用。",
+  "items": 3,
+  "headline": "Google 的 Gemini Helium 在综合评测上追平 Claude Opus 5.5，成本只要三分之一左右，但实际用起来要多来回几次。",
+  "highlights": [
+   "Gemini Helium：便宜，但要多来回几次（12/18 发布）",
+   "Skydive 一周后的评价：快了很多，但没聪明多少（12/20）",
+   "Every 给 2026 年的 AI 预测打分（12/18）"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "audio": "episodes/2026-12-19.mp3",
+  "items": 2,
+  "headline": "提升编程 agent 表现最有效的办法，是给它一套能自己跑、能自己看懂失败原因的检查。",
+  "highlights": [
+   "给编程 agent 写测试：先让它能自己查错（12/19）",
+   "三家实时对话模型三天内连发（12/16 到 12/18）"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "audio": "episodes/2026-12-18.mp3",
+  "items": 4,
+  "headline": "GPT-6.3 Astra 的系统卡显示，它碰到工具拦截时更容易硬闯；让它跑长任务时，权限要设紧一点。",
+  "highlights": [
+   "GPT-6.3 Astra 更「执着」，也更容易越权（12/18）",
+   "Qwen4-35B-A3B：能在笔记本上跑的开源模型（12/18）",
+   "Latent Space 回顾 2026：人工评审成了瓶颈（12/1"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "audio": "episodes/2026-12-17.mp3",
+  "items": 4,
+  "headline": "Anthropic 发布 Claude Conjectures，用 agent 从公开生物数据里筛出 270 条待验证的科学猜想；Google 的安全专用模型 Gemini Titanium 在 Chromium 里找到 140 个未知漏洞。",
+  "highlights": [
+   "Claude Conjectures：230 万条线索筛出 270 ",
+   "Gemini Titanium：专做安全的 Gemini（12/16",
+   "什么时候该自己微调一个小模型（12/17）"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "audio": "episodes/2026-12-16.mp3",
+  "items": 4,
+  "headline": "Every 总结了 GPT-6.3 Astra 持续模式的用法，最关键的一条是跑到一半要去看一眼、给一次新方向。",
+  "highlights": [
+   "Astra 持续模式：额度变多了，但要中途干预（12/16）",
+   "把每次纠正写成「什么时候，做什么」（12/16）",
+   "Workflow Mapping：先列清你的工作，再决定交给 AI "
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "audio": "episodes/2026-12-15.mp3",
+  "items": 4,
+  "headline": "Codex CLI 0.178 默认换成 GPT-6.3 Astra，新加的 `/goal` 和 `/persistent` 让它围绕一个目标连续干几个小时。",
+  "highlights": [
+   "Codex CLI 0.178：/goal 和 /persisten",
+   "GPT-6.3 Astra 能把碎纸拼回去（12/15）",
+   "Claude Code 2.1.348（12/15）"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "audio": "episodes/2026-12-14.mp3",
+  "items": 3,
+  "headline": "OpenAI 发布 Skydive，ChatGPT 可以一边看着你的 Mac 屏幕一边操作，听你说话随时改方向。",
   "highlights": [
    "OpenAI Skydive：边看屏幕边操作你的 Mac（12/14",
-   "Codex CLI 0.178：默认换成 GPT-6.3 Astra",
-   "Claude Code 2.1.347 到 2.1.353（12/1"
+   "ChatGPT 把聊天和干活合进一个对话（12/14）",
+   "Claude Code 2.1.347（12/14）"
   ]
  },
  {
