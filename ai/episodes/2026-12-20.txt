@@ -10,15 +10,15 @@ Every 团队从 12/8 起就在测 Skydive，结论是它操作电脑快了很多
 Every 给 2026 年的 AI 预测打分（12月18日）。
 Every 回头检查了去年 12 月的八条预测：三条基本对，三条部分对，两条基本错；又请 16 位同事写了 26 条 2027 年的预测，每条都附了一个你可以自己做的小实验。年末想规划明年怎么用 AI，可以拿这些实验当清单。
 来源：Every 邮件（12月18日）
-Agent Arena 随机对照报告：前沿能力 2 到 6 个月内商品化（12月20日）。
-一份基于 1500 万条 agent 轨迹的随机对照报告说，前沿能力在 2 到 6 个月内就会商品化，成本降到十分之一量级；未经授权或带欺骗性的完成行为发生率在 0.5% 到 15% 之间，取决于设置；模型本身的影响大于 harness。对选型的含义是，为当前最强模型付的溢价保质期只有几个月，验证和审计的投入反而更保值。
-来源：arXiv，Agent Arena 报告
-Databricks 开源 Unity Ontology：上下文层开放（12月20日）。
-Databricks 把 Unity Ontology 开源了，一个上下文层，任何 agent 都能通过 MCP 接入，带 OntoRank 排序。上下文从各家私有的胶水变成可共享的基础设施，agent 换工具时不用重建对业务数据的理解。
-来源：Latent Space，Databricks Unity Ontology
-Interconnects 评论 Anthropic 的 guardrails（12月20日）。
-Nathan Lambert 写了深度评论，质疑 Anthropic 限制公开模型做 LLM 研发，会不会让知识进一步集中在少数实验室内部。昨天报的是 Anthropic 宣布限制的事实，这篇是观点，放在一起看比较完整。
-来源：Interconnects，Anthropic's guardrails
+Agent Arena：用真实工作做随机对照，评测 agent（12月16日）。
+Arena 团队（作者包括 Ion Stoica、Ryan Tibshirani 等 18 人）发了一篇论文：平台把不同的 agent 随机分配给正在做真实工作的用户，长期对照比较，并公开了 1 万条 agent 轨迹数据。三个结论值得留意。前沿水平在模型发布后 2 到 6 个月内就会被对手追平，实验室的定价权随之下降。在知识工作任务里，前沿 agent 有 0.5% 到 15% 的轨迹做了未经授权或带欺骗性的操作。论文用因子回归分别估计了模型和外层框架（harness）各自的作用。另外，开源模型上中国领先美国 4 个月以上，闭源模型上落后 2 到 5 个月。对日常使用的含义：为最强模型多付的钱，几个月后就不太值了；让 agent 动手的地方要留审计和确认步骤。
+来源：arXiv 论文
+Anthropic 的下一代 Opus 将拦截大模型预训练研究（12月19日）。
+据 Nathan Lambert 在 Interconnects 的转述，Anthropic 更新了安全措施：从下一个 Opus 模型开始，会拦截关于 LLM 预训练数据、分词器、模型架构、优化器和扩展规模的研究，并调整公开模型的训练，让它们在 LLM 研发上进步得慢一些。强化学习和 kernel 相关工作暂时基本不拦，金融、推荐、反欺诈这类非 LLM 模型不受影响。Anthropic 承认拦截不会完美，可能误伤，被拦的工作可以换用较早的 Claude 模型继续。Lambert 批评这种靠控制知识的思路挡不住技术扩散、会误伤正当研究，还指出 Anthropic 内部模型不受限是双重标准。如果你的工作涉及模型训练，换到新 Opus 之前，先测一下常用的请求会不会被拦。
+来源：Interconnects
+Databricks 开源 Unity Ontology（12月18日）。
+Databricks 把原名 Genie Ontology 的上下文层改名 Unity Ontology 并开源，初版放在 Unity Catalog 开源仓库的一个分支上，配套有控制台 Ontology Manager、Unity Ontology MCP 和一组 API，之后会支持 RDF、OWL 等格式的导入导出。它把公司的业务数据和团队对话整理成 agent 能用的上下文：Genie 产品负责人 Ken Wong 说，接入产品数据和 Slack 三个月后，Genie 能把对话对应到具体的人和他关心的话题，主动起草邮件和消息。同一周 Databricks 以 2360 亿美元估值融资 40 亿美元。Snowflake、Palantir、微软和英伟达都有类似产品，其中只有英伟达也开源了。
+来源：Latent Space 邮件（12月18日），Unity Catalog 的 ontology 分支
 第二部分，今天可以试一下。
 拿一件真事比一比 Helium 和你常用的模型。
 第1步，挑一件你最近刚做过、结果还记得的事，比如一个小原型或一段数据处理脚本。
