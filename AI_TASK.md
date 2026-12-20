@@ -90,3 +90,10 @@
 routine 用 post_message 发到频道（无人值守跑时也可以作为最终回复）：第一行「今天的前沿 AI 简报：」加今日要点，然后各条（粗体标题 + 正文 + 来源链接），再是「今天可以试一下」和本期说明。最后一行写音频是否生成成功，并附网页链接 https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/#YYYY-MM-DD 。
 
 换声音：改 `ai/tools/voice.txt`（例如 zh-CN-YunxiNeural）并推送，Actions 会重新合成所有 AI 简报音频。
+
+## 七、Mibo 的补充稿（写当天简报前先看）
+
+另一个 agent（Mibo）每天约早上 7 点多（太平洋时间，比本任务早约两小时）把她收集到的前沿 AI 条目单独写进 `ai/supplements/YYYY-MM-DD-mibo.md` 并推送。写当天简报前先 `git pull --rebase`，看当天有没有这份补充稿：
+
+- 有：把里面值得写的条目并入当天简报，和自己查到的去重，重复主题只写一遍（实质新进展算后续，注明）；并入的条目照常追加进 `ai/state/seen.json`。补充稿本身不要改、不要删。
+- 没有：照常写，不用等。
