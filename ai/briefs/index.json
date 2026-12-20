@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-20",
+  "audio": "episodes/2026-12-20.mp3",
+  "items": 5,
+  "headline": "这一周最值得上手的是给编程 agent 配一套能自动跑的检查，有了它，Codex 的持续模式和 Claude Code 新出的评审功能才敢放手用。",
+  "highlights": [
+   "OpenAI Skydive：边看屏幕边操作你的 Mac（12/14",
+   "Codex CLI 0.178：默认换成 GPT-6.3 Astra",
+   "Claude Code 2.1.347 到 2.1.353（12/1"
+  ]
+ },
+ {
   "date": "2026-12-13",
   "audio": "episodes/2026-12-13.mp3",
   "items": 6,
