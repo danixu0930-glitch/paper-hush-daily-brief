@@ -1,15 +1,73 @@
 {
  "note": "已写进前沿 AI 简报的条目，按链接或「来源+标题」去重。只追加，不删除。",
  "items": {
-  "https://www.anthropic.com/news/risk-report-updates": {"title": "Anthropic 风险报告更新", "date": "2026-12-13"},
-  "newsletter:latent-space:2026-12-11:gpt-6.3-astra": {"title": "GPT-6.3 Astra 的硬数据和坑", "date": "2026-12-13"},
-  "claude-code:2.1.346": {"title": "Claude Code 2.1.346", "date": "2026-12-13"},
-  "claude-code:2.1.345": {"title": "Claude Code 2.1.345", "date": "2026-12-13"},
-  "codex-cli:0.177.3": {"title": "Codex CLI 0.177.3 默认 GPT-6.3 Astra", "date": "2026-12-13"},
-  "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": {"title": "orjson 有未修补的严重漏洞", "date": "2026-12-13"},
-  "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": {"title": "GPT-6.3 Astra 上线（Simon 评测）", "date": "2026-12-13"},
-  "https://huggingface.co/papers/2612.10354": {"title": "论文 Nanolize", "date": "2026-12-13"},
-  "newsletter:every:2026-12-13:agent-coach": {"title": "Every：让 agent 当你的教练", "date": "2026-12-13"}
+  "https://www.anthropic.com/news/risk-report-updates": {
+   "title": "Anthropic 风险报告更新",
+   "date": "2026-12-13"
+  },
+  "newsletter:latent-space:2026-12-11:gpt-6.3-astra": {
+   "title": "GPT-6.3 Astra 的硬数据和坑",
+   "date": "2026-12-13"
+  },
+  "claude-code:2.1.346": {
+   "title": "Claude Code 2.1.346",
+   "date": "2026-12-13"
+  },
+  "claude-code:2.1.345": {
+   "title": "Claude Code 2.1.345",
+   "date": "2026-12-13"
+  },
+  "codex-cli:0.177.3": {
+   "title": "Codex CLI 0.177.3 默认 GPT-6.3 Astra",
+   "date": "2026-12-13"
+  },
+  "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": {
+   "title": "orjson 有未修补的严重漏洞",
+   "date": "2026-12-13"
+  },
+  "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": {
+   "title": "GPT-6.3 Astra 上线（Simon 评测）",
+   "date": "2026-12-13"
+  },
+  "https://huggingface.co/papers/2612.10354": {
+   "title": "论文 Nanolize",
+   "date": "2026-12-13"
+  },
+  "newsletter:every:2026-12-13:agent-coach": {
+   "title": "Every：让 agent 当你的教练",
+   "date": "2026-12-13"
+  },
+  "https://openai.com/index/meet-skydive/": {
+   "title": "OpenAI Skydive",
+   "date": "2026-12-20"
+  },
+  "codex-cli:0.178.0": {
+   "title": "Codex CLI 0.178 默认 GPT-6.3 Astra，/goal /persistent",
+   "date": "2026-12-20"
+  },
+  "codex-cli:0.179.0": {
+   "title": "Codex CLI 0.179",
+   "date": "2026-12-20"
+  },
+  "claude-code:2.1.347-2.1.353": {
+   "title": "Claude Code 2.1.347 到 2.1.353",
+   "date": "2026-12-20"
+  },
+  "https://addyo.substack.com/p/testing-for-coding-agents": {
+   "title": "给编程 agent 写测试",
+   "date": "2026-12-20"
+  },
+  "newsletter:every:2026-12-20:gemini-helium": {
+   "title": "Gemini Helium 小测评",
+   "date": "2026-12-20"
+  },
+  "newsletter:every:2026-12-20:astra-persistence": {
+   "title": "Astra 持续模式经验",
+   "date": "2026-12-20"
+  }
  },
- "last_versions": {"claude-code": "2.1.346", "codex-cli": "0.177.3"}
+ "last_versions": {
+  "claude-code": "2.1.353",
+  "codex-cli": "0.179.0"
+ }
 }
