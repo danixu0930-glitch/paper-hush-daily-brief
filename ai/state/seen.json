@@ -136,6 +136,18 @@
   "claude-code:2.1.347": {
    "title": "Claude Code 2.1.347",
    "date": "2026-12-14"
+  },
+  "https://arxiv.org/abs/2612.27331": {
+   "title": "Agent Arena 随机对照报告",
+   "date": "2026-12-20"
+  },
+  "https://latent.space/p/databricks-unity-ontology/": {
+   "title": "Databricks 开源 Unity Ontology",
+   "date": "2026-12-20"
+  },
+  "https://www.interconnects.ai/p/anthropics-guardrails-against-open": {
+   "title": "Interconnects 评论 Anthropic guardrails",
+   "date": "2026-12-20"
   }
  },
  "last_versions": {
