@@ -2,7 +2,7 @@
  {
   "date": "2026-12-21",
   "audio": "episodes/2026-12-21.mp3",
-  "items": 4,
+  "items": 6,
   "headline": "Meta 开源的 Muse Glimmer 1.5 是一个能在 32GB 内存的电脑上跑的 30B 模型，编程和 agent 评测在同级开源模型里领先。",
   "highlights": [
    "Meta 开源 Muse Glimmer 1.5：一台电脑能跑的 a",
