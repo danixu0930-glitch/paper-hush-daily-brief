@@ -12,6 +12,64 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>2026-12-22 前沿 AI 简报</title>
+    <description>今日要点： Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格不变，低档推理的 Opus 5.6 已经比上一代开满的 Opus 5.5 分数高、花费只有约八分之一，但同时带来了几项要提前知道的 API 变化和研究类任务的拒答。
+一、今日动态
+Claude Opus 5.6 和 Sonnet 5.6 发布：同价，省很多 token（12/21）
+两个模型都是 100 万 token 上下文、最多输出 12.8 万 token，推理强度分 low、medium、high、xhigh、max 五档。价格和 5.5 一样：Opus 输入每百万 token 4 美元、输出 20 美元，Sonnet 输入 2 美元、输出 10 美元。Artificial Analysis 的智能指数里，Opus 5.6 开 max 得 65 分排第一；更有用的是低档的数字：开 low 得 59 分、每个任务约 1.42 美元，而 Opus 5.5 开 max 只有 55 分、要 12.22 美元；开 high 和 GPT-6.3 Astra 开 max 同为 61 分，花费 2.20 美元对 8.06 美元。幻觉率也从 50% 降到 31%。缺点是 AA-Briefcase 这类 agent 办公任务比 5.5 略退步，几位早期测试者说它写文案和散文不如 5.5，Every 的测评也说「问题在于它的文风」，不过他们七个人测了四天，已有三人改成日常主力。测试者 Theo 的建议是用 high 或 xhigh，max 费 token 质量还不见得更好。Anthropic 还给订阅用户放了假期双倍用量，到 1 月 3 日。
+来源：Latent Space AINews（12/21 邮件）· Claude Opus 5.6 and Sonnet 5.6；Every Vibe Check（12/21 邮件）
+换到 5.6 之前要查的几处 API 变化（12/21）
+Latent Space 汇总的开发者帖子里提到三处变化，我没打开 Anthropic 的原始文档核对，先当提醒看。第一，从 5.6 开始，结构化输出不再保证严格符合你给的 JSON schema，不合格的请求照样计费，所以靠 schema 直接解析的脚本要加一道校验和重试。第二，Opus 5.6 默认保留提示和输出 30 天，除非组织符合豁免条件，处理敏感文档前要先确认。第三，API 的思考摘要改成每段思考结束后才返回，不再流式显示，正文还是流式。另外，5.6 会拒绝外部的 LLM 预训练研究类任务，Vals AI 的 AI 研发评测里它就拒做了压缩和语言模型训练两项，有研究者改训练代码、做 OCR 训练库时也被拒，社区因此有了抵制和「MIT 加禁止 Claude」的许可证。如果你的工作碰到模型训练，这类任务先留给别的模型。
+来源：Latent Space AINews（12/21 邮件）· Expanding safeguards on AI research
+Claude Code 配套出了清理旧提示词的命令（12/21）
+据 Latent Space 汇总，新模型最早出现在 Claude Code 2.1.354 里，Anthropic 同时在 Claude Code 里加了 /doctor prompt-audit，以及 /claude-api migrate、prompt-audit、harness-audit 几个工具，用来删掉为老模型写的、现在已经多余的提示词补丁。Theo 的建议也一样：删掉以前积累的旧 CLAUDE.md。这和昨天写过的 Freehand 论文结论方向一致，强模型给的规定越少越好。我没读到更新日志原文，命令的具体参数和效果以你本机 /help 里看到的为准。
+来源：Latent Space AINews（12/21 邮件）
+OpenAI 这边：GPT-Ada 只给合作伙伴，Astra 快速模式提速（12/21）
+OpenAI 同一天发了 Voyager 计划，把还没公开的前沿模型 GPT-Ada 只开放给审核过的企业和研究伙伴，同样排除前沿预训练研发，所以普通用户暂时用不上。Epoch 的 ECI 指数上 Ada 是 177，Astra 6.3 是 175，差距不大。和日常更相关的是 GPT-6.3 Astra 的快速模式，API 实测速度从每秒 124 个 token 提到 183 个，大约快了 48%。如果你在 Codex 里嫌 Astra 慢，可以试一下快速模式。
+来源：Latent Space AINews（12/21 邮件）
+二、今天可以试一下
+用同一件真实的事比一下 Opus 5.6 的 low 和 high
+
+在 Claude Code 里切到 Opus 5.6（/model），先用 low 档做一件你最近做过的中等任务，比如改一个模块或整理一份资料。
+同样的任务换 high 档再做一遍，记下两次用掉的 token 和你要返工的地方。
+如果 low 就够，把日常默认设成 low 或 medium，难题再手动调高；顺手跑一次 /doctor prompt-audit，看它建议删掉哪些旧规则。
+
+假期双倍用量到 1 月 3 日，正好用来做这类对比。写文案的事先别急着换，5.6 的文风评价不太好，可以两个版本都试试再定。
+
+本期说明：今天网页一律需要批准，Simon Willison 博客、Claude Code 更新日志和 Hugging Face 论文页都没打开，Anthropic 官方页面也没能直接核对，以上内容主要来自 Gmail 里 Latent Space AINews 和 Every 的邮件原文。Every 的 Vibe Check 是付费预览，只读到开头。Outlook 邮箱这两天没有 AI 类 newsletter。Karpathy 的 YouTube、Magpie、宝玉微博这次没有查。Mibo 补充稿三条都没有直接收：Opus 5.6 那条和我从邮件里读到的主题重复，按邮件原文写成了第一条，她给的 Simon Willison 链接没打开；SMAT 论文和 ProgramBench Pro 两条原文链接打不开，没法核对，先不写。
+网页版：https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/#2026-12-22</description>
+    <content:encoded><![CDATA[<p><strong>今日要点：</strong> Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格不变，低档推理的 Opus 5.6 已经比上一代开满的 Opus 5.5 分数高、花费只有约八分之一，但同时带来了几项要提前知道的 API 变化和研究类任务的拒答。</p>
+<h2>一、今日动态</h2>
+<h3>Claude Opus 5.6 和 Sonnet 5.6 发布：同价，省很多 token（12/21）</h3>
+<p>两个模型都是 100 万 token 上下文、最多输出 12.8 万 token，推理强度分 low、medium、high、xhigh、max 五档。价格和 5.5 一样：Opus 输入每百万 token 4 美元、输出 20 美元，Sonnet 输入 2 美元、输出 10 美元。Artificial Analysis 的智能指数里，Opus 5.6 开 max 得 65 分排第一；更有用的是低档的数字：开 low 得 59 分、每个任务约 1.42 美元，而 Opus 5.5 开 max 只有 55 分、要 12.22 美元；开 high 和 GPT-6.3 Astra 开 max 同为 61 分，花费 2.20 美元对 8.06 美元。幻觉率也从 50% 降到 31%。缺点是 AA-Briefcase 这类 agent 办公任务比 5.5 略退步，几位早期测试者说它写文案和散文不如 5.5，Every 的测评也说「问题在于它的文风」，不过他们七个人测了四天，已有三人改成日常主力。测试者 Theo 的建议是用 high 或 xhigh，max 费 token 质量还不见得更好。Anthropic 还给订阅用户放了假期双倍用量，到 1 月 3 日。</p>
+<p>来源：Latent Space AINews（12/21 邮件）· <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 and Sonnet 5.6</a>；Every Vibe Check（12/21 邮件）</p>
+<h3>换到 5.6 之前要查的几处 API 变化（12/21）</h3>
+<p>Latent Space 汇总的开发者帖子里提到三处变化，我没打开 Anthropic 的原始文档核对，先当提醒看。第一，从 5.6 开始，结构化输出不再保证严格符合你给的 JSON schema，不合格的请求照样计费，所以靠 schema 直接解析的脚本要加一道校验和重试。第二，Opus 5.6 默认保留提示和输出 30 天，除非组织符合豁免条件，处理敏感文档前要先确认。第三，API 的思考摘要改成每段思考结束后才返回，不再流式显示，正文还是流式。另外，5.6 会拒绝外部的 LLM 预训练研究类任务，Vals AI 的 AI 研发评测里它就拒做了压缩和语言模型训练两项，有研究者改训练代码、做 OCR 训练库时也被拒，社区因此有了抵制和「MIT 加禁止 Claude」的许可证。如果你的工作碰到模型训练，这类任务先留给别的模型。</p>
+<p>来源：Latent Space AINews（12/21 邮件）· <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Expanding safeguards on AI research</a></p>
+<h3>Claude Code 配套出了清理旧提示词的命令（12/21）</h3>
+<p>据 Latent Space 汇总，新模型最早出现在 Claude Code 2.1.354 里，Anthropic 同时在 Claude Code 里加了 <code>/doctor prompt-audit</code>，以及 <code>/claude-api migrate</code>、<code>prompt-audit</code>、<code>harness-audit</code> 几个工具，用来删掉为老模型写的、现在已经多余的提示词补丁。Theo 的建议也一样：删掉以前积累的旧 CLAUDE.md。这和昨天写过的 Freehand 论文结论方向一致，强模型给的规定越少越好。我没读到更新日志原文，命令的具体参数和效果以你本机 <code>/help</code> 里看到的为准。</p>
+<p>来源：Latent Space AINews（12/21 邮件）</p>
+<h3>OpenAI 这边：GPT-Ada 只给合作伙伴，Astra 快速模式提速（12/21）</h3>
+<p>OpenAI 同一天发了 Voyager 计划，把还没公开的前沿模型 GPT-Ada 只开放给审核过的企业和研究伙伴，同样排除前沿预训练研发，所以普通用户暂时用不上。Epoch 的 ECI 指数上 Ada 是 177，Astra 6.3 是 175，差距不大。和日常更相关的是 GPT-6.3 Astra 的快速模式，API 实测速度从每秒 124 个 token 提到 183 个，大约快了 48%。如果你在 Codex 里嫌 Astra 慢，可以试一下快速模式。</p>
+<p>来源：Latent Space AINews（12/21 邮件）</p>
+<h2>二、今天可以试一下</h2>
+<h3>用同一件真实的事比一下 Opus 5.6 的 low 和 high</h3>
+<ol>
+<li>在 Claude Code 里切到 Opus 5.6（<code>/model</code>），先用 low 档做一件你最近做过的中等任务，比如改一个模块或整理一份资料。</li>
+<li>同样的任务换 high 档再做一遍，记下两次用掉的 token 和你要返工的地方。</li>
+<li>如果 low 就够，把日常默认设成 low 或 medium，难题再手动调高；顺手跑一次 <code>/doctor prompt-audit</code>，看它建议删掉哪些旧规则。</li>
+</ol>
+<p>假期双倍用量到 1 月 3 日，正好用来做这类对比。写文案的事先别急着换，5.6 的文风评价不太好，可以两个版本都试试再定。</p>
+<blockquote>
+<p>本期说明：今天网页一律需要批准，Simon Willison 博客、Claude Code 更新日志和 Hugging Face 论文页都没打开，Anthropic 官方页面也没能直接核对，以上内容主要来自 Gmail 里 Latent Space AINews 和 Every 的邮件原文。Every 的 Vibe Check 是付费预览，只读到开头。Outlook 邮箱这两天没有 AI 类 newsletter。Karpathy 的 YouTube、Magpie、宝玉微博这次没有查。Mibo 补充稿三条都没有直接收：Opus 5.6 那条和我从邮件里读到的主题重复，按邮件原文写成了第一条，她给的 Simon Willison 链接没打开；SMAT 论文和 ProgramBench Pro 两条原文链接打不开，没法核对，先不写。</p>
+</blockquote><p>网页版：<a href="https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/#2026-12-22">https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/#2026-12-22</a></p>]]></content:encoded>
+    <enclosure url="https://danixu0930-glitch.github.io/paper-hush-daily-brief/ai/episodes/2026-12-22.mp3" length="4778848" type="audio/mpeg"/>
+    <guid isPermaLink="false">frontier-ai-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>397</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>2026-12-21 前沿 AI 简报</title>
     <description>今日要点： Meta 开源的 Muse Glimmer 1.5 是一个能在 32GB 内存的电脑上跑的 30B 模型，编程和 agent 评测在同级开源模型里领先。
 一、今日动态
