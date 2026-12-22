@@ -172,6 +172,26 @@
     "https://www.vals.ai/research/models-dont-know-what-theyre-good-at": {
       "title": "Vals AI 模型自我认知与路由",
       "date": "2026-12-21"
+    },
+    "newsletter:latent-space:2026-12-21:opus-5-6": {
+      "title": "Claude Opus 5.6 和 Sonnet 5.6 发布",
+      "date": "2026-12-22"
+    },
+    "newsletter:every:2026-12-21:opus-5-6-vibe-check": {
+      "title": "Every 测评 Opus 5.6",
+      "date": "2026-12-22"
+    },
+    "newsletter:latent-space:2026-12-21:claude-5-6-api-changes": {
+      "title": "5.6 的 API 变化和研究类拒答",
+      "date": "2026-12-22"
+    },
+    "newsletter:latent-space:2026-12-21:claude-code-prompt-audit": {
+      "title": "Claude Code prompt-audit 等命令",
+      "date": "2026-12-22"
+    },
+    "newsletter:latent-space:2026-12-21:gpt-ada-voyager": {
+      "title": "OpenAI Voyager 和 GPT-Ada，Astra 快速模式提速",
+      "date": "2026-12-22"
     }
   },
   "last_versions": {
