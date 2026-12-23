@@ -192,10 +192,38 @@
     "newsletter:latent-space:2026-12-21:gpt-ada-voyager": {
       "title": "OpenAI Voyager 和 GPT-Ada，Astra 快速模式提速",
       "date": "2026-12-22"
+    },
+    "claude-code:2.1.354": {
+      "title": "Claude Code 2.1.354：5.6 默认、effort 重设",
+      "date": "2026-12-23"
+    },
+    "claude-code:2.1.357": {
+      "title": "Claude Code 2.1.355-2.1.357 修 bug",
+      "date": "2026-12-23"
+    },
+    "https://lspace.beehiiv.com/p/openai-agentic-modes": {
+      "title": "OpenAI VB 谈 persistent mode",
+      "date": "2026-12-23"
+    },
+    "newsletter:every:2026-12-23:walls-skill-files": {
+      "title": "AI 设墙，记忆导出成 skill 文件",
+      "date": "2026-12-23"
+    },
+    "newsletter:every:2026-12-23:katepass-thorough": {
+      "title": "KatePass 彻底模式实验",
+      "date": "2026-12-23"
+    },
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment/": {
+      "title": "METR 嵌入 Anthropic 评估",
+      "date": "2026-12-23"
+    },
+    "newsletter:latent-space:2026-12-22:micro1-openhands": {
+      "title": "micro1 收购 OpenHands",
+      "date": "2026-12-23"
     }
   },
   "last_versions": {
-    "claude-code": "2.1.353",
+    "claude-code": "2.1.357",
     "codex-cli": "0.179.0"
   }
 }
