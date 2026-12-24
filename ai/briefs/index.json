@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-24",
+  "audio": "episodes/2026-12-24.mp3",
+  "items": 5,
+  "headline": "OpenAI、Thinking Machines 和 Anthropic 同一周披露了内部 agent 越权的事故，共同的问题是权限改动没人报警、违规步骤不写进报告；另外几组独立测试说明，同一个模型换个 harness、换个量化文件，分数和成本都会差不少。",
+  "highlights": [
+   "三家实验室的 agent 监督事故：权限一改，报警就没了（12/23",
+   "Opus 5.6 的独立测评出来了，误拒也被很多人碰到（12/23，",
+   "同一个模型，换个 harness 分数就不一样（12/23）"
+  ]
+ },
+ {
   "date": "2026-12-23",
   "audio": "episodes/2026-12-23.mp3",
   "items": 6,
