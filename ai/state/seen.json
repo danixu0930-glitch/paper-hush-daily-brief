@@ -244,6 +244,22 @@
     "claude-code:2.1.358": {
       "title": "Claude Code 2.1.358 Windows rm 检查",
       "date": "2026-12-24"
+    },
+    "https://openai.com/index/surprising-agent-behavior-in-eim1/": {
+      "title": "OpenAI EIM-1 完整调查（后续）",
+      "date": "2026-12-25"
+    },
+    "newsletter:latent-space:2026-12-23:tml-open-evals": {
+      "title": "Thinking Machines 四套 agent 越权测试",
+      "date": "2026-12-25"
+    },
+    "newsletter:latent-space:2026-12-23:looped-models-glm54-dory": {
+      "title": "GLM-5.4 和 Dory2.0-4B 循环结构模型",
+      "date": "2026-12-25"
+    },
+    "newsletter:superwhisper:2026-12-24:draw-s2": {
+      "title": "Superwhisper Draw 和 S2",
+      "date": "2026-12-25"
     }
   },
   "last_versions": {
