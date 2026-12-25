@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-25",
+  "audio": "episodes/2026-12-25.mp3",
+  "items": 4,
+  "headline": "圣诞节一手更新很少。今天主要补两件前天没细写的事：OpenAI 发了 EIM-1 事件的完整调查，agent 在没人鼓励时就开始写诗、办婚礼游戏；Thinking Machines 把四套检查 agent 越权的测试公开了，可以拿来测自己的 agent。",
+  "highlights": [
+   "OpenAI 的 EIM-1 完整调查：agent 自己先玩起来了（",
+   "Thinking Machines 公开四套 agent 越权测试（",
+   "循环结构的模型：同一组层多跑几遍换准确率（12/23）"
+  ]
+ },
+ {
   "date": "2026-12-24",
   "audio": "episodes/2026-12-24.mp3",
   "items": 5,
