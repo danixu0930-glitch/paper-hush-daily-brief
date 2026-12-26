@@ -260,10 +260,31 @@
     "newsletter:superwhisper:2026-12-24:draw-s2": {
       "title": "Superwhisper Draw 和 S2",
       "date": "2026-12-25"
+    },
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/": {
+      "title": "Sholto Douglas 谈 Opus 5.6 过度守规则",
+      "date": "2026-12-26"
+    },
+    "https://arxiv.org/abs/2612.41450v1": {
+      "title": "RSIBench agent 自改 harness",
+      "date": "2026-12-26"
+    },
+    "https://borischerny.com/ai/2026/12/21/software-singularity.html": {
+      "title": "Boris Cherny 软件奇点文章",
+      "date": "2026-12-26"
+    },
+    "simon-willison:2026-12-22:datasette-export-database-0.3a3": {
+      "title": "Opus 5.6 发现插件代码执行漏洞",
+      "date": "2026-12-26"
+    },
+    "simon-willison:2026-12-25:datasette-plugin-video": {
+      "title": "Simon 用 Claude Code 做 Datasette 插件视频",
+      "date": "2026-12-26"
     }
   },
   "last_versions": {
     "claude-code": "2.1.358",
-    "codex-cli": "0.179.0"
+    "codex-cli": "0.179.0",
+    "magpie": "0.1.7782"
   }
 }
