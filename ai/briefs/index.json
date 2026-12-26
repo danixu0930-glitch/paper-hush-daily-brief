@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-26",
+  "audio": "episodes/2026-12-26.mp3",
+  "items": 4,
+  "headline": "Anthropic 的 Sholto Douglas 公开承认 Opus 5.6 对规则太过较真，建议定期清掉它给自己立的规则；12/24 的 RSIBench 论文给了另一面的提醒，让 agent 改自己的流程可以涨分，但要用它没见过的任务来验收。",
+  "highlights": [
+   "Sholto Douglas：Opus 5.6 太较真，要定期清它自",
+   "RSIBench：agent 改自己的 harness，能涨分但要留",
+   "Boris Cherny：写代码不再是瓶颈，说清楚要做什么才是（12"
+  ]
+ },
+ {
   "date": "2026-12-25",
   "audio": "episodes/2026-12-25.mp3",
   "items": 4,
