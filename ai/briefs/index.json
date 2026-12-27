@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-27",
+  "audio": "episodes/2026-12-27.mp3",
+  "items": 5,
+  "headline": "Addy Osmani 给了 12 条把大活交给 Claude Code 又不失控的具体做法，核心是先让它学会自己启动和验证你的应用；Armin Ronacher 的年终文章说，瓶颈已经从人转到验证太慢的系统上。",
+  "highlights": [
+   "Addy Osmani：把大活交给 Claude Code 的 12",
+   "同一篇里关于 auto mode 和收尾审查的两条细节（12/27）",
+   "Goodfire：探针能看出模型「想作弊」，即使它最后没作弊"
+  ]
+ },
+ {
   "date": "2026-12-26",
   "audio": "episodes/2026-12-26.mp3",
   "items": 4,
