@@ -280,11 +280,31 @@
     "simon-willison:2026-12-25:datasette-plugin-video": {
       "title": "Simon 用 Claude Code 做 Datasette 插件视频",
       "date": "2026-12-26"
+    },
+    "https://addyo.substack.com/p/how-to-hand-claude-code-bigger-work": {
+      "title": "Addy Osmani 把大活交给 Claude Code 的 12 条做法",
+      "date": "2026-12-27"
+    },
+    "https://latent.space/p/goodfire-2/": {
+      "title": "Goodfire 探针看出模型想作弊",
+      "date": "2026-12-27"
+    },
+    "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/": {
+      "title": "Armin Ronacher 年终：瓶颈转到验证系统",
+      "date": "2026-12-27"
+    },
+    "simon-willison:2026-12-27:technical-debt-comment": {
+      "title": "Simon 对技术债容忍度下降",
+      "date": "2026-12-27"
+    },
+    "https://every.to/context-window/claude-wrote-most-of-an-irs-app": {
+      "title": "Every：自己的 agent 教共享 agent，IRS 应用",
+      "date": "2026-12-27"
     }
   },
   "last_versions": {
     "claude-code": "2.1.358",
     "codex-cli": "0.179.0",
-    "magpie": "0.1.7782"
+    "magpie": "0.1.7864"
   }
 }
